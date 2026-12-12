@@ -1,0 +1,106 @@
+{
+  "id": "16-model-abstraction-partners",
+  "title": "Model abstraction layer and partner model integrations",
+  "summary": "LanguageModel protocol, partner models, Core ML / MLX-style backends.",
+  "covers": [
+    "LanguageModel protocol",
+    "partner model adapters",
+    "CoreAILanguageModel",
+    "MLXLanguageModel"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-language-model-protocol-tip",
+      "title": "LanguageModel protocol tip desk",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-storekit-partner-reroute",
+      "title": "StoreKit partner reroute",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-mlx-bounty-local",
+      "title": "MLX bounty local model",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-coreai-split-helper",
+      "title": "CoreAI split helper",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-chit-protocol-swap",
+      "title": "Chit protocol swap",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-partner-off-default",
+      "title": "Partner off by default",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-deedmark-protocol-draft",
+      "title": "Deedmark protocol draft",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-partner-evidence-summarizer",
+      "title": "Partner evidence summarizer",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-assay-backend-matrix",
+      "title": "Assay backend matrix",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-partner-rubric-finetune-note",
+      "title": "Partner rubric fine-tune note",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-honorarium-registry",
+      "title": "Honorarium model registry",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-chitbook-mock-model",
+      "title": "Chitbook mock model",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-hashpurse-remote-partner",
+      "title": "Hashpurse remote partner",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

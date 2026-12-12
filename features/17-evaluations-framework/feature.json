@@ -1,0 +1,107 @@
+{
+  "id": "17-evaluations-framework",
+  "title": "Evaluations framework",
+  "summary": "Datasets, rubrics, and comparing on-device vs PCC and reasoning levels.",
+  "covers": [
+    "Evaluations",
+    "datasets",
+    "rubrics / evaluators",
+    "Swift Testing integration",
+    "on-device vs PCC comparison"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-tip-copy-dataset",
+      "title": "Tip-copy dataset",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-unlock-blurb-metric",
+      "title": "Unlock blurb metric",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-split-fairness-eval",
+      "title": "Split fairness eval",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-bounty-scope-rubric",
+      "title": "Bounty scope rubric",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-settlement-accuracy-eval",
+      "title": "Settlement accuracy eval",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-iou-rewrite-judge",
+      "title": "IOU rewrite judge",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-seal-prose-eval",
+      "title": "Seal prose eval",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-duplicate-seal-rate",
+      "title": "Duplicate seal rate",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-scorecard-calibration",
+      "title": "ScoreCard calibration",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-critique-safety-eval",
+      "title": "Critique safety eval",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-entitlement-copy-regression",
+      "title": "Entitlement copy regression",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-chit-summary-variance",
+      "title": "Chit summary variance",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-assay-onddevice-vs-pcc",
+      "title": "Assay on-device vs PCC",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    }
+  ]
+}

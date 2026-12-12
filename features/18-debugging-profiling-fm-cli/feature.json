@@ -1,0 +1,106 @@
+{
+  "id": "18-debugging-profiling-fm-cli",
+  "title": "Debugging, token/latency profiling, and the fm CLI",
+  "summary": "Instrumentation, token counts, latency, and macOS fm CLI recipes.",
+  "covers": [
+    "token counting APIs",
+    "latency profiling",
+    "transcript inspection",
+    "fm CLI"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-tip-token-count",
+      "title": "Tip token count",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-unlock-latency-span",
+      "title": "Unlock latency span",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-bounty-transcript-dump",
+      "title": "Bounty transcript dump",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-fm-cli-split-repro",
+      "title": "fm CLI split repro",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-chit-token-budget-log",
+      "title": "Chit token budget log",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-fm-cli-iou-schema",
+      "title": "fm CLI IOU schema",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-seal-latency-breakdown",
+      "title": "Seal latency breakdown",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-fm-cli-certificate-draft",
+      "title": "fm CLI certificate draft",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-assay-token-vs-quality",
+      "title": "Assay token vs quality",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-fm-cli-reasoning-trace",
+      "title": "fm CLI reasoning trace",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-honorarium-debug-menu",
+      "title": "Honorarium debug menu",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-chitbook-transcript-diff",
+      "title": "Chitbook transcript diff",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-assay-fm-batch",
+      "title": "Assay fm batch",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    }
+  ]
+}

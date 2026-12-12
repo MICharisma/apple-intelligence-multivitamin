@@ -1,0 +1,106 @@
+{
+  "id": "06-app-schemas-content-transfer",
+  "title": "App Schemas and cross-app content transfer",
+  "summary": "Typed App Schemas and transferring content between mega-apps.",
+  "covers": [
+    "AppEnum schemas",
+    "AssistantSchema",
+    "content transfer",
+    "OpenURLIntent bridges"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-honorarium-to-deedmark-entitlement",
+      "title": "Honorarium→Deedmark entitlement proof",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-belem-pack-schema",
+      "title": "Belém pack schema",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-hashpurse-to-chitbook-bridge",
+      "title": "Hashpurse→Chitbook IOU bridge",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-bounty-brief-schema",
+      "title": "Bounty brief schema",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-chitbook-settlement-schema",
+      "title": "Chitbook settlement schema",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-fabriano-credit-transfer",
+      "title": "Fabriano credit transfer",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-deedmark-to-hashpurse-seal",
+      "title": "Deedmark→Hashpurse seal release",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-evidence-bundle-schema",
+      "title": "Evidence bundle schema",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-assay-to-deedmark-score",
+      "title": "Assay→Deedmark score card",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-rubric-pack-transfer",
+      "title": "Rubric pack transfer",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-patron-member-schema",
+      "title": "Patron member schema",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-iou-note-schema",
+      "title": "IOU note schema",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-comparison-set-schema",
+      "title": "Comparison set schema",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    }
+  ]
+}

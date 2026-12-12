@@ -1,0 +1,106 @@
+{
+  "id": "15-agentic-flows",
+  "title": "Agentic flows, DynamicProfile, and context management",
+  "summary": "Combining on-device and PCC models with DynamicProfile and context budgets.",
+  "covers": [
+    "DynamicProfile",
+    "multi-model sessions",
+    "context size APIs",
+    "agent loops"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-dynamic-profile-unlock",
+      "title": "DynamicProfile unlock agent",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-tip-then-entitle-agent",
+      "title": "Tip-then-entitle agent",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-bounty-evidence-agent",
+      "title": "Bounty evidence agent",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-split-negotiation-agent",
+      "title": "Split negotiation agent",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-shift-close-agent",
+      "title": "Shift-close agent",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-context-budget-agent",
+      "title": "Context budget agent",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-seal-ceremony-agent",
+      "title": "Seal ceremony agent",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-duplicate-seal-guard-agent",
+      "title": "Duplicate seal guard agent",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-assay-release-agent",
+      "title": "Assay release agent",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-comparison-agent",
+      "title": "Comparison agent",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-family-seat-agent",
+      "title": "Family seat agent",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-iou-bridge-agent",
+      "title": "IOU bridge agent",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-loom-escrow-agent",
+      "title": "Loom escrow agent",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

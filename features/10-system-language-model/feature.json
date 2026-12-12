@@ -1,0 +1,107 @@
+{
+  "id": "10-system-language-model",
+  "title": "SystemLanguageModel sessions, instructions, and availability",
+  "summary": "On-device LanguageModelSession, instructions, and availability checks.",
+  "covers": [
+    "SystemLanguageModel",
+    "LanguageModelSession",
+    "Instructions",
+    "availability",
+    "transcript"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-belem-tip-copy-session",
+      "title": "Belém tip-copy session",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-kyoto-availability-guard",
+      "title": "Kyoto availability guard",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-bounty-brief-instructions",
+      "title": "Bounty brief instructions",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-lagos-transcript-resume",
+      "title": "Lagos transcript resume",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-fabriano-spoken-tally",
+      "title": "Fabriano spoken tally",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-tbilisi-guardrail-note",
+      "title": "Tbilisi guardrail note",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-dawn-seal-citation-style",
+      "title": "Dawn seal citation style",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-accra-availability-unavailable-ui",
+      "title": "Accra availability unavailable UI",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-albertina-medium-instructions",
+      "title": "Albertina medium instructions",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-mapo-prewarm",
+      "title": "Mapo session prewarm",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-bergen-tip-thanks",
+      "title": "Bergen tip thanks",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-la-paz-iou-rewrite",
+      "title": "La Paz IOU rewrite",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-chiang-mai-context-budget",
+      "title": "Chiang Mai context budget",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

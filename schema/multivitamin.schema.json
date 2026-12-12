@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/MICharisma/apple-intelligence-multivitamin/schema/multivitamin.schema.json",
+  "title": "Apple Intelligence Multivitamin catalog",
+  "type": "object",
+  "required": [
+    "name",
+    "title",
+    "language",
+    "grammar",
+    "repo",
+    "theme",
+    "megaApps",
+    "features",
+    "examples",
+    "stats"
+  ],
+  "properties": {
+    "name": { "type": "string" },
+    "title": { "type": "string" },
+    "language": { "const": "swift" },
+    "grammar": { "const": "swift" },
+    "repo": { "type": "string" },
+    "theme": { "const": "compensation" },
+    "sdk": { "type": "object" },
+    "megaApps": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" }
+        }
+      }
+    },
+    "features": {
+      "type": "array",
+      "minItems": 18,
+      "maxItems": 18
+    },
+    "examples": {
+      "type": "array",
+      "minItems": 234,
+      "maxItems": 234
+    },
+    "stats": {
+      "type": "object",
+      "required": ["features", "examplesPerFeature", "examplesTotal", "bottled"]
+    }
+  }
+}

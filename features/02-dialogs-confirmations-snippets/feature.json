@@ -1,0 +1,107 @@
+{
+  "id": "02-dialogs-confirmations-snippets",
+  "title": "Dialogs, confirmations, and SwiftUI result snippets",
+  "summary": "RequestConfirmation, dialog strings, and SnippetIntent / SwiftUI results.",
+  "covers": [
+    "requestConfirmation",
+    "IntentDialog",
+    "ShowsSnippetIntent",
+    "SnippetIntent",
+    "SwiftUI result views"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-oaxaca-mold-unlock-confirm",
+      "title": "Oaxaca mold unlock confirm",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-lyon-family-seat-dialog",
+      "title": "Lyon family seat dialog",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-buenos-aires-festival-split-confirm",
+      "title": "Buenos Aires festival split confirm",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-lagos-radio-tip-snippet",
+      "title": "Lagos radio tip snippet",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-haarlem-bite-tally-dialog",
+      "title": "Haarlem bite tally dialog",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-arequipa-kilo-credit-snippet",
+      "title": "Arequipa kilo-credit snippet",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-lyon-repair-thread-confirm",
+      "title": "Lyon repair-thread confirm",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-accra-revoke-seal-dialog",
+      "title": "Accra revoke-seal dialog",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-mapo-panel-score-snippet",
+      "title": "Mapo panel score snippet",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-vienna-impression-dialog",
+      "title": "Vienna impression dialog",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-tallinn-fiddle-tip-confirm",
+      "title": "Tallinn fiddle tip confirm",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-qamsar-still-settle-snippet",
+      "title": "Qamsar still settle snippet",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-chiang-mai-escrow-confirm",
+      "title": "Chiang Mai escrow confirm",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

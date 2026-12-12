@@ -1,0 +1,107 @@
+{
+  "id": "04-app-shortcuts-spotlight-action-button",
+  "title": "AppShortcutsProvider, phrases, Spotlight, and Action Button",
+  "summary": "App Shortcuts phrases, Spotlight invocation, Action Button intents.",
+  "covers": [
+    "AppShortcutsProvider",
+    "AppShortcut",
+    "phrases",
+    "Spotlight",
+    "Action Button"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-lisbon-tip-phrases",
+      "title": "Lisbon tip phrases",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-kyoto-unlock-spotlight",
+      "title": "Kyoto unlock Spotlight",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-reykjavik-action-button-bounty",
+      "title": "Reykjavík Action Button bounty",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-lagos-split-phrases",
+      "title": "Lagos split phrases",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-fabriano-credit-shortcut",
+      "title": "Fabriano credit shortcut",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-lucanas-settle-spotlight",
+      "title": "Lucanas settle Spotlight",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-kiyomizu-seal-phrases",
+      "title": "Kiyomizu seal phrases",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-accra-agent-report-button",
+      "title": "Accra agent-report Action Button",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-albertina-assay-phrases",
+      "title": "Albertina assay phrases",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-cape-town-listening-spotlight",
+      "title": "Cape Town listening Spotlight",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-oaxaca-tip-action-button",
+      "title": "Oaxaca tip Action Button",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-haarlem-tally-phrases",
+      "title": "Haarlem tally phrases",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-chiang-mai-escrow-spotlight",
+      "title": "Chiang Mai escrow Spotlight",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

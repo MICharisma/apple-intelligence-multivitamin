@@ -1,0 +1,107 @@
+{
+  "id": "11-generable-and-guide",
+  "title": "@Generable and @Guide structured output and streaming partials",
+  "summary": "Structured generation with guides and streaming partially generated values.",
+  "covers": [
+    "@Generable",
+    "@Guide",
+    "respond(to:generating:)",
+    "streamResponse",
+    "PartiallyGenerated"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-receipt-generable",
+      "title": "Tip receipt @Generable",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-unlock-blurb-stream",
+      "title": "Unlock blurb stream",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-split-plan-generable",
+      "title": "Split plan @Generable",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-bounty-risk-partial",
+      "title": "Bounty risk partial",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-settlement-proposal",
+      "title": "Settlement proposal",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-iou-enum-guide",
+      "title": "IOU enum guide",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-certificate-draft-generable",
+      "title": "Certificate draft @Generable",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-seal-grade-stream",
+      "title": "Seal grade stream",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-scorecard-generable",
+      "title": "ScoreCard @Generable",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-critique-paragraph-stream",
+      "title": "Critique paragraph stream",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-patron-tier-suggest",
+      "title": "Patron tier suggest",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-tally-rewrite-generable",
+      "title": "Tally rewrite @Generable",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-comparison-set-generable",
+      "title": "Comparison set @Generable",
+      "megaApp": "assay-bench",
+      "status": "planned"
+    }
+  ]
+}
