@@ -17,7 +17,7 @@ This is the Apple Intelligence sibling of
 | Scenarios | 234 |
 | Bottled | 0 of 234 |
 | Theme | Compensation |
-| Mega-apps | 5 (Honorarium, Hashpurse, Chitbook, Deedmark, Assay Bench) |
+| Mega-apps | 5 (Honorarium, Hashpurse, Chitbook, Deedmark, Painted Bench) |
 | Active ingredient | iOS 27 / macOS 27 Apple Intelligence + App Intents (Siri AI Preview on 27.3+) |
 | Catalog | One Multivitamin scenario per slot, hosted by a mega-app |
 
@@ -28,8 +28,9 @@ intent or a three-line `LanguageModelSession`. That is enough to learn the
 macro and not enough to see the same API carry a real desk’s work.
 
 This bottle uses one theme — **compensation** — across five coherent products:
-StoreKit tips and unlocks, crypto bounties, a basic IOU ledger, certificates
-backed by evidence, and an art/concept assay bench. Every scenario uses vivid,
+StoreKit tips and unlocks, simulated multi-chain crypto bounties, a basic IOU
+ledger, certificates backed by evidence, and Painted Bench critiques. Every
+scenario uses vivid,
 domain-meaningful names. You will not find `foo`, `bar`, or `com.example` here.
 
 **PR #1 is architecture and catalog only.** No feature implementation code yet —
@@ -40,10 +41,10 @@ Mike reviews the mega-app map and the 234-example roster before agents bottle.
 | App | Compensation | One-liner |
 | --- | --- | --- |
 | [Honorarium](APPS.md#1-honorarium) | StoreKit / IAP | Tips, paid tiers, unlock packs, entitlements |
-| [Hashpurse](APPS.md#2-hashpurse) | Crypto | Bounties, splits, wallet-tracked payouts |
+| [Hashpurse](APPS.md#2-hashpurse) | Simulated multi-chain crypto | Bounties, splits, wallet-tracked payouts across Ethereum/Base/Solana/Bitcoin/Lightning (local only) |
 | [Chitbook](APPS.md#3-chitbook) | Internal ledger | Credits, IOUs, simple settlements |
 | [Deedmark](APPS.md#4-deedmark) | Certificates | Seals for favors, evidenced by messages, photos, posts, agent reports |
-| [Assay Bench](APPS.md#5-assay-bench) | Recognition / critique | Identify and evaluate remarkable art and concepts |
+| [Painted Bench](APPS.md#5-painted-bench) | Recognition / critique | Identify and evaluate remarkable art and concepts |
 
 Full designs: [APPS.md](APPS.md). Workspace layout and agent conventions: [ARCHITECTURE.md](ARCHITECTURE.md). Full roster: [CATALOG.md](CATALOG.md) / [multivitamin.json](multivitamin.json).
 
@@ -70,6 +71,12 @@ Full designs: [APPS.md](APPS.md). Workspace layout and agent conventions: [ARCHI
 | 17 | [Evaluations framework](features/17-evaluations-framework/) | 0 of 13 built |
 | 18 | [Debugging, profiling, and the `fm` CLI](features/18-debugging-profiling-fm-cli/) | 0 of 13 built |
 
+## Scaffolding sequence
+
+1. **PR #1 (this)** — architecture + 234-example catalog (no Xcode project yet).
+2. **PR #2** — empty `AppleIntelligenceMultivitamin.xcworkspace`, five app targets, and `*Kit` Swift package scaffold.
+3. **Later PRs** — bottle features starting at 01, one coherent slice at a time.
+
 ## Local verification (macOS + Xcode 27)
 
 Linux cloud VMs cannot compile Apple SDKs. On a Mac:
@@ -78,10 +85,10 @@ Linux cloud VMs cannot compile Apple SDKs. On a Mac:
 # Catalog consistency (also safe on Linux)
 python3 scripts/validate_catalog.py
 
-# After the workspace exists (post-architecture PRs):
+# After PR #2 lands the empty workspace + kit scaffold:
 # open AppleIntelligenceMultivitamin.xcworkspace
 # xcodebuild -scheme Honorarium -destination 'platform=iOS Simulator,name=iPhone 17' build
-# xcodebuild -scheme AssayBench -destination 'platform=macOS' test
+# xcodebuild -scheme PaintedBench -destination 'platform=macOS' test
 ```
 
 See the full verification plan in [ARCHITECTURE.md](ARCHITECTURE.md#verification-plan-linux-cannot-compile-apple-sdks).

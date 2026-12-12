@@ -8,7 +8,7 @@ Planned Swift packages (created when bottling begins):
 - `HashpurseKit`
 - `ChitbookKit`
 - `DeedmarkKit`
-- `AssayBenchKit`
+- `PaintedBenchKit`
 
 Example code for each Multivitamin slot lands under
 `Packages/<Kit>/Sources/<Kit>/Examples/FNN/…` with a pointer from

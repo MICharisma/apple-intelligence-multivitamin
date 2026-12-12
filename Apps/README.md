@@ -6,6 +6,6 @@ Five Xcode app targets will live here after the architecture pass lands:
 - `Hashpurse/`
 - `Chitbook/`
 - `Deedmark/`
-- `AssayBench/`
+- `PaintedBench/`
 
 Do not add implementation in PR #1. See [ARCHITECTURE.md](../ARCHITECTURE.md) and [APPS.md](../APPS.md).

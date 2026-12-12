@@ -10,17 +10,17 @@ Official direction: Apple Intelligence / App Intents / Foundation Models docs fo
 
 01. **Tip receipt @Generable** — planned · host `Honorarium` · `01-receipt-generable`
 02. **Unlock blurb stream** — planned · host `Honorarium` · `02-unlock-blurb-stream`
-03. **Split plan @Generable** — planned · host `Hashpurse` · `03-split-plan-generable`
-04. **Bounty risk partial** — planned · host `Hashpurse` · `04-bounty-risk-partial`
+03. **Cross-chain SplitPlan @Generable** — planned · host `Hashpurse` · `03-split-plan-generable`
+04. **Cross-chain bounty risk partial** — planned · host `Hashpurse` · `04-bounty-risk-partial`
 05. **Settlement proposal** — planned · host `Chitbook` · `05-settlement-proposal`
 06. **IOU enum guide** — planned · host `Chitbook` · `06-iou-enum-guide`
 07. **Certificate draft @Generable** — planned · host `Deedmark` · `07-certificate-draft-generable`
 08. **Seal grade stream** — planned · host `Deedmark` · `08-seal-grade-stream`
-09. **ScoreCard @Generable** — planned · host `Assay Bench` · `09-scorecard-generable`
-10. **Critique paragraph stream** — planned · host `Assay Bench` · `10-critique-paragraph-stream`
+09. **ScoreCard @Generable** — planned · host `Painted Bench` · `09-scorecard-generable`
+10. **Critique paragraph stream** — planned · host `Painted Bench` · `10-critique-paragraph-stream`
 11. **Patron tier suggest** — planned · host `Honorarium` · `11-patron-tier-suggest`
 12. **Tally rewrite @Generable** — planned · host `Chitbook` · `12-tally-rewrite-generable`
-13. **Comparison set @Generable** — planned · host `Assay Bench` · `13-comparison-set-generable`
+13. **Comparison set @Generable** — planned · host `Painted Bench` · `13-comparison-set-generable`
 
 ## What each scenario adds
 
@@ -28,16 +28,16 @@ Official direction: Apple Intelligence / App Intents / Foundation Models docs fo
 | --- | --- | --- |
 | 01 | Honorarium | @Generable struct + @Guide(Regex/description) |
 | 02 | Honorarium | streamResponse(generating:) for await partials |
-| 03 | Hashpurse | @Guide(/.count(2...6)/) on array |
-| 04 | Hashpurse | PartiallyGenerated nested optionals |
+| 03 | Hashpurse | @Guide on legs array + nested ChainID enum |
+| 04 | Hashpurse | PartiallyGenerated optional ChainID fields |
 | 05 | Chitbook | @Guide(.range) on numeric fields |
 | 06 | Chitbook | @Guide on enum cases with descriptions |
 | 07 | Deedmark | @Generable with nested EvidenceRef |
 | 08 | Deedmark | UI binding to partial.grade? |
-| 09 | Assay Bench | multiple @Guide numeric fields |
-| 10 | Assay Bench | generating: String.self stream (or generable wrapper) |
+| 09 | Painted Bench | multiple @Guide numeric fields |
+| 10 | Painted Bench | generating: String.self stream (or generable wrapper) |
 | 11 | Honorarium | @Guide description disambiguating cases |
 | 12 | Chitbook | @Guide instructing id passthrough |
-| 13 | Assay Bench | nested @Generable arrays |
+| 13 | Painted Bench | nested @Generable arrays |
 
 Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).

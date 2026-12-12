@@ -29,14 +29,14 @@
     {
       "slot": 3,
       "id": "03-split-fairness-eval",
-      "title": "Split fairness eval",
+      "title": "Cross-chain split fairness eval",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-bounty-scope-rubric",
-      "title": "Bounty scope rubric",
+      "title": "Multi-chain bounty scope rubric",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -72,14 +72,14 @@
       "slot": 9,
       "id": "09-scorecard-calibration",
       "title": "ScoreCard calibration",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-critique-safety-eval",
       "title": "Critique safety eval",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -98,9 +98,9 @@
     },
     {
       "slot": 13,
-      "id": "13-assay-onddevice-vs-pcc",
-      "title": "Assay on-device vs PCC",
-      "megaApp": "assay-bench",
+      "id": "13-bench-onddevice-vs-pcc",
+      "title": "Bench on-device vs PCC",
+      "megaApp": "painted-bench",
       "status": "planned"
     }
   ]

@@ -28,14 +28,14 @@
     {
       "slot": 3,
       "id": "03-turbine-bounty-lifecycle",
-      "title": "Turbine bounty lifecycle skill",
+      "title": "Turbine multi-chain bounty skill",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-festival-tip-out-skill",
-      "title": "Festival tip-out skill",
+      "title": "Festival cross-chain tip-out skill",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -69,16 +69,16 @@
     },
     {
       "slot": 9,
-      "id": "09-albertina-assay-to-seal",
-      "title": "Albertina assay-to-seal skill",
-      "megaApp": "assay-bench",
+      "id": "09-albertina-bench-to-seal",
+      "title": "Albertina bench-to-seal skill",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-poster-series-critique-skill",
       "title": "Poster series critique skill",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -98,7 +98,7 @@
     {
       "slot": 13,
       "id": "13-loom-bounty-skill",
-      "title": "Loom bounty skill",
+      "title": "Loom Solana bounty skill",
       "megaApp": "hashpurse",
       "status": "planned"
     }

@@ -30,7 +30,7 @@ def main() -> int:
     errors: list[str] = []
 
     mega_ids = {m["id"] for m in data.get("megaApps", [])}
-    if mega_ids != {"honorarium", "hashpurse", "chitbook", "deedmark", "assay-bench"}:
+    if mega_ids != {"honorarium", "hashpurse", "chitbook", "deedmark", "painted-bench"}:
         errors.append(f"unexpected megaApps: {sorted(mega_ids)}")
 
     features = data.get("features", [])

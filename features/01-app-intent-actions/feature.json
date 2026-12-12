@@ -30,14 +30,14 @@
     {
       "slot": 3,
       "id": "03-reykjavik-turbine-bounty-post",
-      "title": "Reykjavík turbine bounty post",
+      "title": "Reykjavík Base bounty post",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-seoul-webtoon-split-plan",
-      "title": "Seoul webtoon split plan",
+      "title": "Seoul cross-chain split plan",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -73,14 +73,14 @@
       "slot": 9,
       "id": "09-albertina-impression-assay",
       "title": "Albertina impression assay",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-cape-town-arrangement-score",
       "title": "Cape Town arrangement score",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -100,7 +100,7 @@
     {
       "slot": 13,
       "id": "13-wellington-ferry-payout",
-      "title": "Wellington ferry payout",
+      "title": "Wellington Lightning tip-out",
       "megaApp": "hashpurse",
       "status": "planned"
     }

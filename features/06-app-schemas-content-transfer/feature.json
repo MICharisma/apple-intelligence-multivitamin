@@ -28,14 +28,14 @@
     {
       "slot": 3,
       "id": "03-hashpurse-to-chitbook-bridge",
-      "title": "Hashpurse→Chitbook IOU bridge",
+      "title": "Hashpurse→Chitbook cross-chain remainder",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-bounty-brief-schema",
-      "title": "Bounty brief schema",
+      "title": "Multi-chain bounty brief schema",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -56,7 +56,7 @@
     {
       "slot": 7,
       "id": "07-deedmark-to-hashpurse-seal",
-      "title": "Deedmark→Hashpurse seal release",
+      "title": "Deedmark→Hashpurse multi-chain seal",
       "megaApp": "deedmark",
       "status": "planned"
     },
@@ -69,16 +69,16 @@
     },
     {
       "slot": 9,
-      "id": "09-assay-to-deedmark-score",
-      "title": "Assay→Deedmark score card",
-      "megaApp": "assay-bench",
+      "id": "09-painted-bench-to-deedmark-score",
+      "title": "Painted Bench→Deedmark score card",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-rubric-pack-transfer",
       "title": "Rubric pack transfer",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -99,7 +99,7 @@
       "slot": 13,
       "id": "13-comparison-set-schema",
       "title": "Comparison set schema",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     }
   ]

@@ -28,14 +28,14 @@
     {
       "slot": 3,
       "id": "03-mlx-bounty-local",
-      "title": "MLX bounty local model",
+      "title": "MLX multi-chain bounty memo",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-coreai-split-helper",
-      "title": "CoreAI split helper",
+      "title": "CoreAI cross-chain split helper",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -69,16 +69,16 @@
     },
     {
       "slot": 9,
-      "id": "09-assay-backend-matrix",
-      "title": "Assay backend matrix",
-      "megaApp": "assay-bench",
+      "id": "09-bench-backend-matrix",
+      "title": "Bench backend matrix",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-partner-rubric-finetune-note",
       "title": "Partner rubric fine-tune note",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -98,7 +98,7 @@
     {
       "slot": 13,
       "id": "13-hashpurse-remote-partner",
-      "title": "Hashpurse remote partner",
+      "title": "Hashpurse partner fee-tone adapter",
       "megaApp": "hashpurse",
       "status": "planned"
     }

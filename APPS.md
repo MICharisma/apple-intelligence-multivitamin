@@ -5,10 +5,10 @@ Five coherent apps, one compensation theme. Every Multivitamin example lives ins
 | ID | Name | Compensation style |
 | --- | --- | --- |
 | `honorarium` | **Honorarium** | StoreKit / IAP tips, tiers, unlock packs, entitlements |
-| `hashpurse` | **Hashpurse** | Crypto bounties, splits, wallet-tracked payouts |
+| `hashpurse` | **Hashpurse** | Simulated multi-chain crypto bounties, splits, wallet-tracked payouts |
 | `chitbook` | **Chitbook** | Internal ledger: credits, IOUs, simple settlements |
 | `deedmark` | **Deedmark** | Certificates as rewards, backed by evidenced deeds |
-| `assay-bench` | **Assay Bench** | Identify and evaluate art, design, and concepts |
+| `painted-bench` | **Painted Bench** | Identify and evaluate art, design, and concepts |
 
 Shared package: `MultivitaminCatalog` indexes every example → host app → feature slot. See [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -52,37 +52,52 @@ Shared package: `MultivitaminCatalog` indexes every example → host app → fea
 
 ## 2. Hashpurse
 
-**One-liner.** A crypto compensation purse for bounties, multi-party splits, and wallet-tracked payouts across co-ops, festivals, and open-source desks.
+**One-liner.** A **simulated, local-only** multi-chain crypto compensation purse for bounties, multi-party splits, and wallet-tracked payouts — never live RPC, never real keys.
 
-**Real-world concept.** A Reykjavík geothermal co-op splits a repair bounty three ways; a Seoul webtoon studio pays panel cleanup in a tracked purse; a Buenos Aires print collective settles festival tip-outs on-chain-style (simulated locally — no live chain required for Multivitamin examples).
+**Real-world concept.** A Reykjavík geothermal co-op escrows a blade-repair bounty on **Base** and pays one signer on **Ethereum** and two on **Solana**; a Seoul webtoon desk splits panel cleanup across **Bitcoin Lightning** invoices and a **Base** purse; a Buenos Aires print collective settles festival tip-outs with per-chain fees and confirmation depths. Everything runs in a local simulator so Multivitamin examples stay safe and deterministic.
+
+**Simulation rules (hard).**
+- No live chain RPC, no broadcast, no seed phrases, no hardware wallets, no mainnet/testnet keys
+- Chain adapters are protocols with in-memory ledgers, canned fee schedules, and fake confirmation clocks
+- Addresses, tx ids, and invoices are vividly named fixtures (`base:0xheli-blade-19`, `lnbc1…reykjavik-crew`, `sol:MapoPanel7…`)
+
+**Supported simulated chains (first-class, not a single-chain app).**
+- **Ethereum** (L1) and **Base** (L2) — EVM addresses, gas / L2 fee markets, block confirmations
+- **Solana** — base58 addresses, prioritization fees, slot confirmations
+- **Bitcoin** and **Lightning** — on-chain UTXO payouts vs LN invoices / hold invoices for tips
+- Extensible `ChainID` / `ChainFamily` so later examples can add another L2 without rewriting entities
 
 **Primary settings (recurring).**
-- Hellisheiði Turbine Desk, Reykjavík — repair bounties
-- Mapo Webtoon Bench, Seoul — panel cleanup purses
-- Palermo Print Collective, Buenos Aires — festival splits
-- Wellington Ferry Co-op — crew tip-outs
-- Chiang Mai Loom Lab — craft bounty escrow
-- Tallinn Open Firmware Desk — OSS patch bounties
-- Lagos Market Radio — listener tip splits to hosts
-- Bergen Dockside Hack Night — wallet-tracked tool loans
+- Hellisheiði Turbine Desk, Reykjavík — Base escrow → multi-chain release
+- Mapo Webtoon Bench, Seoul — Solana + Lightning panel splits
+- Palermo Print Collective, Buenos Aires — Ethereum / Base festival tip-outs
+- Wellington Ferry Co-op — Lightning crew tip-outs with BTC settlement fallback
+- Chiang Mai Loom Lab — Solana craft bounty escrow
+- Tallinn Open Firmware Desk — Ethereum OSS patch bounties
+- Lagos Market Radio — Lightning listener tips split to host wallets on Base
+- Bergen Dockside Hack Night — cross-chain tool-loan payouts (simulated)
 
 **Core domain models / entities.**
-- `Wallet`, `BountyBrief`, `SplitPlan`, `PayoutLedgerEntry`, `EscrowHold`, `Signer`, `ChainMemo` (local simulation)
-- Amounts carry currency codes and optional satoshi/wei-style minor units for idiom variety
+- `Chain` / `ChainID` / `ChainFamily` (evm, solana, bitcoin, lightning)
+- `ChainAddress` (chain-scoped; never a bare string assumed universal)
+- `Wallet` (holds many `ChainAddress`es), `FeeQuote`, `ConfirmationPolicy`
+- `BountyBrief`, `EscrowHold` (pinned to a funding chain), `SplitPlan` / `SplitLeg` (each leg names a destination chain + address)
+- `PayoutLedgerEntry`, `SimulatedTx`, `LightningInvoice`, `Signer`, `ChainMemo`
+- Amounts use per-chain minor units (wei, lamports, sats) plus a display asset code
 
 **Compensation mechanics.**
-- Post bounty → hold escrow → release on evidence
-- Split N-ways with remainder rules
-- Wallet-tracked payouts with confirmation prompts
-- Cross-app transfer of a bounty brief into Deedmark (certificate) or Chitbook (IOU bridge)
+- Post bounty on a funding chain → simulated escrow → release legs may pay **different** chains
+- Split N-ways with per-leg chain/address/fee/confirmation rules and remainder policy
+- Fee quotes and confirmation policies are App Intent parameters / entity properties, not globals
+- Cross-app: Deedmark seal can unlock a multi-chain escrow release; Chitbook IOU bridges until a simulated chain pays
 
 **Apple Intelligence / App Intents fit.**
-- Entity queries over wallets and open bounties
-- `@AppIntent(.tool)` for “release escrow to signer”
-- App Skills for multi-step bounty fulfillment
-- PCC reasoning for contested split plans
-- Agentic flows that gather evidence then pay
-- Partner models for specialized risk copy (optional)
+- Entity queries over wallets, chains, open bounties, and pending multi-chain legs
+- `@AppIntent(.tool)` for “release escrow leg on chain X to address Y”
+- App Skills guiding Siri through chain pick → fee confirm → multi-leg release
+- PCC reasoning for contested cross-chain split plans
+- Agentic flows that gather evidence then pay across chains in the simulator
+- Partner models for specialized risk / fee-copy (optional)
 
 ---
 
@@ -156,34 +171,34 @@ Shared package: `MultivitaminCatalog` indexes every example → host app → fea
 
 ---
 
-## 5. Assay Bench
+## 5. Painted Bench
 
 **One-liner.** Identifies and evaluates remarkable art and concepts from artists and businesses — the critical desk that scores, compares, and explains why something is excellent.
 
-**Real-world concept.** An Albertina bench slip that assays an intaglio impression; a Seoul concept lab that scores a webtoon panel’s composition; a Buenos Aires studio that evaluates a festival poster series; a Cape Town listening room that assays a highlife arrangement. Compensation here is recognition and ranked critique that other mega-apps may treat as evidence or unlock criteria.
+**Real-world concept.** An Albertina bench slip that scores an intaglio impression; a Seoul concept lab that rates a webtoon panel’s composition; a Buenos Aires studio that evaluates a festival poster series; a Cape Town listening room that critiques a highlife arrangement. Compensation here is recognition and ranked critique that other mega-apps may treat as evidence or unlock criteria.
 
 **Primary settings (recurring).**
-- Albertina Bench, Vienna — impression assays
+- Albertina Bench, Vienna — impression score cards
 - Mapo Concept Lab, Seoul — panel composition scores
 - Palermo Poster Atelier, Buenos Aires — series evaluation
-- District Six Listening Room, Cape Town — arrangement assays
+- District Six Listening Room, Cape Town — arrangement critiques
 - Georgian National Museum Works on Paper, Tbilisi — commission quality
 - Kyoto Koto Workshop — timbre / form critiques
 - Lyon Design Coop — product-concept rubrics
 - Wellington Civic Gallery — public-art brief scoring
 
 **Core domain models / entities.**
-- `WorkUnderAssay`, `Rubric`, `ScoreCard`, `CritiqueNote`, `ArtistProfile`, `ConceptBrief`, `ComparisonSet`
+- `WorkOnBench`, `Rubric`, `ScoreCard`, `CritiqueNote`, `ArtistProfile`, `ConceptBrief`, `ComparisonSet`
 - Scores are structured (`@Generable`) with guided ranges, not free-float vibes
 
 **Compensation mechanics.**
-- Assay produces a score card that can mint a Deedmark certificate, unlock an Honorarium pack, or release a Hashpurse bounty
+- A Painted Bench score card can mint a Deedmark certificate, unlock an Honorarium pack, or release a Hashpurse (multi-chain) bounty
 - “Amazing” is operationalized by rubrics per medium (print, music, product concept, architecture brief)
 
 **Apple Intelligence / App Intents fit.**
 - `SystemLanguageModel` sessions with medium-specific instructions
 - `@Generable` / `@Guide` score cards and streaming partials
-- Tool calling (Vision for works, Spotlight for prior assays)
+- Tool calling (Vision for works, Spotlight for prior score cards)
 - `PrivateCloudComputeLanguageModel` for deep reasoning critiques (32K context, reasoning levels)
 - Agentic flows + `DynamicProfile` switching on-device ↔ PCC
 - `LanguageModel` protocol + partner / Core ML / MLX integrations
@@ -199,9 +214,9 @@ These bridges keep the five apps one theme without merging them:
 | Bridge | From → To | What moves |
 | --- | --- | --- |
 | Tip unlocks a seal | Honorarium → Deedmark | Entitlement proves eligibility to mint |
-| Certificate releases bounty | Deedmark → Hashpurse | Seal is escrow evidence |
-| Assay becomes certificate | Assay Bench → Deedmark | Score card above threshold |
-| IOU bridges a split | Chitbook → Hashpurse | Local chit until wallet pays |
-| Offering transfer | Honorarium ↔ Assay Bench | App Schema content transfer of a pack tied to a scored work |
+| Certificate releases bounty | Deedmark → Hashpurse | Seal is multi-chain escrow evidence |
+| Score becomes certificate | Painted Bench → Deedmark | Score card above threshold |
+| IOU bridges a split | Chitbook → Hashpurse | Local chit until a simulated chain pays |
+| Offering transfer | Honorarium ↔ Painted Bench | App Schema content transfer of a pack tied to a scored work |
 
 App Schemas and Spotlight indexing are the primary transfer surfaces; examples that use a bridge still name a **single host** mega-app (the one that owns the primary type) and mention the peer in the scenario text.

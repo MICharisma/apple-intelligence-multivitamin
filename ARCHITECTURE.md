@@ -38,14 +38,14 @@ AppleIntelligenceMultivitamin.xcworkspace
 │   ├── Hashpurse/
 │   ├── Chitbook/
 │   ├── Deedmark/
-│   └── AssayBench/
+│   └── PaintedBench/
 ├── Packages/
 │   ├── MultivitaminCatalog/          # shared index + lesson metadata types
 │   ├── HonorariumKit/
 │   ├── HashpurseKit/
 │   ├── ChitbookKit/
 │   ├── DeedmarkKit/
-│   ├── AssayBenchKit/
+│   ├── PaintedBenchKit/
 │   └── MultivitaminSupport/          # tiny shared UI + verification helpers
 ├── features/                         # Multivitamin format (scenario folders)
 │   └── NN-feature-slug/
@@ -60,7 +60,9 @@ AppleIntelligenceMultivitamin.xcworkspace
     └── AppIntentsScaffolding/        # XCUITest + AppIntentsTesting bundles (macOS only)
 ```
 
-The workspace and package manifests are **planned** in this PR as prose + path conventions. Agents create them when bottling begins so this PR stays a readable architecture pass.
+The workspace and package manifests are **planned** in this PR as prose + path conventions so the architecture pass stays readable.
+
+**PR #2 (next):** land an empty `AppleIntelligenceMultivitamin.xcworkspace` with five app targets (`Honorarium`, `Hashpurse`, `Chitbook`, `Deedmark`, `PaintedBench`) and the `*Kit` / `MultivitaminCatalog` / `MultivitaminSupport` Swift package scaffold — still without bottling feature 01. Feature implementation starts only after that scaffold exists.
 
 ## Mega-app ↔ package convention
 
@@ -114,7 +116,7 @@ For feature `05`, scenario `03`, hosted by Deedmark:
 | --- | --- | --- |
 | Agent A | `features/01-…` + Honorarium examples only | HashpurseKit |
 | Agent B | `features/03-…` + Chitbook entity queries | HonorariumKit |
-| Agent C | `features/14-…` + AssayBench PCC | DeedmarkKit |
+| Agent C | `features/14-…` + PaintedBench PCC | DeedmarkKit |
 | Integration | `MultivitaminCatalog` registration + workspace project file | scenario prose |
 
 When two examples in the same feature sit in different mega-apps, two agents can bottle them concurrently as long as each only touches its kit leaf and its scenario folder.
@@ -126,13 +128,17 @@ Every feature has thirteen scenarios. Each scenario names exactly one **host** m
 | Feature band | Natural hosts | Why |
 | --- | --- | --- |
 | 01–04 App Intents core, dialogs, entities, shortcuts | All five; denser in Honorarium + Chitbook | Actions and queries need product nouns |
-| 05–06 Spotlight + App Schemas | Deedmark + Honorarium + Assay Bench | Indexing certificates/works; transfer offerings |
+| 05–06 Spotlight + App Schemas | Deedmark + Honorarium + Painted Bench | Indexing certificates/works; transfer offerings |
 | 07–09 Siri tools, Skills, AppIntentsTesting | Hashpurse + Deedmark + Chitbook | Multi-step pay / seal / settle |
-| 10–13 On-device model, Generable, tools, images | Assay Bench + Deedmark | Critique + evidence photos |
-| 14–16 PCC, agents, model abstraction | Assay Bench + Hashpurse | Deep reasoning, DynamicProfile, partners |
-| 17–18 Evaluations + debugging / `fm` | Assay Bench lead; others sample | Rubrics and profiling need a critical desk |
+| 10–13 On-device model, Generable, tools, images | Painted Bench + Deedmark | Critique + evidence photos |
+| 14–16 PCC, agents, model abstraction | Painted Bench + Hashpurse | Deep reasoning, DynamicProfile, partners |
+| 17–18 Evaluations + debugging / `fm` | Painted Bench lead; others sample | Rubrics and profiling need a critical desk |
 
 Exact per-slot hosts are in [CATALOG.md](CATALOG.md) and `multivitamin.json`.
+
+## Hashpurse multi-chain (simulated)
+
+Hashpurse is **local/simulated only** (no live RPC, no real keys) and **multi-chain by design**. Domain types (`Chain`, `ChainAddress`, `FeeQuote`, `ConfirmationPolicy`, `SplitLeg`, …) and catalog examples must exercise several realistic chains (Ethereum, Base, Solana, Bitcoin, Lightning) rather than assuming one chain. See [APPS.md](APPS.md#2-hashpurse).
 
 ## Multivitamin catalog format
 
@@ -146,7 +152,7 @@ Root `multivitamin.json` follows the family shape used by Terminal Multivitamin,
   "grammar": "swift",
   "repo": "MICharisma/apple-intelligence-multivitamin",
   "theme": "compensation",
-  "megaApps": [ "honorarium", "hashpurse", "chitbook", "deedmark", "assay-bench" ],
+  "megaApps": [ "honorarium", "hashpurse", "chitbook", "deedmark", "painted-bench" ],
   "features": [ "01-app-intent-actions", "…" ],
   "examples": [ { "feature": "01-app-intent-actions", "id": "01-…", "megaApp": "honorarium", "status": "planned", "…": "…" } ]
 }

@@ -27,14 +27,14 @@
     {
       "slot": 3,
       "id": "03-turbine-blade-photo-bounty",
-      "title": "Turbine blade photo bounty",
+      "title": "Turbine photo → Base bounty",
       "megaApp": "hashpurse",
       "status": "planned"
     },
     {
       "slot": 4,
       "id": "04-webtoon-panel-purse",
-      "title": "Webtoon panel purse",
+      "title": "Webtoon panel multi-chain purse",
       "megaApp": "hashpurse",
       "status": "planned"
     },
@@ -70,14 +70,14 @@
       "slot": 9,
       "id": "09-albertina-impression-read",
       "title": "Albertina impression read",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
       "slot": 10,
       "id": "10-poster-series-triptych",
       "title": "Poster series triptych",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     },
     {
@@ -98,7 +98,7 @@
       "slot": 13,
       "id": "13-civic-maquette-photo",
       "title": "Civic maquette photo",
-      "megaApp": "assay-bench",
+      "megaApp": "painted-bench",
       "status": "planned"
     }
   ]
