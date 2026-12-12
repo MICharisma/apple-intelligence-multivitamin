@@ -64,6 +64,20 @@ The workspace and package manifests are **planned** in this PR as prose + path c
 
 **PR #2 (next):** land an empty `AppleIntelligenceMultivitamin.xcworkspace` with five app targets (`Honorarium`, `Hashpurse`, `Chitbook`, `Deedmark`, `PaintedBench`) and the `*Kit` / `MultivitaminCatalog` / `MultivitaminSupport` Swift package scaffold — still without bottling feature 01. Feature implementation starts only after that scaffold exists.
 
+## Per-app design specs
+
+Deep product designs (UX, domain types, StoreKit / ledger / seal models, Skills, PCC routing, bottling order) live under `docs/apps/` so they can iterate without touching the empty workspace scaffold:
+
+| App | Design doc |
+| --- | --- |
+| Honorarium | [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md) |
+| Hashpurse | *(pending)* |
+| Chitbook | *(pending)* |
+| Deedmark | *(pending)* |
+| Painted Bench | *(pending)* |
+
+[APPS.md](APPS.md) stays the one-page sketch per mega-app; `docs/apps/*-design.md` is what Mike reviews before that app’s examples are bottled.
+
 ## Mega-app ↔ package convention
 
 Each mega-app is an app target that depends only on:
