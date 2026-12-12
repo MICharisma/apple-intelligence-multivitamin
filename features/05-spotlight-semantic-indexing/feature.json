@@ -1,0 +1,106 @@
+{
+  "id": "05-spotlight-semantic-indexing",
+  "title": "Spotlight semantic indexing and onscreen awareness",
+  "summary": "IndexedEntity, semantic search, and onscreen content awareness.",
+  "covers": [
+    "IndexedEntity",
+    "CSSearchableItem",
+    "onscreen awareness",
+    "AssistantSchemas"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-lisbon-pack-indexed-entity",
+      "title": "Lisbon pack IndexedEntity",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-cape-town-entitlement-index",
+      "title": "Cape Town entitlement index",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-seoul-bounty-semantic",
+      "title": "Seoul multi-chain bounty index",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-wellington-wallet-index",
+      "title": "Wellington chain-address index",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-fabriano-chit-index",
+      "title": "Fabriano chit index",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-tbilisi-iou-reindex",
+      "title": "Tbilisi IOU reindex",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-kiyomizu-certificate-index",
+      "title": "Kiyomizu certificate index",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-kiyomizu-onscreen-photo",
+      "title": "Kiyomizu onscreen photo awareness",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-albertina-work-index",
+      "title": "Albertina work index",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-mapo-scorecard-index",
+      "title": "Mapo scorecard index",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-lyon-offering-onscreen",
+      "title": "Lyon offering onscreen",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-accra-evidence-index",
+      "title": "Accra evidence index",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-palermo-poster-onscreen",
+      "title": "Palermo poster onscreen",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    }
+  ]
+}

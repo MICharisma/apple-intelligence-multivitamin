@@ -1,0 +1,106 @@
+{
+  "id": "08-app-skills",
+  "title": "App Skills for multi-step Siri orchestration",
+  "summary": "Skills.skillsbundle with SKILL.md guiding multi-tool workflows.",
+  "covers": [
+    "Skills.skillsbundle",
+    "SKILL.md",
+    "frontmatter name/description",
+    "multi-step orchestration guidance"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-belem-christmas-fulfillment",
+      "title": "Belém Christmas fulfillment skill",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-kyoto-lesson-tier-skill",
+      "title": "Kyoto lesson-tier skill",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-turbine-bounty-lifecycle",
+      "title": "Turbine multi-chain bounty skill",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-festival-tip-out-skill",
+      "title": "Festival cross-chain tip-out skill",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-fabriano-shift-close",
+      "title": "Fabriano shift-close skill",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-quince-overtime-skill",
+      "title": "Quince overtime skill",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-dawn-sweep-certification",
+      "title": "Dawn-sweep certification skill",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-accra-agent-report-skill",
+      "title": "Accra agent-report skill",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-albertina-bench-to-seal",
+      "title": "Albertina bench-to-seal skill",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-poster-series-critique-skill",
+      "title": "Poster series critique skill",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-family-seat-onboarding",
+      "title": "Family seat onboarding skill",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-neighbor-iou-skill",
+      "title": "Neighbor IOU skill",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-loom-bounty-skill",
+      "title": "Loom Solana bounty skill",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

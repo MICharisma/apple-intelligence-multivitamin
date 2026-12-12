@@ -1,0 +1,32 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+Packages/*/Package.resolved
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Agent / local
+.cursor/
+*.log
+/tmp/
+
+# Python helper caches
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,106 @@
+{
+  "id": "09-app-intents-testing",
+  "title": "AppIntentsTesting for intents and queries",
+  "summary": "Out-of-process AppIntentsTesting scaffolding for agents (not product UI).",
+  "covers": [
+    "AppIntentsTesting",
+    "XCUITest bundle",
+    "intent-by-name APIs",
+    "entity query tests"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-tip-intent-by-name",
+      "title": "Tip intent by name",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-unlock-parameter-injection",
+      "title": "Unlock parameter injection",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-bounty-query-test",
+      "title": "Bounty query by chain test",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-split-confirmation-path",
+      "title": "Cross-chain split confirmation path",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-chit-enumerable-test",
+      "title": "Chit enumerable test",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-iou-return-value-test",
+      "title": "IOU return value test",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-certificate-intent-test",
+      "title": "Certificate intent test",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-revoke-dialog-test",
+      "title": "Revoke dialog test",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-bench-critique-intent-smoke",
+      "title": "Bench critique intent smoke",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-rubric-query-miss",
+      "title": "Rubric query miss",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-entitlement-gate-test",
+      "title": "Entitlement gate test",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-settlement-pair-test",
+      "title": "Settlement pair test",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-wallet-enumerable-stable-ids",
+      "title": "Multi-chain wallet stable ids",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

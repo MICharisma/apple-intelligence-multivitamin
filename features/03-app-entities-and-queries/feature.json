@@ -1,0 +1,107 @@
+{
+  "id": "03-app-entities-and-queries",
+  "title": "AppEntity modeling and EntityQuery variants",
+  "summary": "AppEntity, EntityQuery, EntityStringQuery, EnumerableEntityQuery.",
+  "covers": [
+    "AppEntity",
+    "EntityQuery",
+    "EntityStringQuery",
+    "EnumerableEntityQuery",
+    "EntityProperty"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-lisbon-offering-entity",
+      "title": "Lisbon offering entity",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-cape-town-patron-string-query",
+      "title": "Cape Town patron string query",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-reykjavik-wallet-enumerable",
+      "title": "Reykjavík multi-chain wallet enumerable",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-seoul-bounty-property-query",
+      "title": "Seoul bounty-by-chain property query",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-fabriano-chit-entity",
+      "title": "Fabriano chit entity",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-tbilisi-counterparty-string",
+      "title": "Tbilisi counterparty string query",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-kiyomizu-certificate-query",
+      "title": "Kiyomizu certificate query",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-wellington-evidence-enumerable",
+      "title": "Wellington evidence enumerable",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-albertina-work-entity",
+      "title": "Albertina work entity",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-buenos-aires-rubric-query",
+      "title": "Buenos Aires rubric query",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-bergen-entitlement-property",
+      "title": "Bergen entitlement property query",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-la-paz-tally-enumerable",
+      "title": "La Paz tally enumerable",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-tallinn-signer-string",
+      "title": "Tallinn signer + chain string query",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}

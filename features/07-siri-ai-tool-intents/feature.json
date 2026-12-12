@@ -1,0 +1,107 @@
+{
+  "id": "07-siri-ai-tool-intents",
+  "title": "Siri AI tool intents and generable / transient entities",
+  "summary": "@AppIntent(.tool), visibility, @AppEntity(.generable), TransientAppEntity.",
+  "covers": [
+    "@AppIntent(.tool)",
+    "visibility: .internal",
+    "@AppEntity(.generable)",
+    "TransientAppEntity",
+    "ToolIntent metadata"
+  ],
+  "built": 0,
+  "total": 13,
+  "examples": [
+    {
+      "slot": 1,
+      "id": "01-belem-tip-tool",
+      "title": "Belém tip as tool",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "id": "02-kyoto-entitlement-internal",
+      "title": "Kyoto entitlement internal tool",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "id": "03-turbine-release-tool",
+      "title": "Turbine multi-leg release tool",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "id": "04-split-preview-transient",
+      "title": "Cross-chain split preview transient",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "id": "05-chit-balance-tool",
+      "title": "Chit balance tool",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "id": "06-iou-draft-generable-entity",
+      "title": "IOU draft generable entity",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "id": "07-dawn-seal-tool",
+      "title": "Dawn seal tool",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "id": "08-draft-certificate-transient",
+      "title": "Draft certificate transient",
+      "megaApp": "deedmark",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "id": "09-start-bench-critique-tool",
+      "title": "Start bench critique tool",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "id": "10-score-partial-generable-entity",
+      "title": "Score partial generable entity",
+      "megaApp": "painted-bench",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "id": "11-restore-purchases-internal",
+      "title": "Restore purchases internal",
+      "megaApp": "honorarium",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "id": "12-settle-pair-tool",
+      "title": "Settle pair tool",
+      "megaApp": "chitbook",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "id": "13-payout-memo-generable",
+      "title": "Multi-chain payout memo generable",
+      "megaApp": "hashpurse",
+      "status": "planned"
+    }
+  ]
+}
