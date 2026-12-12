@@ -1,0 +1,316 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DFDF75C433E6D82F94DB9E8B /* PaintedBenchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D7E0A7EC5FC977AD2B0A1A /* PaintedBenchApp.swift */; };
+		84A31E525BF15A1AC1FA2310 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0ED81861C068DA78721EB419 /* Assets.xcassets */; };
+		1F7A924ADFD51B3DDF48AEED /* MultivitaminCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 973E39622B0A3936454F6C36 /* MultivitaminCatalog */; };
+		A52D7F70F0C7FC32E9324350 /* MultivitaminSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 055922B2B04316F6BD2AEBF7 /* MultivitaminSupport */; };
+		2E1503DE3E3D5055AB36BA5F /* PaintedBenchKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1C41E1BCAC892FDEE87DB16D /* PaintedBenchKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A0D7E0A7EC5FC977AD2B0A1A /* PaintedBenchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintedBenchApp.swift; sourceTree = "<group>"; };
+		0ED81861C068DA78721EB419 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C206D29FD54D085E4B13A4F3 /* PaintedBench.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PaintedBench.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3601E6955B05A7A21BBC554B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2E1503DE3E3D5055AB36BA5F /* PaintedBenchKit in Frameworks */,
+				1F7A924ADFD51B3DDF48AEED /* MultivitaminCatalog in Frameworks */,
+				A52D7F70F0C7FC32E9324350 /* MultivitaminSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		298588178A36AAB3299A12C6 = {
+			isa = PBXGroup;
+			children = (
+				6094804D50F2FAE966BC71BF /* PaintedBench */,
+				2A7111783D468E514EA84941 /* Packages */,
+				D1DB08F21A19D214CD1816E9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6094804D50F2FAE966BC71BF /* PaintedBench */ = {
+			isa = PBXGroup;
+			children = (
+				A0D7E0A7EC5FC977AD2B0A1A /* PaintedBenchApp.swift */,
+				0ED81861C068DA78721EB419 /* Assets.xcassets */,
+			);
+			name = PaintedBench;
+			sourceTree = "<group>";
+		};
+		2A7111783D468E514EA84941 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		D1DB08F21A19D214CD1816E9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C206D29FD54D085E4B13A4F3 /* PaintedBench.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E640AA0E7098817D9C3A62FD /* PaintedBench */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF3928FB7CC3886CA45654E0 /* Build configuration list for PBXNativeTarget "PaintedBench" */;
+			buildPhases = (
+				786DB3CABDD1F5EAA3006CF5 /* Sources */,
+				3601E6955B05A7A21BBC554B /* Frameworks */,
+				5E374C98C5FE7637AB6AC008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PaintedBench;
+			packageProductDependencies = (
+				1C41E1BCAC892FDEE87DB16D /* PaintedBenchKit */,
+				973E39622B0A3936454F6C36 /* MultivitaminCatalog */,
+				055922B2B04316F6BD2AEBF7 /* MultivitaminSupport */,
+			);
+			productName = PaintedBench;
+			productReference = C206D29FD54D085E4B13A4F3 /* PaintedBench.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6AA5BD07511E6B13BDDDF439 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					E640AA0E7098817D9C3A62FD = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = D0755ADFB9930E61AC30C00A /* Build configuration list for PBXProject "PaintedBench" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 298588178A36AAB3299A12C6;
+			packageReferences = (
+				EB1BF60522E0CAFDD73A2168 /* XCLocalSwiftPackageReference "../../Packages/PaintedBenchKit" */,
+				C12A074A327AE05F41251BB1 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */,
+				2902681B0C12303F9FCC1457 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */,
+			);
+			productRefGroup = D1DB08F21A19D214CD1816E9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E640AA0E7098817D9C3A62FD /* PaintedBench */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5E374C98C5FE7637AB6AC008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84A31E525BF15A1AC1FA2310 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		786DB3CABDD1F5EAA3006CF5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DFDF75C433E6D82F94DB9E8B /* PaintedBenchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D075722A42B13C3128540680 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Debug;
+		};
+		18BC52B476573FDFC3A311BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Release;
+		};
+		8A37B40B0963CA5700F8793D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Painted Bench";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.PaintedBench;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2BA68069B32D1105E52D6EAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Painted Bench";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.PaintedBench;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D0755ADFB9930E61AC30C00A /* Build configuration list for PBXProject "PaintedBench" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D075722A42B13C3128540680 /* Debug */,
+				18BC52B476573FDFC3A311BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF3928FB7CC3886CA45654E0 /* Build configuration list for PBXNativeTarget "PaintedBench" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A37B40B0963CA5700F8793D /* Debug */,
+				2BA68069B32D1105E52D6EAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		EB1BF60522E0CAFDD73A2168 /* XCLocalSwiftPackageReference "../../Packages/PaintedBenchKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/PaintedBenchKit;
+		};
+		C12A074A327AE05F41251BB1 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/MultivitaminCatalog;
+		};
+		2902681B0C12303F9FCC1457 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/MultivitaminSupport;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C41E1BCAC892FDEE87DB16D /* PaintedBenchKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EB1BF60522E0CAFDD73A2168 /* XCLocalSwiftPackageReference "../../Packages/PaintedBenchKit" */;
+			productName = PaintedBenchKit;
+		};
+		973E39622B0A3936454F6C36 /* MultivitaminCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C12A074A327AE05F41251BB1 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */;
+			productName = MultivitaminCatalog;
+		};
+		055922B2B04316F6BD2AEBF7 /* MultivitaminSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2902681B0C12303F9FCC1457 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */;
+			productName = MultivitaminSupport;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6AA5BD07511E6B13BDDDF439 /* Project object */;
+}

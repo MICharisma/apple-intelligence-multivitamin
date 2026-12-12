@@ -33,8 +33,9 @@ ledger, certificates backed by evidence, and Painted Bench critiques. Every
 scenario uses vivid,
 domain-meaningful names. You will not find `foo`, `bar`, or `com.example` here.
 
-**PR #1 is architecture and catalog only.** No feature implementation code yet —
-Mike reviews the mega-app map and the 234-example roster before agents bottle.
+**PR #2 lands the empty Xcode workspace + kit scaffold.** Feature examples are
+still unbottled (`0 of 234`); agents start implementing only after Mike opens
+`AppleIntelligenceMultivitamin.xcworkspace` on Xcode 27 and confirms the shell.
 
 ## Mega-apps
 
@@ -73,22 +74,34 @@ Full designs: [APPS.md](APPS.md). Workspace layout and agent conventions: [ARCHI
 
 ## Scaffolding sequence
 
-1. **PR #1 (this)** — architecture + 234-example catalog (no Xcode project yet).
-2. **PR #2** — empty `AppleIntelligenceMultivitamin.xcworkspace`, five app targets, and `*Kit` Swift package scaffold.
+1. **PR #1** — architecture + 234-example catalog.
+2. **PR #2 (this)** — empty `AppleIntelligenceMultivitamin.xcworkspace`, five app targets, and `*Kit` / shared Swift package scaffold.
 3. **Later PRs** — bottle features starting at 01, one coherent slice at a time.
+
+## Workspace & schemes
+
+| Scheme | Bundle ID | Kit package |
+| --- | --- | --- |
+| `Honorarium` | `studio.micharisma.Honorarium` | `HonorariumKit` |
+| `Hashpurse` | `studio.micharisma.Hashpurse` | `HashpurseKit` |
+| `Chitbook` | `studio.micharisma.Chitbook` | `ChitbookKit` |
+| `Deedmark` | `studio.micharisma.Deedmark` | `DeedmarkKit` |
+| `PaintedBench` | `studio.micharisma.PaintedBench` | `PaintedBenchKit` |
+
+Shared packages: `MultivitaminCatalog`, `MultivitaminSupport`. Regenerate the shell with `python3 scripts/scaffold_workspace.py` if layout conventions change (does not bottle examples).
 
 ## Local verification (macOS + Xcode 27)
 
 Linux cloud VMs cannot compile Apple SDKs. On a Mac:
 
 ```sh
-# Catalog consistency (also safe on Linux)
+# Catalog + scaffold shape (also safe on Linux)
 python3 scripts/validate_catalog.py
+python3 scripts/validate_scaffold.py
 
-# After PR #2 lands the empty workspace + kit scaffold:
-# open AppleIntelligenceMultivitamin.xcworkspace
-# xcodebuild -scheme Honorarium -destination 'platform=iOS Simulator,name=iPhone 17' build
-# xcodebuild -scheme PaintedBench -destination 'platform=macOS' test
+open AppleIntelligenceMultivitamin.xcworkspace
+xcodebuild -workspace AppleIntelligenceMultivitamin.xcworkspace -scheme Honorarium -destination 'platform=iOS Simulator,name=iPhone 17' build
+xcodebuild -workspace AppleIntelligenceMultivitamin.xcworkspace -scheme PaintedBench -destination 'platform=macOS' build
 ```
 
 See the full verification plan in [ARCHITECTURE.md](ARCHITECTURE.md#verification-plan-linux-cannot-compile-apple-sdks).

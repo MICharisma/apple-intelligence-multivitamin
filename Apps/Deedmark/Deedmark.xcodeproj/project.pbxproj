@@ -1,0 +1,316 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A579D9E0C959A89E137DDF19 /* DeedmarkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05552EEA31EDCC3CF0BDB488 /* DeedmarkApp.swift */; };
+		3532C71254F588850001908B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EEED37DF0D8803CC1FC8B94F /* Assets.xcassets */; };
+		7319E843E682E1AA00BC3988 /* MultivitaminCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = F135D43244287D10202A32A7 /* MultivitaminCatalog */; };
+		C9466E0D31D5DD7B83D0A909 /* MultivitaminSupport in Frameworks */ = {isa = PBXBuildFile; productRef = C815E5DBC08B45EE6E88A3B2 /* MultivitaminSupport */; };
+		B53E1943FD88FC28332D627B /* DeedmarkKit in Frameworks */ = {isa = PBXBuildFile; productRef = BF1B9A34F58AA96431871F43 /* DeedmarkKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05552EEA31EDCC3CF0BDB488 /* DeedmarkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeedmarkApp.swift; sourceTree = "<group>"; };
+		EEED37DF0D8803CC1FC8B94F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A19BEA4B49D82EC78C3B64CB /* Deedmark.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Deedmark.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D85DC67F98C4841EF72EC497 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B53E1943FD88FC28332D627B /* DeedmarkKit in Frameworks */,
+				7319E843E682E1AA00BC3988 /* MultivitaminCatalog in Frameworks */,
+				C9466E0D31D5DD7B83D0A909 /* MultivitaminSupport in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		11EC99C0C0D2B1799FA19AA9 = {
+			isa = PBXGroup;
+			children = (
+				1B74605BA1B18C89E320974A /* Deedmark */,
+				07E857B9068B9FE3E6B99A12 /* Packages */,
+				CAB3466C976BFDC2D3562E1E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B74605BA1B18C89E320974A /* Deedmark */ = {
+			isa = PBXGroup;
+			children = (
+				05552EEA31EDCC3CF0BDB488 /* DeedmarkApp.swift */,
+				EEED37DF0D8803CC1FC8B94F /* Assets.xcassets */,
+			);
+			name = Deedmark;
+			sourceTree = "<group>";
+		};
+		07E857B9068B9FE3E6B99A12 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		CAB3466C976BFDC2D3562E1E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A19BEA4B49D82EC78C3B64CB /* Deedmark.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C949B208827B792A25006EB7 /* Deedmark */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BAFB1B46D9D6B76FDEC5DEB5 /* Build configuration list for PBXNativeTarget "Deedmark" */;
+			buildPhases = (
+				2D17C0CAA1C324B4D6B92C41 /* Sources */,
+				D85DC67F98C4841EF72EC497 /* Frameworks */,
+				15AB9CFB0EAFD62C86147073 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Deedmark;
+			packageProductDependencies = (
+				BF1B9A34F58AA96431871F43 /* DeedmarkKit */,
+				F135D43244287D10202A32A7 /* MultivitaminCatalog */,
+				C815E5DBC08B45EE6E88A3B2 /* MultivitaminSupport */,
+			);
+			productName = Deedmark;
+			productReference = A19BEA4B49D82EC78C3B64CB /* Deedmark.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B25A66CAA045902598A49EC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					C949B208827B792A25006EB7 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 4F5ADB9D708641A6BDEF9449 /* Build configuration list for PBXProject "Deedmark" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 11EC99C0C0D2B1799FA19AA9;
+			packageReferences = (
+				FD581EFB3BBC7D22323E9745 /* XCLocalSwiftPackageReference "../../Packages/DeedmarkKit" */,
+				02662FB6C52517D8CA12DE6F /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */,
+				443458D7E9896CF0E9C99073 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */,
+			);
+			productRefGroup = CAB3466C976BFDC2D3562E1E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C949B208827B792A25006EB7 /* Deedmark */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15AB9CFB0EAFD62C86147073 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3532C71254F588850001908B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2D17C0CAA1C324B4D6B92C41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A579D9E0C959A89E137DDF19 /* DeedmarkApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B441560868AB4F0194C0D70D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Debug;
+		};
+		062D49234C01BA0BD90388B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+			};
+			name = Release;
+		};
+		E28B378E80F9542D9132F894 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Deedmark";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Deedmark;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C90776D6335FF844EDD57A04 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Deedmark";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Deedmark;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4F5ADB9D708641A6BDEF9449 /* Build configuration list for PBXProject "Deedmark" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B441560868AB4F0194C0D70D /* Debug */,
+				062D49234C01BA0BD90388B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BAFB1B46D9D6B76FDEC5DEB5 /* Build configuration list for PBXNativeTarget "Deedmark" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E28B378E80F9542D9132F894 /* Debug */,
+				C90776D6335FF844EDD57A04 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		FD581EFB3BBC7D22323E9745 /* XCLocalSwiftPackageReference "../../Packages/DeedmarkKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/DeedmarkKit;
+		};
+		02662FB6C52517D8CA12DE6F /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/MultivitaminCatalog;
+		};
+		443458D7E9896CF0E9C99073 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/MultivitaminSupport;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BF1B9A34F58AA96431871F43 /* DeedmarkKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FD581EFB3BBC7D22323E9745 /* XCLocalSwiftPackageReference "../../Packages/DeedmarkKit" */;
+			productName = DeedmarkKit;
+		};
+		F135D43244287D10202A32A7 /* MultivitaminCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 02662FB6C52517D8CA12DE6F /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */;
+			productName = MultivitaminCatalog;
+		};
+		C815E5DBC08B45EE6E88A3B2 /* MultivitaminSupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 443458D7E9896CF0E9C99073 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */;
+			productName = MultivitaminSupport;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2B25A66CAA045902598A49EC /* Project object */;
+}
