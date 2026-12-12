@@ -46,7 +46,7 @@ Mike reviews the mega-app map and the 234-example roster before agents bottle.
 | [Deedmark](APPS.md#4-deedmark) | Certificates | Seals for favors, evidenced by messages, photos, posts, agent reports |
 | [Painted Bench](APPS.md#5-painted-bench) | Recognition / critique | Identify and evaluate remarkable art and concepts |
 
-Full designs: [APPS.md](APPS.md). Workspace layout and agent conventions: [ARCHITECTURE.md](ARCHITECTURE.md). Full roster: [CATALOG.md](CATALOG.md) / [multivitamin.json](multivitamin.json).
+Full designs: [APPS.md](APPS.md). Honorarium deep design: [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md). Workspace layout and agent conventions: [ARCHITECTURE.md](ARCHITECTURE.md). Full roster: [CATALOG.md](CATALOG.md) / [multivitamin.json](multivitamin.json).
 
 ## Features (0 of 13 bottled each)
 
@@ -73,9 +73,10 @@ Full designs: [APPS.md](APPS.md). Workspace layout and agent conventions: [ARCHI
 
 ## Scaffolding sequence
 
-1. **PR #1 (this)** — architecture + 234-example catalog (no Xcode project yet).
-2. **PR #2** — empty `AppleIntelligenceMultivitamin.xcworkspace`, five app targets, and `*Kit` Swift package scaffold.
-3. **Later PRs** — bottle features starting at 01, one coherent slice at a time.
+1. **PR #1** — architecture + 234-example catalog (merged).
+2. **PR #2** — empty `AppleIntelligenceMultivitamin.xcworkspace`, five app targets, and `*Kit` Swift package scaffold (parallel).
+3. **Per-app design PRs** — deep UX / domain / Skills designs under `docs/apps/` (Honorarium first) before bottling that app.
+4. **Later PRs** — bottle features starting at 01, one coherent slice at a time.
 
 ## Local verification (macOS + Xcode 27)
 

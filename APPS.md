@@ -16,6 +16,8 @@ Shared package: `MultivitaminCatalog` indexes every example → host app → fea
 
 ## 1. Honorarium
 
+**Detailed design (review):** [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md) — product UX, StoreKit 2 domain model, all 54 example blueprints, Skills, on-device vs PCC, evaluations, and bottling order.
+
 **One-liner.** A StoreKit-backed tip and unlock desk for ateliers, schools, workshops, and small venues that compensate people with paid tiers, tip jars, and unlockable packs.
 
 **Real-world concept.** Think of a Portuguese pastelaria that unlocks a Christmas-order pack after a tip, a Kyoto shamisen school that sells lesson tiers, or a Cape Town jazz club that entitles members to backstage setlists. Compensation is Apple's commerce stack: products, subscriptions, consumable tips, non-consumable unlocks, and entitlement checks.
