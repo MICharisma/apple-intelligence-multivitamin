@@ -1,6 +1,8 @@
 # Architecture
 
-Spec-only for PR #1. No feature implementation code lands until Mike signs off on the mega-app map and the 234-example roster.
+PR #2 lands the empty Xcode workspace, five mega-app targets, and `*Kit` /
+shared Swift package scaffold. No Multivitamin feature examples are bottled yet
+(`Examples/FNN/` trees stay empty until later PRs).
 
 ## Goals
 
@@ -60,9 +62,18 @@ AppleIntelligenceMultivitamin.xcworkspace
     └── AppIntentsScaffolding/        # XCUITest + AppIntentsTesting bundles (macOS only)
 ```
 
-The workspace and package manifests are **planned** in this PR as prose + path conventions so the architecture pass stays readable.
+The workspace and package manifests now exist on disk:
 
-**PR #2 (next):** land an empty `AppleIntelligenceMultivitamin.xcworkspace` with five app targets (`Honorarium`, `Hashpurse`, `Chitbook`, `Deedmark`, `PaintedBench`) and the `*Kit` / `MultivitaminCatalog` / `MultivitaminSupport` Swift package scaffold — still without bottling feature 01. Feature implementation starts only after that scaffold exists.
+| Artifact | Path |
+| --- | --- |
+| Workspace | `AppleIntelligenceMultivitamin.xcworkspace` |
+| App projects | `Apps/<Name>/<Name>.xcodeproj` (shared schemes match target names) |
+| Kits + shared packages | `Packages/<Name>/Package.swift` |
+| Scaffold generator | `scripts/scaffold_workspace.py` (idempotent; does not bottle examples) |
+
+SDK settings on every app target and package: Swift **6.2**, iOS **27.0**, macOS **27.0**, strict concurrency. Bundle IDs use `studio.micharisma.<AppName>` (never `com.example`).
+
+**Next:** bottle features starting at 01 into the declared kit `Examples/FNN/…` paths. Do not invent new workspace/package roots without updating this document.
 
 ## Mega-app ↔ package convention
 
@@ -165,8 +176,9 @@ Per-feature `feature.json` and per-lesson `lesson.json` arrive when a feature is
 ### On every PR (Linux cloud / CI)
 
 1. `python3 scripts/validate_catalog.py` — counts 18×13, unique IDs, valid mega-app hosts, folder/pointer consistency when folders exist.
-2. Markdown link check for `features/*/README.md` once stubs exist.
-3. No `xcodebuild`, no `swift build` against iOS/macOS SDKs.
+2. `python3 scripts/validate_scaffold.py` — workspace refs, app/kit manifests, Swift 6.2 / iOS 27 / macOS 27 settings, no bottled `Examples/FNN` trees yet.
+3. Markdown link check for `features/*/README.md` once stubs exist.
+4. No `xcodebuild`, no `swift build` against iOS/macOS SDKs.
 
 ### On a Mac with Xcode 27 (human or Mac CI)
 

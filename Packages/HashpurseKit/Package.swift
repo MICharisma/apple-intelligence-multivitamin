@@ -1,0 +1,30 @@
+// swift-tools-version: 6.2
+import PackageDescription
+
+let package = Package(
+    name: "HashpurseKit",
+    platforms: [
+        .iOS(.v27),
+        .macOS(.v27),
+    ],
+    products: [
+        .library(name: "HashpurseKit", targets: ["HashpurseKit"]),
+    ],
+    dependencies: [
+        .package(path: "../MultivitaminCatalog"),
+        .package(path: "../MultivitaminSupport"),
+    ],
+    targets: [
+        .target(
+            name: "HashpurseKit",
+            dependencies: [
+                .product(name: "MultivitaminCatalog", package: "MultivitaminCatalog"),
+                .product(name: "MultivitaminSupport", package: "MultivitaminSupport"),
+            ]
+        ),
+        .testTarget(
+            name: "HashpurseKitTests",
+            dependencies: ["HashpurseKit"]
+        ),
+    ]
+)
