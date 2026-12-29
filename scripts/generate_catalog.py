@@ -542,7 +542,7 @@ def build_multivitamin_json() -> dict:
         "repo": "MICharisma/apple-intelligence-multivitamin",
         "theme": "compensation",
         "sdk": {
-            "swift": "6.2",
+            "swift": "6.4",
             "ios": "27.0",
             "macOS": "27.0",
             "xcode": "27",

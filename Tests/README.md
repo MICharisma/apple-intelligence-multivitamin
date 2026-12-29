@@ -6,4 +6,8 @@ product narrative.
 - `CatalogConsistencyTests/` — validate JSON ↔ folders (can run on Linux via `scripts/validate_catalog.py` today)
 - `AppIntentsScaffolding/` — XCUITest + AppIntentsTesting bundles (macOS / Xcode 27 only)
 
-No test targets in PR #1 beyond the catalog validator script.
+Linux/CI: keep using `python3 scripts/validate_catalog.py`.
+
+Each Swift package under `Packages/*/Tests` has a minimal Swift Testing target for
+Mac/Xcode 27. `CatalogConsistencyTests/` and `AppIntentsScaffolding/` remain
+placeholders for richer agent scaffolding — not required to open the workspace.

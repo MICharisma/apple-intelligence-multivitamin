@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "group:Apps/Honorarium/Honorarium.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Apps/Hashpurse/Hashpurse.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Apps/Chitbook/Chitbook.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Apps/Deedmark/Deedmark.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Apps/PaintedBench/PaintedBench.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/MultivitaminCatalog">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/MultivitaminSupport">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/HonorariumKit">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/HashpurseKit">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/ChitbookKit">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/DeedmarkKit">
+   </FileRef>
+   <FileRef
+      location = "group:Packages/PaintedBenchKit">
+   </FileRef>
+</Workspace>
