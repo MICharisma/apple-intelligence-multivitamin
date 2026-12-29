@@ -21,7 +21,7 @@ This is the Apple Intelligence sibling of
 | Active ingredient | iOS 27 / macOS 27 Apple Intelligence + App Intents (Siri AI Preview on 27.3+) |
 | Catalog | One Multivitamin scenario per slot, hosted by a mega-app |
 
-[Open the highlighted reader](https://micharisma.github.io/apple-intelligence-multivitamin/) · [Browse every example](CATALOG.md) · [Combine with another vitamin](https://micharisma.github.io/multivitamin-web/#/combinations)
+[Open the highlighted reader](https://micharisma.github.io/apple-intelligence-multivitamin/) · [Choose a story](https://micharisma.github.io/apple-intelligence-multivitamin/#/stories?catalog=apple-intelligence) · [Browse every example](CATALOG.md) · [Combine with another vitamin](https://micharisma.github.io/multivitamin-web/#/combinations)
 
 ## How to read a chapter
 

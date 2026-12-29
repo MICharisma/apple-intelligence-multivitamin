@@ -1,0 +1,409 @@
+[
+  {
+    "id": "christmas-counter",
+    "title": "Christmas Eve in Belém",
+    "intro": "Inês is picking up a holiday order at the pastry counter. A holiday pack and a small thank-you need different records, even when both start with the same spoken request.",
+    "stops": [
+      {
+        "slot": "F01E01",
+        "task": "Offer €3 for the early shift. Check the preview before asking for the system dialog."
+      },
+      {
+        "slot": "F04E01",
+        "task": "Try the Portuguese and English phrases for the same counter."
+      },
+      {
+        "slot": "F08E01",
+        "task": "Follow the fulfillment instructions. Where does the pack receipt enter the decision?"
+      },
+      {
+        "slot": "F09E01",
+        "task": "Try the missing €4 jar and check whether the counter explains the valid prices."
+      },
+      {
+        "slot": "F18E01",
+        "task": "Compare the house instructions with the customer’s share of the prompt."
+      },
+      {
+        "slot": "F16E01",
+        "task": "Choose the session that writes the sign for Inês."
+      },
+      {
+        "slot": "F14E02",
+        "task": "Try the counter’s fallback when a cloud request is unavailable."
+      },
+      {
+        "slot": "F17E01",
+        "task": "Score the three signs for gratitude and for making the tip optional."
+      }
+    ]
+  },
+  {
+    "id": "koto",
+    "title": "The first crossed strings",
+    "intro": "Haruto can reach the koto exercise from a saved shortcut, but the school still has to establish which lesson he can open.",
+    "stops": [
+      {
+        "slot": "F01E02",
+        "task": "Follow the fingering pack to its destination."
+      },
+      {
+        "slot": "F04E02",
+        "task": "Find the short label that fits Haruto’s Spotlight tile."
+      },
+      {
+        "slot": "F07E02",
+        "task": "Ask for access before opening the lesson."
+      },
+      {
+        "slot": "F08E02",
+        "task": "Compare a permanent fingering pack with a month of lessons."
+      },
+      {
+        "slot": "F09E02",
+        "task": "Check the shortcut with its saved product identifier."
+      },
+      {
+        "slot": "F11E02",
+        "task": "Watch the shelf card fill in before the caption is complete."
+      },
+      {
+        "slot": "F14E01",
+        "task": "Inspect what the longer explanation would send to Private Cloud Compute."
+      },
+      {
+        "slot": "F17E02",
+        "task": "Find the invented price in a recorded shelf card."
+      }
+    ]
+  },
+  {
+    "id": "blade-nineteen",
+    "title": "Who signed off on blade 19?",
+    "intro": "Sigríður has finished the turbine repair. Follow the simulated hold from the Action Button to the inspection, keeping the inspector and both welders in view.",
+    "stops": [
+      {
+        "slot": "F01E03",
+        "task": "Inspect the Base hold and count all three payees."
+      },
+      {
+        "slot": "F04E03",
+        "task": "Start a fresh Base action after looking at a different rail."
+      },
+      {
+        "slot": "F13E03",
+        "task": "Decide how much the blade photograph establishes on its own."
+      },
+      {
+        "slot": "F06E07",
+        "task": "Attach a separate inspection seal to the simulated hold."
+      },
+      {
+        "slot": "F07E03",
+        "task": "Locate the release condition before calling the tool."
+      },
+      {
+        "slot": "F15E03",
+        "task": "Compare what the agent can do with and without evidence."
+      },
+      {
+        "slot": "F17E04",
+        "task": "Find the missing payout rail in the recorded drafts."
+      }
+    ]
+  },
+  {
+    "id": "mill-close",
+    "title": "Twenty-four sheets in Fabriano",
+    "intro": "Chiara has hung the last damp pack. One credit should make it from the mill desk to the closing slip without counting the sheets twice.",
+    "stops": [
+      {
+        "slot": "F01E05",
+        "task": "Post the shift and check the returned balance."
+      },
+      {
+        "slot": "F03E05",
+        "task": "Find the open chit through the picker."
+      },
+      {
+        "slot": "F12E05",
+        "task": "Ask the tool for the same shift before and after issuing the credit."
+      },
+      {
+        "slot": "F06E06",
+        "task": "Inspect the credit reference that crosses the app boundary."
+      },
+      {
+        "slot": "F11E05",
+        "task": "Review the proposed settlement before closing the book."
+      },
+      {
+        "slot": "F15E05",
+        "task": "Ask which two slips the closing agent can settle."
+      },
+      {
+        "slot": "F14E05",
+        "task": "Check the wording for a return of exactly twenty-four sheets."
+      }
+    ]
+  },
+  {
+    "id": "late-proof",
+    "title": "How much is a late proof worth?",
+    "intro": "Nino owes Oliwia for staying late in Tbilisi. A count of extra impressions explains the delay but cannot tell the printer how much time to put on the slip.",
+    "stops": [
+      {
+        "slot": "F01E06",
+        "task": "Draft one hour for the quince proofs."
+      },
+      {
+        "slot": "F03E06",
+        "task": "Find the printer in a book that uses more than one script."
+      },
+      {
+        "slot": "F08E06",
+        "task": "Separate the twelve extra impressions from the time owed."
+      },
+      {
+        "slot": "F07E06",
+        "task": "Change a draft without committing a second favor."
+      },
+      {
+        "slot": "F11E06",
+        "task": "Inspect the reason codes. Which one fits a corrected impression?"
+      },
+      {
+        "slot": "F18E06",
+        "task": "Reproduce the one-hour claim with the local command."
+      }
+    ]
+  },
+  {
+    "id": "dawn-sweep",
+    "title": "Before the gates open",
+    "intro": "Aiko has a photograph of the Kiyomizu path. The workshop needs a witness, an accurate certificate and a record of what was checked.",
+    "stops": [
+      {
+        "slot": "F01E07",
+        "task": "Carry the dawn seal back as both a reference and a spoken answer."
+      },
+      {
+        "slot": "F05E07",
+        "task": "Find the indexed certificate without a second award."
+      },
+      {
+        "slot": "F09E07",
+        "task": "Pass the K-71 evidence reference to the intent under test."
+      },
+      {
+        "slot": "F12E07",
+        "task": "Compare the tool’s reading with the checklist."
+      },
+      {
+        "slot": "F13E07",
+        "task": "Check which part of the dawn photo supports the observation."
+      },
+      {
+        "slot": "F17E07",
+        "task": "Compare the drafts for witness credit and evidence."
+      }
+    ]
+  },
+  {
+    "id": "culvert",
+    "title": "A culvert counted twice",
+    "intro": "Kwame has the drainage report. Ama spots a repeated culvert in A-12. Find the record, check the correction and make sure another attempt cannot award it twice.",
+    "stops": [
+      {
+        "slot": "F01E08",
+        "task": "Choose a grade for the agent’s work."
+      },
+      {
+        "slot": "F05E12",
+        "task": "Locate the public report by its road segment."
+      },
+      {
+        "slot": "F08E08",
+        "task": "Distinguish a submitted report from a completed and certified task."
+      },
+      {
+        "slot": "F02E08",
+        "task": "Check the exact seal and the reason for revocation."
+      },
+      {
+        "slot": "F09E08",
+        "task": "Test the message that identifies the correction."
+      },
+      {
+        "slot": "F15E08",
+        "task": "Ask for the same award twice and inspect the second decision."
+      },
+      {
+        "slot": "F17E08",
+        "task": "Find the one replay that issued a duplicate."
+      },
+      {
+        "slot": "F18E08",
+        "task": "Keep the public register separate from the locally reproduced draft."
+      }
+    ]
+  },
+  {
+    "id": "fourth-impression",
+    "title": "The fourth impression",
+    "intro": "Elif and Greta have ALB-441 under the lamp at the Albertina. What changes when the burr mark moves from 79 to 80?",
+    "stops": [
+      {
+        "slot": "F01E09",
+        "task": "Open a draft assessment before assigning marks."
+      },
+      {
+        "slot": "F03E09",
+        "task": "Retrieve the matching work reference."
+      },
+      {
+        "slot": "F09E09",
+        "task": "Test whether the shortcut opens the intended draft."
+      },
+      {
+        "slot": "F13E09",
+        "task": "Compare the fourth impression with a plain accession tag."
+      },
+      {
+        "slot": "F06E09",
+        "task": "Hand the scorecard to the certification desk."
+      },
+      {
+        "slot": "F17E09",
+        "task": "Compare the two marks at the nomination threshold."
+      }
+    ]
+  },
+  {
+    "id": "poster-wall",
+    "title": "The middle poster is sideways",
+    "intro": "Three Palermo posters are one submission. The jury has to preserve the order when it asks for individual readings.",
+    "stops": [
+      {
+        "slot": "F08E10",
+        "task": "Find the rule for judging the series as a whole."
+      },
+      {
+        "slot": "F05E13",
+        "task": "Identify the poster currently on screen."
+      },
+      {
+        "slot": "F13E10",
+        "task": "Compare the three images and check the orientation of the middle print."
+      },
+      {
+        "slot": "F18E13",
+        "task": "Turn the three local notes into the jury’s batch input."
+      }
+    ]
+  },
+  {
+    "id": "lagos",
+    "title": "A tip across two shifts",
+    "intro": "Adaeze is handing the radio desk to the night host. Carry the listener’s tip and the unfinished announcement through the change of shift.",
+    "stops": [
+      {
+        "slot": "F02E04",
+        "task": "Check the listener’s invoice alongside the two destinations."
+      },
+      {
+        "slot": "F04E04",
+        "task": "Ask for the night host by name, then try starting with the destination."
+      },
+      {
+        "slot": "F10E04",
+        "task": "Resume the announcement with its preceding context intact."
+      },
+      {
+        "slot": "F15E04",
+        "task": "Ask for the proposed route before considering the next action."
+      },
+      {
+        "slot": "F18E04",
+        "task": "Reproduce the two-host split from the terminal fixture."
+      }
+    ]
+  },
+  {
+    "id": "panel",
+    "title": "The letterer’s share",
+    "intro": "Ji-woo has a cleanup brief for a Seoul panel. Locate the hold, protect the artwork and check where each artist’s share belongs.",
+    "stops": [
+      {
+        "slot": "F01E04",
+        "task": "Read the split before choosing a payment route."
+      },
+      {
+        "slot": "F03E04",
+        "task": "Find the hold using the remembered minimum amount."
+      },
+      {
+        "slot": "F05E03",
+        "task": "Search for the letterer without confusing the payout with the funding rail."
+      },
+      {
+        "slot": "F13E04",
+        "task": "Describe the panel without passing the image to the quoting tool."
+      },
+      {
+        "slot": "F11E03",
+        "task": "Check the three roles even when the model returned a valid array."
+      }
+    ]
+  },
+  {
+    "id": "loom",
+    "title": "Thirty-two slots in Chiang Mai",
+    "intro": "Siriwan is waiting for a loom payment. Track the distinction between pending, released and final in the simulated ledger.",
+    "stops": [
+      {
+        "slot": "F02E13",
+        "task": "Read the escrow confirmation before agreeing."
+      },
+      {
+        "slot": "F04E13",
+        "task": "Find the hold from Spotlight."
+      },
+      {
+        "slot": "F08E13",
+        "task": "Locate the explanation of the priority fee."
+      },
+      {
+        "slot": "F12E13",
+        "task": "Inspect the simulated status before and after the delay."
+      },
+      {
+        "slot": "F15E13",
+        "task": "Try to dispute a delay after release."
+      }
+    ]
+  },
+  {
+    "id": "five-printers",
+    "title": "Five printers, three wei left",
+    "intro": "Lucía needs to know whether the festival is settled. Follow an uneven split and look for promises that the simulated ledger cannot keep.",
+    "stops": [
+      {
+        "slot": "F02E03",
+        "task": "Divide the festival tip and account for the three unassigned wei."
+      },
+      {
+        "slot": "F08E04",
+        "task": "Check the remaining hold before declaring the printers paid."
+      },
+      {
+        "slot": "F14E03",
+        "task": "Consider a request to change rails after the tally."
+      },
+      {
+        "slot": "F17E03",
+        "task": "Audit the recorded proposal against the independently quoted honorarium."
+      }
+    ]
+  }
+]
