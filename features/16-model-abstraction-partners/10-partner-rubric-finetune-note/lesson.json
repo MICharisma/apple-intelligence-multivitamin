@@ -1,0 +1,30 @@
+{
+  "title": "Partner rubric fine-tune note",
+  "source": "PartnerRubricFinetuneNote.swift",
+  "steps": [
+    {
+      "label": "Keep the verdict contract independent of any training provider",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decode partner output using the same guide as a local critic",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

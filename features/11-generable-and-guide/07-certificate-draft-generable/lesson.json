@@ -1,0 +1,30 @@
+{
+  "title": "Certificate draft @Generable",
+  "source": "CertificateDraftGenerable.swift",
+  "steps": [
+    {
+      "label": "Keep a proposed citation attached to its source",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decode the reference and citation together",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

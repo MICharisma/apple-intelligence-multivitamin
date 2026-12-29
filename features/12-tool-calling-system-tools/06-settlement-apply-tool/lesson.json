@@ -1,0 +1,44 @@
+{
+  "title": "Settlement apply tool",
+  "source": "SettlementApplyTool.swift",
+  "steps": [
+    {
+      "label": "Describe exactly the settlement the user was asked to approve",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bind the proposal to existing IDs, then reject a second close",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show the actual ledger state, even if the assistant claims success",
+      "api": "Tool.Output",
+      "regions": [
+        {
+          "name": "tool-output-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Albertina work index",
+  "source": "AlbertinaWorkIndex.swift",
+  "steps": [
+    {
+      "label": "Combine an accession and medium with the rubric’s vocabulary",
+      "api": "CSSearchableItemAttributeSet",
+      "regions": [
+        {
+          "name": "cssearchableitemattributeset-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Submit the impression with its print-specific terms",
+      "api": "indexAppEntities",
+      "regions": [
+        {
+          "name": "indexappentities-2",
+          "role": "primary"
+        },
+        {
+          "name": "cssearchableitemattributeset-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

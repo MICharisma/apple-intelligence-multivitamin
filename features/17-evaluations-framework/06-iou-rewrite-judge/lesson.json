@@ -1,0 +1,44 @@
+{
+  "title": "IOU rewrite judge",
+  "source": "IouRewriteJudge.swift",
+  "steps": [
+    {
+      "label": "State the two facts that the judge must preserve",
+      "api": "ScoringScale",
+      "regions": [
+        {
+          "name": "scoringscale-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the optional judgment on the device",
+      "api": "ModelJudgeEvaluator",
+      "regions": [
+        {
+          "name": "modeljudgeevaluator-2",
+          "role": "primary"
+        },
+        {
+          "name": "scoringscale-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the known debt independently so the model cannot authorize a reversal",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-3",
+          "role": "primary"
+        },
+        {
+          "name": "modeljudgeevaluator-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

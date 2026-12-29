@@ -1,0 +1,44 @@
+{
+  "title": "Wellington Lightning tip-out",
+  "source": "WellingtonFerryPayout.swift",
+  "steps": [
+    {
+      "label": "Keep the intent and the observable rail on the same actor",
+      "api": "@MainActor",
+      "regions": [
+        {
+          "name": "mainactor-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Include the invoice fee and expiry in the release prompt",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "mainactor-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Start the invoice and leave the fallback to the clock",
+      "api": "ProvidesDialog",
+      "regions": [
+        {
+          "name": "providesdialog-3",
+          "role": "primary"
+        },
+        {
+          "name": "requestconfirmation-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

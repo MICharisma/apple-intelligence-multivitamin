@@ -1,0 +1,30 @@
+{
+  "title": "Bench backend matrix",
+  "source": "BenchBackendMatrix.swift",
+  "steps": [
+    {
+      "label": "Represent missing local weights as a missing backend",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Hold the input and response type fixed across every available model",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

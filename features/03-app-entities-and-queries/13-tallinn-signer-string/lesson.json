@@ -1,0 +1,30 @@
+{
+  "title": "Tallinn signer + chain string query",
+  "source": "TallinnSignerString.swift",
+  "steps": [
+    {
+      "label": "Take only the name from a commit author",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Also accept a fragment that names the simulated chain",
+      "api": "localizedStandardContains",
+      "regions": [
+        {
+          "name": "localizedstandardcontains-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

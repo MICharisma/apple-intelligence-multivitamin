@@ -1,0 +1,44 @@
+{
+  "title": "Per-chain wallet balance tool",
+  "source": "WalletBalanceTool.swift",
+  "steps": [
+    {
+      "label": "Return typed rows instead of joining amounts into one number",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep each number beside its native unit",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Take every displayed amount from the source, never from generated prose",
+      "api": "Tool.Output",
+      "regions": [
+        {
+          "name": "tool-output-3",
+          "role": "primary"
+        },
+        {
+          "name": "generable-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Tally rewrite @Generable",
+  "source": "TallyRewriteGenerable.swift",
+  "steps": [
+    {
+      "label": "State which opaque field must pass through verbatim",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Enforce the invariant in code after guided generation",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

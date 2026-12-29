@@ -1,0 +1,30 @@
+{
+  "title": "Chit summary variance",
+  "source": "ChitSummaryVariance.swift",
+  "steps": [
+    {
+      "label": "Treat four recorded runs of the same summary task as independent samples",
+      "api": "ArrayLoader",
+      "regions": [
+        {
+          "name": "arrayloader-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Report variation alongside the mean so outliers stay visible",
+      "api": "MetricsAggregator",
+      "regions": [
+        {
+          "name": "metricsaggregator-2",
+          "role": "primary"
+        },
+        {
+          "name": "arrayloader-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

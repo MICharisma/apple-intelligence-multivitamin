@@ -1,0 +1,30 @@
+{
+  "title": "Honorarium debug menu",
+  "source": "HonorariumDebugMenu.swift",
+  "steps": [
+    {
+      "label": "Compile the measurements only in a development build",
+      "api": "#if DEBUG",
+      "regions": [
+        {
+          "name": "if-debug-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Store counts and elapsed time without retaining the generated text",
+      "api": "LanguageModelSession.Usage",
+      "regions": [
+        {
+          "name": "languagemodelsession-usage-2",
+          "role": "primary"
+        },
+        {
+          "name": "if-debug-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

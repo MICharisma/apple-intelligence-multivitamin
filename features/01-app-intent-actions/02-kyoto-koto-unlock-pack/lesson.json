@@ -1,0 +1,44 @@
+{
+  "title": "Kyoto koto unlock pack",
+  "source": "KyotoKotoUnlockPack.swift",
+  "steps": [
+    {
+      "label": "Distinguish account restrictions from an unavailable pack",
+      "api": "Product.PurchaseError",
+      "regions": [
+        {
+          "name": "product-purchaseerror-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let cancellations leave the sheet without granting access",
+      "api": "perform()",
+      "regions": [
+        {
+          "name": "perform-2",
+          "role": "primary"
+        },
+        {
+          "name": "product-purchaseerror-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Translate StoreKit errors at the boundary",
+      "api": "catch",
+      "regions": [
+        {
+          "name": "catch-3",
+          "role": "primary"
+        },
+        {
+          "name": "perform-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

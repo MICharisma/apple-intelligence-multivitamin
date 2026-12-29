@@ -1,14 +1,24 @@
 {
   "id": "16-model-abstraction-partners",
   "title": "Model abstraction layer and partner model integrations",
-  "summary": "LanguageModel protocol, partner models, Core ML / MLX-style backends.",
+  "summary": "Use LanguageModel with local sessions, recorded partner responses and optional Core AI and MLX adapters.",
   "covers": [
-    "LanguageModel protocol",
-    "partner model adapters",
-    "CoreAILanguageModel",
-    "MLXLanguageModel"
+    "LanguageModel",
+    "LanguageModelSession",
+    "StoreKit",
+    "Generable",
+    "LanguageModelCapabilities",
+    "PrivateCloudComputeLanguageModel",
+    "@Property",
+    "any LanguageModel",
+    "generating:",
+    "actor",
+    "LanguageModelExecutor",
+    "URLProtocol",
+    "URLSession",
+    "LanguageModelError.refusal"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -16,91 +26,155 @@
       "id": "01-language-model-protocol-tip",
       "title": "LanguageModel protocol tip desk",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês wants every sign at the Belém counter to have the same tone. A session factory keeps the rules in one place even when the kitchen changes its writing model.",
+      "idiom": "Pass a concrete LanguageModel into a generic factory",
+      "status": "bottled",
+      "mode": "device",
+      "field": "New sign",
+      "initial": "Thank the people waiting for the first trays."
     },
     {
       "slot": 2,
       "id": "02-storekit-partner-reroute",
       "title": "StoreKit partner reroute",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Tallinn Fiddle Atelier",
+      "scenario": "The Tallinn teacher wants help with a thank-you, while the shop still owns checkout. A recorded partner response lets both paths run offline without a purchase.",
+      "idiom": "Switch on the job before constructing a model session",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 3,
       "id": "03-mlx-bounty-local",
       "title": "MLX multi-chain bounty memo",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Bergen Dockside Hack Night",
+      "scenario": "At Bergen hack night a borrowed Mac needs an offline note about the Wellington route. Use the bundled MLX adapter when installed and verify both rail names against the fixture.",
+      "idiom": "Choose an installed MLXLanguageModel through an asynchronous loader and generate a ChainMemo",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 4,
       "id": "04-coreai-split-helper",
       "title": "CoreAI cross-chain split helper",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Mapo Webtoon Bench, Seoul",
+      "scenario": "The Mapo crew estimates the share of work spent cleaning one panel. The selected backend proposes a ratio, while the desk checks the route and computes the rest. No payout changes.",
+      "idiom": "Gate a structured Core AI response on guided generation support",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 5,
       "id": "05-chit-protocol-swap",
       "title": "Chit protocol swap",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "Chiara wants the same receipt on two desks. Type cloud to send only the signed sample balance to Private Cloud Compute. Any other choice uses the device.",
+      "idiom": "Inject the selected backend into one settlement function",
+      "status": "bottled",
+      "mode": "cloud",
+      "field": "Choose local or cloud",
+      "initial": "local"
     },
     {
       "slot": 6,
       "id": "06-partner-off-default",
       "title": "Partner off by default",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "The Haarlem bench starts with outside copy disabled. Type enable to see how the workshop flag would admit a partner, using a recorded local answer.",
+      "idiom": "Resolve an optional LanguageModel from an explicit feature flag",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Partner replay",
+      "initial": "off"
     },
     {
       "slot": 7,
       "id": "07-deedmark-protocol-draft",
       "title": "Deedmark protocol draft",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "Émile wants to compare a recorded citation with a fresh reading of the same repair thread. Try replay, then local. Neither draft enters the register.",
+      "idiom": "Open an existential at a generic function boundary under Swift 6",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Choose replay or local",
+      "initial": "local"
     },
     {
       "slot": 8,
       "id": "08-partner-evidence-summarizer",
       "title": "Partner evidence summarizer",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Georgian National Museum Works on Paper, Tbilisi",
+      "scenario": "The Tbilisi museum publishes a brief report but keeps the witness register in the workshop. Compare a recorded partner summary with the public facts before drafting a citation.",
+      "idiom": "Pass a minimal public digest between two isolated sessions",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 9,
       "id": "09-bench-backend-matrix",
       "title": "Bench backend matrix",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "The Vienna conservator reads the same plate note through four possible backends. This comparison includes one cloud request. Each row names the model or explains why it could not run.",
+      "idiom": "Load backends from a CaseIterable enum and report failures per row",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 10,
       "id": "10-partner-rubric-finetune-note",
       "title": "Partner rubric fine-tune note",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Lyon Design Coop",
+      "scenario": "The Lyon design group wants to try a specialist critic without changing its score sheet. Replay a known response through a real model session to check the typed contract.",
+      "idiom": "Inject a recorded structured response into the same Generable pipeline",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 11,
       "id": "11-honorarium-registry",
       "title": "Honorarium model registry",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "The District Six host can ask for a fresh welcome or enter “rehearsal” for the line already approved by the band. If the model declines, the choice stays with the host.",
+      "idiom": "Resolve an existential model inside an actor and pass it safely to the caller",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Choose rehearsal or local",
+      "initial": "local"
     },
     {
       "slot": 12,
       "id": "12-chitbook-mock-model",
       "title": "Chitbook mock model",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Champagnole Spruce Yard",
+      "scenario": "Luc’s tally label should fit one line even on a machine with no model assets. The preview executor sends a fixed response through the framework’s real channel.",
+      "idiom": "Conform to LanguageModel and LanguageModelExecutor with a deterministic integer configuration",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Boards",
+      "initial": "4"
     },
     {
       "slot": 13,
       "id": "13-hashpurse-remote-partner",
       "title": "Hashpurse partner fee-tone adapter",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Tallinn Open Firmware Desk",
+      "scenario": "Liis needs a courteous review note for the Tallinn patch. A local URLProtocol supplies the recorded reply. The partner can offer wording, while the simulator keeps the route and the release decision.",
+      "idiom": "Conform a URLSession adapter to LanguageModel and intercept its requests per session",
+      "status": "bottled",
+      "mode": "sample"
     }
   ]
 }

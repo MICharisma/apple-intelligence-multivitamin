@@ -4,7 +4,9 @@
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES">
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic"
+      runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -14,9 +16,51 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "9705F16A2F2532073F17DC2E"
+               BlueprintIdentifier = "9E8BBCF9A754A7958074C7E3"
                BuildableName = "Honorarium.app"
                BlueprintName = "Honorarium"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "136285CBD1FF0916B8FDB4C7"
+               BuildableName = "HonorariumEvaluations.xctest"
+               BlueprintName = "HonorariumEvaluations"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E152C64C4BB99C05EF71C454"
+               BuildableName = "HonorariumIntentTests.xctest"
+               BlueprintName = "HonorariumIntentTests"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "984A4CBA9B3604879EA52142"
+               BuildableName = "HonorariumStoreTests.xctest"
+               BlueprintName = "HonorariumStoreTests"
                ReferencedContainer = "container:Honorarium.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +71,53 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "9E8BBCF9A754A7958074C7E3"
+            BuildableName = "Honorarium.app"
+            BlueprintName = "Honorarium"
+            ReferencedContainer = "container:Honorarium.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E152C64C4BB99C05EF71C454"
+               BuildableName = "HonorariumIntentTests.xctest"
+               BlueprintName = "HonorariumIntentTests"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "136285CBD1FF0916B8FDB4C7"
+               BuildableName = "HonorariumEvaluations.xctest"
+               BlueprintName = "HonorariumEvaluations"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "984A4CBA9B3604879EA52142"
+               BuildableName = "HonorariumStoreTests.xctest"
+               BlueprintName = "HonorariumStoreTests"
+               ReferencedContainer = "container:Honorarium.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -43,12 +133,17 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "9705F16A2F2532073F17DC2E"
+            BlueprintIdentifier = "9E8BBCF9A754A7958074C7E3"
             BuildableName = "Honorarium.app"
             BlueprintName = "Honorarium"
             ReferencedContainer = "container:Honorarium.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
+      <StoreKitConfigurationFileReference
+         identifier = "../../Honorarium.storekit">
+      </StoreKitConfigurationFileReference>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -60,7 +155,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "9705F16A2F2532073F17DC2E"
+            BlueprintIdentifier = "9E8BBCF9A754A7958074C7E3"
             BuildableName = "Honorarium.app"
             BlueprintName = "Honorarium"
             ReferencedContainer = "container:Honorarium.xcodeproj">

@@ -1,0 +1,30 @@
+{
+  "title": "Kiyomizu certificate query",
+  "source": "KiyomizuCertificateQuery.swift",
+  "steps": [
+    {
+      "label": "Exclude a withdrawn certificate even when a shortcut remembers its ID",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Offer the three most recent surviving seals",
+      "api": "suggestedEntities()",
+      "regions": [
+        {
+          "name": "suggestedentities-2",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

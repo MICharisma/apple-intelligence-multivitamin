@@ -1,0 +1,30 @@
+{
+  "title": "Unlock blurb metric",
+  "source": "UnlockBlurbMetric.swift",
+  "steps": [
+    {
+      "label": "Classify the actual draft without looking at its expected label",
+      "api": "ModelSubject",
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Score both an invented price and an invented free offer as defects",
+      "api": "Metric",
+      "regions": [
+        {
+          "name": "metric-2",
+          "role": "primary"
+        },
+        {
+          "name": "modelsubject-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

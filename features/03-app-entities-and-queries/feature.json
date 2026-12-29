@@ -5,11 +5,21 @@
   "covers": [
     "AppEntity",
     "EntityQuery",
+    "suggestedEntities()",
+    "DisplayRepresentation",
     "EntityStringQuery",
+    "localizedStandardContains",
     "EnumerableEntityQuery",
-    "EntityProperty"
+    "EntityPropertyQuery",
+    "GreaterThanComparator",
+    "ComparatorMode",
+    "applyingTransform",
+    "compactMap",
+    "AppEnum",
+    "sorted",
+    "EqualToComparator"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +27,155 @@
       "id": "01-lisbon-offering-entity",
       "title": "Lisbon offering entity",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês returns for the Christmas order pack. The counter can suggest it even though the receipt for her earlier tip confers no pack entitlement.",
+      "idiom": "A default EntityQuery resolves product IDs separately from seasonal suggestions",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 2,
       "id": "02-cape-town-patron-string-query",
       "title": "Cape Town patron string query",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "The District Six door list says Thandiwe Nkosi, but the pianist signed the setlist as T. Keys. The usher needs to find one patron under either name.",
+      "idiom": "An EntityStringQuery intersects stage-name and surname tokens",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Name or part of a stage name",
+      "initial": "Keys Nkosi"
     },
     {
       "slot": 3,
       "id": "03-reykjavik-wallet-enumerable",
       "title": "Reykjavík multi-chain wallet enumerable",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "Sigríður checks why the inspector’s Ethereum address appears beside a Base hold. Across the desk, Aroha keeps a second address for an expired ferry invoice.",
+      "idiom": "An EnumerableEntityQuery lists wallets with nested chain addresses",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 4,
       "id": "04-seoul-bounty-property-query",
       "title": "Seoul bounty-by-chain property query",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Mapo Webtoon Bench, Seoul",
+      "scenario": "Ji-woo lost the panel number on a slip. She remembers an unreleased Solana hold above twenty million lamports, enough to distinguish it from the loom repair.",
+      "idiom": "Map property comparators to typed filters, then apply ordering and a limit",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 5,
       "id": "05-fabriano-chit-entity",
       "title": "Fabriano chit entity",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "Chiara wants the open mill slips at the top of the list. A saved shortcut for a slip she has already closed should still show where it came from.",
+      "idiom": "Compute an entity’s title, subtitle and symbol from the current ledger row",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 6,
       "id": "06-tbilisi-counterparty-string",
       "title": "Tbilisi counterparty string query",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Vera District Print Room, Tbilisi",
+      "scenario": "Nino writes თბილისი on a fresh slip. The old book says Tbilisi and the printer’s name has an accented ó. Both spellings should lead to Oliwia Wróbel.",
+      "idiom": "Transliterate and fold a query without changing the displayed spelling",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Desk or neighbor",
+      "initial": "თბილისი"
     },
     {
       "slot": 7,
       "id": "07-kiyomizu-certificate-query",
       "title": "Kiyomizu certificate query",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko comes back after the midday sweep. She wants to find this morning’s seal in a few taps, without accidentally sharing one the desk has withdrawn.",
+      "idiom": "Filter revocations before taking the three newest suggestions",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 8,
       "id": "08-wellington-evidence-enumerable",
       "title": "Wellington evidence enumerable",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Wellington Ferry Co-op",
+      "scenario": "Aroha is looking for the photograph of the mended boarding rail. She narrows the day’s evidence drawer to photographs before opening the ferry log.",
+      "idiom": "A finite evidence query with an exhaustive AppEnum projection",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 9,
       "id": "09-albertina-work-entity",
       "title": "Albertina work entity",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta is comparing Elif’s fourth impression with a Palermo poster. Her shortcut saved their accession numbers last week, before the new labels were printed.",
+      "idiom": "Look up stable IDs in the caller’s order with a single dictionary",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Accession numbers",
+      "initial": "ALB-441 PAL-3"
     },
     {
       "slot": 10,
       "id": "10-buenos-aires-rubric-query",
       "title": "Buenos Aires rubric query",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Palermo Poster Atelier, Buenos Aires",
+      "scenario": "Lucía asks the Palermo bench for línea. Two workshop rubrics use the word, but the one that begins with it is the one she reads to the printers first.",
+      "idiom": "Rank accent-insensitive title matches by the first matching position",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Spanish title",
+      "initial": "linea"
     },
     {
       "slot": 11,
       "id": "11-bergen-entitlement-property",
       "title": "Bergen entitlement property query",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Bergen Boatwright Shed",
+      "scenario": "Lars looks for a lasting right after his lofting tip. The wallet can explain the empty result because a tip is consumed, while a purchased pack remains searchable.",
+      "idiom": "An equality comparator searches only current product entitlements",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Product ID",
+      "initial": "bergen.boatwright.lofting-hour"
     },
     {
       "slot": 12,
       "id": "12-la-paz-tally-enumerable",
       "title": "La Paz tally enumerable",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "La Paz Shawl Counter",
+      "scenario": "At closing time in La Paz, Elena has three spoken IOUs left. Reading all three aloud is faster than making her spell a customer’s name.",
+      "idiom": "List a small fixed set of spoken options with EnumerableEntityQuery",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 13,
       "id": "13-tallinn-signer-string",
       "title": "Tallinn signer + chain string query",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Tallinn Open Firmware Desk",
+      "scenario": "A Tallinn firmware patch credits Liis by her commit name. The payout sheet has only a Base reviewer address. The desk can reconcile either label with the same fixture.",
+      "idiom": "An EntityStringQuery understands both an author header and a chain-scoped identifier",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Author or simulated address",
+      "initial": "Liis Kask <patch@example.org>"
     }
   ]
 }

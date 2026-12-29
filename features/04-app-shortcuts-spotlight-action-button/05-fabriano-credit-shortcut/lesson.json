@@ -1,0 +1,44 @@
+{
+  "title": "Fabriano credit shortcut",
+  "source": "FabrianoCreditShortcut.swift",
+  "steps": [
+    {
+      "label": "Show the usual rack size before anyone taps",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-05",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Open the same action as the full mill form",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-05",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preview the default without writing another ledger entry",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcut-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

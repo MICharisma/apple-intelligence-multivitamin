@@ -5,11 +5,15 @@
   "covers": [
     "@Generable",
     "@Guide",
-    "respond(to:generating:)",
+    "generating:",
     "streamResponse",
-    "PartiallyGenerated"
+    "PartiallyGenerated",
+    "Generable",
+    "ResponseStream",
+    "Set",
+    "sorted"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +21,151 @@
       "id": "01-receipt-generable",
       "title": "Tip receipt @Generable",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "The early shift wants a thank-you to accompany Inês’s receipt. The model may write the message, but a draft with the wrong price must never reach the counter.",
+      "idiom": "Use a numeric guide and compare the generated amount with the selected tip",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Euro tier",
+      "initial": "3"
     },
     {
       "slot": 2,
       "id": "02-unlock-blurb-stream",
       "title": "Unlock blurb stream",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto watches the shelf card fill in. A title can appear immediately, and the caption can follow without leaving a literal nil on the screen.",
+      "idiom": "Use optional fields from a PartiallyGenerated value during streaming",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 3,
       "id": "03-split-plan-generable",
       "title": "Cross-chain SplitPlan @Generable",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Mapo Webtoon Bench, Seoul",
+      "scenario": "Ji-woo reads the three panel roles aloud. A correctly shaped array could still send the letterer to the wrong rail, so the desk compares every generated pair with the original.",
+      "idiom": "Nested Generable types constrain the shape, then the purse verifies the route identities",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 4,
       "id": "04-bounty-risk-partial",
       "title": "Cross-chain bounty risk partial",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Tallinn Open Firmware Desk",
+      "scenario": "Liis sees the funding chain before the destination arrives. An ellipsis shows which part of her simulated patch review is still unresolved.",
+      "idiom": "Render optional rail fields without guessing a missing value",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 5,
       "id": "05-settlement-proposal",
       "title": "Settlement proposal",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "The damp-pack book has one credit and one equal debt. Chiara wants the proposed pairing in writing, with no change to either original slip.",
+      "idiom": "Constrain the IDs and quantity, then verify their roles before settlement",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 6,
       "id": "06-iou-enum-guide",
       "title": "IOU enum guide",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Lucanas Shearing Nail, Peru",
+      "scenario": "Nino has three reasons for extra time at the press. Correcting the quince impression should land in proofing even if the note never uses the word overtime.",
+      "idiom": "Explain domain-specific enum cases on the property that uses them",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Workshop note",
+      "initial": "One hour correcting the quince impression after closing."
     },
     {
       "slot": 7,
       "id": "07-certificate-draft-generable",
       "title": "Certificate draft @Generable",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "When Aiko forwards a draft to the temple office, the source must still be photograph K-71. Only the sentence describing the sweep is open to interpretation.",
+      "idiom": "Nest a constrained evidence reference inside a Generable certificate draft",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 8,
       "id": "08-seal-grade-stream",
       "title": "Seal grade stream",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Kwame watches a grade suggestion arrive before the supporting sentence. The register should not change while the recommendation is still coming in.",
+      "idiom": "Convert streamed strings into a valid SealGrade before updating the view",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 9,
       "id": "09-scorecard-generable",
       "title": "ScoreCard @Generable",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Elif’s old paper cards use ten points for each print criterion. The digital bench uses a hundred. She wants the scale conversion visible before saving anything.",
+      "idiom": "Apply three numeric guides, then convert the draft into the bench’s native scale",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 10,
       "id": "10-critique-paragraph-stream",
       "title": "Critique paragraph stream",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "Min-jun wants to read the first observation while the second paragraph is still forming. Each update should extend the thought without duplicating the first sentence.",
+      "idiom": "Treat each streamed string as a cumulative snapshot",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Panel observation",
+      "initial": "The empty stair below the doorway holds the reader for a beat before a glance back."
     },
     {
       "slot": 11,
       "id": "11-patron-tier-suggest",
       "title": "Patron tier suggest",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "Camille is buying for the whole household. A visitor who just asks for a seat should get a question instead of being steered automatically toward the family tier.",
+      "idiom": "A finite choice guide includes an explicit clarification case",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Audience",
+      "initial": "Two adults and two children in one household would like seats together."
     },
     {
       "slot": 12,
       "id": "12-tally-rewrite-generable",
       "title": "Tally rewrite @Generable",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "Elena wants a clearer line for Luz, but LP-09 must still match the old paper tag. If the model changes that identifier she keeps the original wording.",
+      "idiom": "Pair an ID-copying guide with an exact equality check",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 13,
       "id": "13-comparison-set-generable",
       "title": "Comparison set @Generable",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Wellington Civic Gallery",
+      "scenario": "Wellington’s curators return with their three matching briefs. They want an accessibility ranking in which every work appears once and none shares a place.",
+      "idiom": "Validate nested ranks as a permutation after applying a fixed array count",
+      "status": "bottled",
+      "mode": "device"
     }
   ]
 }

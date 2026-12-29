@@ -1,0 +1,44 @@
+{
+  "title": "Lisbon tip phrases",
+  "source": "LisbonTipPhrases.swift",
+  "steps": [
+    {
+      "label": "Give the Christmas counter an English and a Portuguese phrase",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-01",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reuse the original tip action, including its price checks",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-01",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preview the product that the spoken request will resolve",
+      "api": "IntentCurrencyAmount",
+      "regions": [
+        {
+          "name": "intentcurrencyamount-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcut-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

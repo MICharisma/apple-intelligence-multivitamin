@@ -20,7 +20,8 @@ let package = Package(
             dependencies: [
                 .product(name: "MultivitaminCatalog", package: "MultivitaminCatalog"),
                 .product(name: "MultivitaminSupport", package: "MultivitaminSupport"),
-            ]
+            ],
+            exclude: ["Examples/README.md"]
         ),
         .testTarget(
             name: "HonorariumKitTests",

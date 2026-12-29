@@ -1,19 +1,41 @@
-import SwiftUI
+import AppIntents
 import PaintedBenchKit
-import MultivitaminCatalog
-import MultivitaminSupport
+import SwiftUI
+#if canImport(LocalModels)
+import LocalModels
+#endif
 
 @main
 struct PaintedBenchApp: App {
-    private let hostMegaApp: MegaAppID = PaintedBenchKit.megaApp
+    init() {
+        #if canImport(LocalModels)
+        DeskAdapters.install()
+        #endif
+    }
 
     var body: some Scene {
-        WindowGroup {
-            ScaffoldRootView(
-                appName: PaintedBenchKit.displayName,
-                tagline: "Identify and evaluate remarkable art and concepts"
-            )
-            .accessibilityIdentifier(hostMegaApp.rawValue)
-        }
+        WindowGroup { PaintedBenchKit.rootView() }
+    }
+}
+
+struct PaintedBenchShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        // region: shortcut-09
+        // focus: \(\.$work)
+        AppShortcut(
+            intent: SetBenchWork(),
+            phrases: ["Put \(\.$work) on \(.applicationName)"],
+            shortTitle: "Bring to bench", systemImageName: "paintpalette"
+        )
+        // endregion: shortcut-09
+
+        // region: shortcut-10
+        // focus: systemImageName: "ear"
+        AppShortcut(
+            intent: RevisitArrangement(),
+            phrases: ["Find listening notes in \(.applicationName)"],
+            shortTitle: "Listening notes", systemImageName: "ear"
+        )
+        // endregion: shortcut-10
     }
 }

@@ -3,12 +3,11 @@
   "title": "App Skills for multi-step Siri orchestration",
   "summary": "Skills.skillsbundle with SKILL.md guiding multi-tool workflows.",
   "covers": [
-    "Skills.skillsbundle",
     "SKILL.md",
-    "frontmatter name/description",
-    "multi-step orchestration guidance"
+    "Tool selection",
+    "Skill guidance"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -16,91 +15,156 @@
       "id": "01-belem-christmas-fulfillment",
       "title": "Belém Christmas fulfillment skill",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês says “thank them and open my Christmas orders.” It sounds like one errand, but the jar and the pack have different prices and different receipts.",
+      "idiom": "A narrow skill description and two distinct confirmation paths",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Honorarium/Skills.skillsbundle/Skills/belem-christmas-fulfillment/SKILL.md"
     },
     {
       "slot": 2,
       "id": "02-kyoto-lesson-tier-skill",
       "title": "Kyoto lesson-tier skill",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto asks for advanced pieces. The school can sell one fingering pack or a month of lessons, so the skill asks which kind of access he needs.",
+      "idiom": "Resolve an ambiguous upgrade before selecting a StoreKit tool",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Honorarium/Skills.skillsbundle/Skills/kyoto-lesson-tier/SKILL.md"
     },
     {
       "slot": 3,
       "id": "03-turbine-bounty-lifecycle",
       "title": "Turbine multi-chain bounty skill",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "Sigríður may ask for a quote before she even has the inspection seal. The skill starts by checking the current state and only posts a hold on an explicit request.",
+      "idiom": "State-aware skill guidance for a simulated hold and three destination legs",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Hashpurse/Skills.skillsbundle/Skills/turbine-bounty-lifecycle/SKILL.md"
     },
     {
       "slot": 4,
       "id": "04-festival-tip-out-skill",
       "title": "Festival cross-chain tip-out skill",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Palermo Print Collective, Buenos Aires",
+      "scenario": "Lucía sees five printer names but one pending hold. The skill checks the entire rail before calling the festival settled.",
+      "idiom": "A completion criterion that distinguishes release from final settlement",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Hashpurse/Skills.skillsbundle/Skills/festival-tip-out/SKILL.md"
     },
     {
       "slot": 5,
       "id": "05-fabriano-shift-close",
       "title": "Fabriano shift-close skill",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "Chiara reports one last rack, then asks how many sheets that makes. Repeating the total must leave the ledger exactly where it was.",
+      "idiom": "Domain vocabulary separates a new posting from a balance inquiry",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/fabriano-shift-close/SKILL.md"
     },
     {
       "slot": 6,
       "id": "06-quince-overtime-skill",
       "title": "Quince overtime skill",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Vera District Print Room, Tbilisi",
+      "scenario": "Nino reports twelve extra impressions. They explain the late shift but do not say how many hours anybody owes. The skill asks for that agreement first.",
+      "idiom": "One clarification disambiguates both the unit and the direction of an IOU",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/quince-overtime/SKILL.md"
     },
     {
       "slot": 7,
       "id": "07-dawn-sweep-certification",
       "title": "Dawn-sweep certification skill",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "The last landing is just outside Aiko’s photograph. The skill checks what she can attest to before it proposes any words for the certificate.",
+      "idiom": "A conversation moves an evidence entity into a draft and a separate confirmation",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Deedmark/Skills.skillsbundle/Skills/dawn-sweep-certification/SKILL.md"
     },
     {
       "slot": 8,
       "id": "08-accra-agent-report-skill",
       "title": "Accra agent-report skill",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "A task agent has filed A-12. Kwame needs to distinguish a filed report from a completed task, and a completed task from an award of distinction.",
+      "idiom": "Define the grading vocabulary before giving tool selection guidance",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Deedmark/Skills.skillsbundle/Skills/accra-agent-report/SKILL.md"
     },
     {
       "slot": 9,
       "id": "09-albertina-bench-to-seal",
       "title": "Albertina bench-to-seal skill",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta’s review is finished. She asks whether Elif can send the print to Deedmark, a question about eligibility rather than an award.",
+      "idiom": "A numerical threshold governs when a second app enters the workflow",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/PaintedBench/Skills.skillsbundle/Skills/albertina-bench-to-seal/SKILL.md"
     },
     {
       "slot": 10,
       "id": "10-poster-series-critique-skill",
       "title": "Poster series critique skill",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Palermo Poster Atelier, Buenos Aires",
+      "scenario": "Lucía has rotated the middle print. Before anyone scores the outer sheets she wants to know what the reversal does to the series.",
+      "idiom": "Choose a comparison tool before starting the single-work rubric",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/PaintedBench/Skills.skillsbundle/Skills/poster-series-critique/SKILL.md"
     },
     {
       "slot": 11,
       "id": "11-family-seat-onboarding",
       "title": "Family seat onboarding skill",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "The Lyon family has already paid for its seats. Camille is setting up a replacement phone and needs to recover access without starting a second subscription.",
+      "idiom": "Check, restore by request and check again before considering a new subscription",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Honorarium/Skills.skillsbundle/Skills/family-seat-onboarding/SKILL.md"
     },
     {
       "slot": 12,
       "id": "12-neighbor-iou-skill",
       "title": "Neighbor IOU skill",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Lucanas Shearing Nail, Peru",
+      "scenario": "A neighbor offers to take over a missing card. Marisol needs to know why the desk will only settle two existing slips belonging to the same pair.",
+      "idiom": "An explicit counterexample prevents a tool from silently rerouting a favor",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/neighbor-iou/SKILL.md"
     },
     {
       "slot": 13,
       "id": "13-loom-bounty-skill",
       "title": "Loom Solana bounty skill",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Chiang Mai Loom Lab",
+      "scenario": "Siriwan wants to explain a priority fee to the weaver who repaired the shuttle. A count of simulator steps is more useful here than a guess about minutes.",
+      "idiom": "Use the weaver’s vocabulary while preserving the chain’s fee and depth units",
+      "status": "bottled",
+      "mode": "skill",
+      "skill": "Apps/Hashpurse/Skills.skillsbundle/Skills/loom-bounty/SKILL.md"
     }
   ]
 }

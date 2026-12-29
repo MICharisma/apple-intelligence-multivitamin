@@ -1,0 +1,44 @@
+{
+  "title": "Oaxaca tip Action Button",
+  "source": "OaxacaTipActionButton.swift",
+  "steps": [
+    {
+      "label": "Give the guild jar its own fixed Action Button shortcut",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-11",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Describe the review without a variable amount",
+      "api": "ParameterSummary",
+      "regions": [
+        {
+          "name": "parametersummary-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-11",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the confirmation even on the hardware shortcut",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "parametersummary-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

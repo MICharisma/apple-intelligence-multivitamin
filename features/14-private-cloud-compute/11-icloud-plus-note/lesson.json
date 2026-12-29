@@ -1,0 +1,30 @@
+{
+  "title": "iCloud+ quota note",
+  "source": "IcloudPlusNote.swift",
+  "steps": [
+    {
+      "label": "Offer the system route only when it is available",
+      "api": "limitIncreaseSuggestion",
+      "regions": [
+        {
+          "name": "limitincreasesuggestion-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the decision to view account options with the reader",
+      "api": "show()",
+      "regions": [
+        {
+          "name": "show-2",
+          "role": "primary"
+        },
+        {
+          "name": "limitincreasesuggestion-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

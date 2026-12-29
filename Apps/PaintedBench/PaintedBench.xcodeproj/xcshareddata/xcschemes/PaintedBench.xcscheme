@@ -4,7 +4,9 @@
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES">
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic"
+      runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -14,9 +16,37 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "E640AA0E7098817D9C3A62FD"
+               BlueprintIdentifier = "3D20A25D5241F4C6BDA8E828"
                BuildableName = "PaintedBench.app"
                BlueprintName = "PaintedBench"
+               ReferencedContainer = "container:PaintedBench.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CFA0B230B967ECAE89690FC0"
+               BuildableName = "PaintedBenchEvaluations.xctest"
+               BlueprintName = "PaintedBenchEvaluations"
+               ReferencedContainer = "container:PaintedBench.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "2E372A792145C57682710CE0"
+               BuildableName = "PaintedBenchIntentTests.xctest"
+               BlueprintName = "PaintedBenchIntentTests"
                ReferencedContainer = "container:PaintedBench.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +57,42 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "3D20A25D5241F4C6BDA8E828"
+            BuildableName = "PaintedBench.app"
+            BlueprintName = "PaintedBench"
+            ReferencedContainer = "container:PaintedBench.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "2E372A792145C57682710CE0"
+               BuildableName = "PaintedBenchIntentTests.xctest"
+               BlueprintName = "PaintedBenchIntentTests"
+               ReferencedContainer = "container:PaintedBench.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CFA0B230B967ECAE89690FC0"
+               BuildableName = "PaintedBenchEvaluations.xctest"
+               BlueprintName = "PaintedBenchEvaluations"
+               ReferencedContainer = "container:PaintedBench.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -43,12 +108,14 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E640AA0E7098817D9C3A62FD"
+            BlueprintIdentifier = "3D20A25D5241F4C6BDA8E828"
             BuildableName = "PaintedBench.app"
             BlueprintName = "PaintedBench"
             ReferencedContainer = "container:PaintedBench.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -60,7 +127,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "E640AA0E7098817D9C3A62FD"
+            BlueprintIdentifier = "3D20A25D5241F4C6BDA8E828"
             BuildableName = "PaintedBench.app"
             BlueprintName = "PaintedBench"
             ReferencedContainer = "container:PaintedBench.xcodeproj">

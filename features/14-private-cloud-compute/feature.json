@@ -4,12 +4,26 @@
   "summary": "32K context, reasoning levels, quotas, and on-device fallbacks.",
   "covers": [
     "PrivateCloudComputeLanguageModel",
-    "contextOptions.reasoningLevel",
-    "32K context",
-    "daily quotas",
-    "on-device fallback"
+    "ContextOptions",
+    "quotaLimitReached",
+    "SystemLanguageModel",
+    "Prompt",
+    "contextSize",
+    "GenerationOptions",
+    "isAvailable",
+    "networkFailure",
+    "@Generable",
+    "generating:",
+    "quotaUsage",
+    "resetDate",
+    "Instructions",
+    "ReasoningLevel",
+    "LanguageModelSession",
+    "limitIncreaseSuggestion",
+    "show()",
+    "respond(to:)"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +31,148 @@
       "id": "01-deep-unlock-copy",
       "title": "Deep unlock copy on PCC",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto has room for more than a shelf label this time. Explain how crossing two strings prepares a student for a longer fingering exercise, without promising an unlock.",
+      "idiom": "Choose the server model explicitly and request deep reasoning for one response",
+      "status": "bottled",
+      "mode": "cloud",
+      "field": "Lesson notes",
+      "initial": "Compare a slow crossing drill with a short alternating pattern."
     },
     {
       "slot": 2,
       "id": "02-quota-fallback-tip",
       "title": "Quota fallback tip copy",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês needs one last sign before the doors open. If the shared daily allowance has run out, the pastry counter can still write a short thank-you on this device.",
+      "idiom": "Catch a typed quota error and run the local branch once",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 3,
       "id": "03-contested-split-moderate",
       "title": "Contested cross-chain split reasoning",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Palermo Print Collective, Buenos Aires",
+      "scenario": "The Palermo escrow covers five printers on Base. One asks for Solana after the tally. Keep the three spare wei visible and flag the missing quote before anyone changes the plan.",
+      "idiom": "Use moderate reasoning for the disagreement and integer arithmetic for the remainder",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 4,
       "id": "04-32k-bounty-dossier",
       "title": "32K multi-chain bounty dossier",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "The blade dossier has hundreds of survey entries and one missing photograph. Find the gap before comparing the Base and Ethereum appendices. The allowance per row is an estimate.",
+      "idiom": "Size a long dossier against contextSize and reserve space for the reply",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 5,
       "id": "05-light-settle-prose",
       "title": "Light settle prose",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "A damp pack went out and the same twenty-four sheets came back. Chiara needs one line to pencil beside the matched pair, with no extra story about the customer.",
+      "idiom": "Combine light reasoning with a short response limit",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 6,
       "id": "06-offline-fallback-chit",
       "title": "Offline fallback chit",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Vera District Print Room, Tbilisi",
+      "scenario": "The print room loses its connection halfway through closing. Oliwia can still rewrite the overtime slip, and the heading tells her which model did the work.",
+      "idiom": "Check availability first and catch a network failure between the check and the reply",
+      "status": "bottled",
+      "mode": "cloud",
+      "field": "Sample slip",
+      "initial": "Oliwia covered two hours at the press. I owe her two hours."
     },
     {
       "slot": 7,
       "id": "07-certificate-legalish-pcc",
       "title": "Certificate legalish PCC",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Kwame’s public report lists three cleared culverts. The municipal desk needs a careful sentence for the register and a separate question to take back to the crew.",
+      "idiom": "Limit a typed cloud draft to a public record and keep issuance separate",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 8,
       "id": "08-quota-ui-deedmark",
       "title": "Quota UI Deedmark",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "The Kiyomizu desk checks its daily allowance before a row of presentations. Report what the system knows and leave the number of remaining drafts unspecified.",
+      "idiom": "Switch on quotaUsage.status and format an optional resetDate",
+      "status": "bottled",
+      "mode": "quota"
     },
     {
       "slot": 9,
       "id": "09-deep-critique-pcc",
       "title": "Deep critique on PCC",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "The Vienna print room has a long run of trial notes. Find the change in the fourth impression and explain what it means for the burr, line and plate tone.",
+      "idiom": "Separate a long proof book from the rubric and request a deep comparison",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 10,
       "id": "10-compare-reasoning-levels",
       "title": "Compare reasoning levels",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Mapo Concept Lab, Seoul",
+      "scenario": "Ji-woo is deciding how much reasoning a two-sentence critique deserves. This comparison sends the same panel note three times. Cancel after any answer to stop early.",
+      "idiom": "Loop over the three reasoning levels in isolated sessions and display partial results",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 11,
       "id": "11-icloud-plus-note",
       "title": "iCloud+ quota note",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "A parent in Lyon asks whether buying family seats increases the writing allowance. The box office can explain the difference and show the system’s own account options when offered.",
+      "idiom": "Render an optional limit-increase action without inferring account status",
+      "status": "bottled",
+      "mode": "quota",
+      "detail": "usageOptions"
     },
     {
       "slot": 12,
       "id": "12-chitbook-batch-pcc",
       "title": "Chitbook batch PCC",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "Bram wants one handoff note for a week at the Haarlem etching bench. Keep the daily signs intact and let the book supply the closing balance.",
+      "idiom": "Batch seven days into one prompt and total the signed entries in Swift",
+      "status": "bottled",
+      "mode": "cloud"
     },
     {
       "slot": 13,
       "id": "13-hashpurse-watch-note",
       "title": "Hashpurse watchOS multi-chain note",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Bergen Dockside Hack Night",
+      "scenario": "At Bergen hack night the crew sketches a watch-sized hold summary. Try it on the phone or Mac host. The helper receives rail names and states without addresses or amounts.",
+      "idiom": "Isolate a watchOS-available function with a narrow input and token budget",
+      "status": "bottled",
+      "mode": "cloud"
     }
   ]
 }

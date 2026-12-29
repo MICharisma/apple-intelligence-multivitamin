@@ -1,0 +1,30 @@
+{
+  "title": "Quota UI Deedmark",
+  "source": "QuotaUiDeedmark.swift",
+  "steps": [
+    {
+      "label": "Read the current quota without generating text",
+      "api": "quotaUsage",
+      "regions": [
+        {
+          "name": "quotausage-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add a reset time only when the system supplies one",
+      "api": "resetDate",
+      "regions": [
+        {
+          "name": "resetdate-2",
+          "role": "primary"
+        },
+        {
+          "name": "quotausage-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

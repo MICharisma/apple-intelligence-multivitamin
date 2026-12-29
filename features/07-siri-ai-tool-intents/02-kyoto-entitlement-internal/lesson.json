@@ -1,0 +1,30 @@
+{
+  "title": "Kyoto entitlement internal tool",
+  "source": "KyotoEntitlementInternal.swift",
+  "steps": [
+    {
+      "label": "Keep the product lookup key inside the app and its extensions",
+      "api": "visibility",
+      "regions": [
+        {
+          "name": "visibility-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Derive the public answer from the private key",
+      "api": "TransientAppEntity",
+      "regions": [
+        {
+          "name": "transientappentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "visibility-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

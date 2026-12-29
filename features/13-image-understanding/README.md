@@ -2,42 +2,108 @@
 
 Feeding images into on-device sessions for evidence and critique.
 
-Status: **0 of 13 bottled** (catalog spec only).
+[All chapters](../../CATALOG.md)
 
-Official direction: Apple Intelligence / App Intents / Foundation Models docs for iOS 27 & macOS 27 (Siri AI Developer Preview notes apply to 27.3+ APIs).
+## [01 · Guild shelf photo unlock](01-guild-shelf-photo-unlock/)
 
-## Examples (0 of 13 bottled)
+**Honorarium** · Oaxaca Clay Guild shopfront
 
-01. **Guild shelf photo unlock** — planned · host `Honorarium` · `01-guild-shelf-photo-unlock`
-02. **Fiddle atelier receipt scan** — planned · host `Honorarium` · `02-fiddle-atelier-receipt`
-03. **Turbine photo → Base bounty** — planned · host `Hashpurse` · `03-turbine-blade-photo-bounty`
-04. **Webtoon panel multi-chain purse** — planned · host `Hashpurse` · `04-webtoon-panel-purse`
-05. **Fabriano sheet stack** — planned · host `Chitbook` · `05-fabriano-sheet-stack`
-06. **Shearing mark card** — planned · host `Chitbook` · `06-shearing-mark-card`
-07. **Dawn path photo seal** — planned · host `Deedmark` · `07-dawn-path-photo-seal`
-08. **Marionette repair photo** — planned · host `Deedmark` · `08-marionette-repair-photo`
-09. **Albertina impression read** — planned · host `Painted Bench` · `09-albertina-impression-read`
-10. **Poster series triptych** — planned · host `Painted Bench` · `10-poster-series-triptych`
-11. **Listening room setlist photo** — planned · host `Honorarium` · `11-listening-room-setlist`
-12. **Still-house chalk tally** — planned · host `Chitbook` · `12-still-house-chalk`
-13. **Civic maquette photo** — planned · host `Painted Bench` · `13-civic-maquette-photo`
+The Oaxaca potters label a single shelf for beginners. A visitor can photograph the shapes and ask whether the Greda molds would help with this batch.
 
-## What each scenario adds
+Check for vision before mixing app catalog text with one image
 
-| Slot | Host | Idiom focus |
-| --- | --- | --- |
-| 01 | Honorarium | session prompt with image attachment |
-| 02 | Honorarium | image + text dual prompt |
-| 03 | Hashpurse | image → Generable BountyBrief with ChainID |
-| 04 | Hashpurse | image understanding before multi-chain Tool.call |
-| 05 | Chitbook | image → numeric Generable |
-| 06 | Chitbook | image compared against entity fields |
-| 07 | Deedmark | image-centric CertificateDraft generation |
-| 08 | Deedmark | multi-image prompt |
-| 09 | Painted Bench | image → ScoreCard Generable |
-| 10 | Painted Bench | multi-image ComparisonSet |
-| 11 | Honorarium | OCR-ish understanding via model, not VisionKit API alone |
-| 12 | Chitbook | image → [TallyMarkDraft] |
-| 13 | Painted Bench | image + rubric instructions together |
+## [02 · Fiddle atelier receipt scan](02-fiddle-atelier-receipt/)
 
-Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).
+**Honorarium** · Tallinn Fiddle Atelier
+
+A student remembers staying an extra hour in Tallinn. Compare that memory with the photographed lesson book before suggesting the atelier’s one-hour tip.
+
+Keep a typed note separate from the labeled image and require a positive reading
+
+## [03 · Turbine photo → Base bounty](03-turbine-blade-photo-bounty/)
+
+**Hashpurse** · Hellisheiði Turbine Desk, Reykjavík
+
+A photograph arrives before the inspector’s report for blade 19. Sigríður can draft the description and verify the proposed Base hold while the inspector retains the final word.
+
+Compare an image-derived brief with the independent ChainID in the bounty fixture
+
+## [04 · Webtoon panel multi-chain purse](04-webtoon-panel-purse/)
+
+**Hashpurse** · Mapo Webtoon Bench, Seoul
+
+Ji-woo wants a cleanup estimate without disclosing the panel to the quoting tool. Only a short description travels to the second session. The two allowances keep their original units.
+
+Separate image understanding from a tool-enabled text session
+
+## [05 · Fabriano sheet stack](05-fabriano-sheet-stack/)
+
+**Chitbook** · Fabriano Mill Desk, Italy
+
+Chiara stacks damp packs by the door, twelve sheets to a pack. Ask for a count and hold the credit if one pack might be hiding another.
+
+Extract a bounded integer, handle occlusion, then do the multiplication in Swift
+
+## [06 · Shearing mark card](06-shearing-mark-card/)
+
+**Chitbook** · Lucanas Shearing Nail, Peru
+
+Marisol sends the second Lucanas card back to the shed. Compare the strokes with the morning credit while keeping the evening debt out of the candidates.
+
+Compare a blind count with open rows after the model has finished reading
+
+## [07 · Dawn path photo seal](07-dawn-path-photo-seal/)
+
+**Deedmark** · Kiyomizu Dawn Sweep Network, Kyoto
+
+At the gate Aiko has a photograph and no signed statement yet. Separate the condition of the path from the question she still needs to answer.
+
+Put the image first and return a typed observation with a witness question
+
+## [08 · Marionette repair photo](08-marionette-repair-photo/)
+
+**Deedmark** · Lyon Marionette Coop
+
+First choose a photograph of the repaired marionette wrist, then a screenshot of the crew’s message. Émile wants to know where the two accounts agree before he signs.
+
+Label and order two attachments in one request
+
+## [09 · Albertina impression read](09-albertina-impression-read/)
+
+**Painted Bench** · Albertina Bench, Vienna
+
+The Vienna bench has one print left to assess. Try the fourth impression and a plain tag in turn. The tag alone should earn no score.
+
+Decode independent scores and validate the draft through ScoreCard
+
+## [10 · Poster series triptych](10-poster-series-triptych/)
+
+**Painted Bench** · Palermo Poster Atelier, Buenos Aires
+
+Lucía lays out three festival posters from left to right. Choose them in that order to rank their contrast. If a name appears twice, someone’s work has been left out.
+
+Enforce both length and uniqueness on a multi-image comparison
+
+## [11 · Listening room setlist photo](11-listening-room-setlist/)
+
+**Honorarium** · District Six Listening Room, Cape Town
+
+The Cape Town audience kept a photograph of the running order. A familiar heading can point guests to the backstage setlist pack without copying the songs or granting a pass.
+
+Use the model as a narrow text reader and match a catalog item locally
+
+## [12 · Still-house chalk tally](12-still-house-chalk/)
+
+**Chitbook** · Qamsar Still House, Iran
+
+Parisa photographs the wall before the next copper batch. Each readable row gets its own draft so she can check the signs before recopying the book.
+
+Extract an array of signed marks, then compactMap the usable rows
+
+## [13 · Civic maquette photo](13-civic-maquette-photo/)
+
+**Painted Bench** · Wellington Civic Gallery
+
+The harbour gallery’s model looks different from ferry height. Pair the view with a short installation note and ask which access, light or scale question needs another drawing.
+
+Derive persistent instructions from the medium and put the changing caption in the prompt

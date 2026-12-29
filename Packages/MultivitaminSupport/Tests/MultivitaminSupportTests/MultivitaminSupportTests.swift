@@ -1,8 +1,9 @@
 import Testing
 @testable import MultivitaminSupport
 
-@Test func scaffoldRootViewStoresIdentity() {
-    let view = ScaffoldRootView(appName: "Honorarium", tagline: "tips")
-    #expect(view.appName == "Honorarium")
-    #expect(view.tagline == "tips")
+@Test func amountsStayInRange() throws {
+    #expect(try LessonInput("80").positiveAmount() == 80)
+    for invalid in ["", "0", "-1", "0.3", "10001", "1e5"] {
+        #expect(throws: DeskError.self) { try LessonInput(invalid).positiveAmount() }
+    }
 }

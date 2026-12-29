@@ -1,0 +1,44 @@
+{
+  "title": "Lisbon offering entity",
+  "source": "LisbonOfferingEntity.swift",
+  "steps": [
+    {
+      "label": "Give Shortcuts one way back to the shop",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve permanent product IDs in the caller’s order",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Put the seasonal pack first without claiming it is owned",
+      "api": "suggestedEntities()",
+      "regions": [
+        {
+          "name": "suggestedentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Albertina impression assay",
+  "source": "AlbertinaImpressionAssay.swift",
+  "steps": [
+    {
+      "label": "Give the follow-up shortcut a named draft",
+      "api": "IntentDescription",
+      "regions": [
+        {
+          "name": "intentdescription-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Select the fourth impression in the bench",
+      "api": "@MainActor",
+      "regions": [
+        {
+          "name": "mainactor-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdescription-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Hand off the draft identifier before any score exists",
+      "api": ".result(value:)",
+      "regions": [
+        {
+          "name": "result-value-3",
+          "role": "primary"
+        },
+        {
+          "name": "mainactor-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

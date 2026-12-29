@@ -1,0 +1,30 @@
+{
+  "title": "Cross-chain split fairness eval",
+  "source": "SplitFairnessEval.swift",
+  "steps": [
+    {
+      "label": "Keep the independently quoted Lightning leg out of the wei remainder",
+      "api": "SampleProtocol",
+      "regions": [
+        {
+          "name": "sampleprotocol-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare the full typed record, including the three stray wei",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-2",
+          "role": "primary"
+        },
+        {
+          "name": "sampleprotocol-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

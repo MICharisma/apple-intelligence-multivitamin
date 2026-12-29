@@ -1,19 +1,33 @@
-import SwiftUI
+import AppIntents
 import DeedmarkKit
-import MultivitaminCatalog
-import MultivitaminSupport
+import SwiftUI
 
 @main
 struct DeedmarkApp: App {
-    private let hostMegaApp: MegaAppID = DeedmarkKit.megaApp
-
     var body: some Scene {
-        WindowGroup {
-            ScaffoldRootView(
-                appName: DeedmarkKit.displayName,
-                tagline: "Certificates as rewards, backed by evidenced deeds"
-            )
-            .accessibilityIdentifier(hostMegaApp.rawValue)
-        }
+        WindowGroup { DeedmarkKit.rootView() }
+    }
+}
+
+struct DeedmarkShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        // region: shortcut-07
+        // focus: Ask \(.applicationName) to certify
+        AppShortcut(
+            intent: SealDawnSweep(),
+            phrases: ["Seal the dawn sweep in \(.applicationName)",
+                              "Ask \(.applicationName) to certify the swept path"],
+            shortTitle: "Seal dawn sweep", systemImageName: "sunrise"
+        )
+        // endregion: shortcut-07
+
+        // region: shortcut-08
+        // focus: CheckLatestReport()
+        AppShortcut(
+            intent: CheckLatestReport(),
+            phrases: ["Check the latest report in \(.applicationName)"],
+            shortTitle: "Review agent report", systemImageName: "doc.text.magnifyingglass"
+        )
+        // endregion: shortcut-08
     }
 }

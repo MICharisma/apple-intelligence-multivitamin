@@ -10,9 +10,11 @@ let package = Package(
     products: [
         .library(name: "MultivitaminSupport", targets: ["MultivitaminSupport"]),
     ],
+    dependencies: [.package(path: "../MultivitaminCatalog")],
     targets: [
         .target(
-            name: "MultivitaminSupport"
+            name: "MultivitaminSupport",
+            dependencies: ["MultivitaminCatalog"]
         ),
         .testTarget(
             name: "MultivitaminSupportTests",

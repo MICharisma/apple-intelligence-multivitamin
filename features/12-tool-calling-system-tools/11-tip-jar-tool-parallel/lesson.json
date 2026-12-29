@@ -1,0 +1,30 @@
+{
+  "title": "Tip jar tool parallel calls",
+  "source": "TipJarToolParallel.swift",
+  "steps": [
+    {
+      "label": "Offer two independent lookups in a single turn",
+      "api": "Tool",
+      "regions": [
+        {
+          "name": "tool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Report the actual grouping instead of assuming parallel calls",
+      "api": "Transcript.ToolCalls",
+      "regions": [
+        {
+          "name": "transcript-toolcalls-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

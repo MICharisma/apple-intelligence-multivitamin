@@ -1,0 +1,30 @@
+{
+  "title": "Fabriano credit transfer",
+  "source": "FabrianoCreditTransfer.swift",
+  "steps": [
+    {
+      "label": "Reject a transfer back to its source rack",
+      "api": "Codable",
+      "regions": [
+        {
+          "name": "codable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Round-trip the typed quantity before preparing the receiving slip",
+      "api": "JSONDecoder",
+      "regions": [
+        {
+          "name": "jsondecoder-2",
+          "role": "primary"
+        },
+        {
+          "name": "codable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Marionette repair photo",
+  "source": "MarionetteRepairPhoto.swift",
+  "steps": [
+    {
+      "label": "Name the first photo after the physical repair",
+      "api": "Attachment.label",
+      "regions": [
+        {
+          "name": "attachment-label-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the screenshot its own reference so the two sources stay distinct",
+      "api": "Attachment.label",
+      "regions": [
+        {
+          "name": "attachment-label-2",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-label-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

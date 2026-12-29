@@ -4,11 +4,20 @@
   "summary": "Tool protocol, custom tools, and system Vision / Spotlight tools.",
   "covers": [
     "Tool",
-    "LanguageModelSession tools:",
-    "Vision system tool",
-    "Spotlight system tool"
+    "Tool.call",
+    "LanguageModelSession",
+    "@Generable",
+    "Generable",
+    "Tool.Output",
+    "CoreSpotlightSource",
+    "SpotlightSearchTool",
+    "OCRTool",
+    "Attachment",
+    "Tool.name",
+    "Transcript.ToolCalls",
+    "LanguageModelError"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -16,91 +25,151 @@
       "id": "01-entitlement-lookup-tool",
       "title": "Entitlement lookup tool",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "Before the late set, the host checks a guest’s backstage pass. Run this before and after unlocking the local setlist to see how the same question changes.",
+      "idiom": "Look up a verified entitlement inside Tool.call, with no purchase method",
+      "status": "bottled",
+      "mode": "storeModel"
     },
     {
       "slot": 2,
       "id": "02-product-catalog-tool",
       "title": "Product catalog tool",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Oaxaca Clay Guild shopfront",
+      "scenario": "The potters have two offerings on the counter. A visitor who needs molds should see the Greda set, even though the kiln tip lives on the same shelf.",
+      "idiom": "Generate a city argument and compactMap the matching unlocks",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Guild city",
+      "initial": "Oaxaca"
     },
     {
       "slot": 3,
       "id": "03-wallet-balance-tool",
       "title": "Per-chain wallet balance tool",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Wellington Ferry Co-op",
+      "scenario": "Aroha checks the Base pool, the crew’s Lightning allocation and the Bitcoin reserve before the ferry departs. Adding the three figures would produce a meaningless total.",
+      "idiom": "Build an array of Generable rows from simulated ChainID and Int64 pairs",
+      "status": "bottled",
+      "mode": "device"
     },
     {
       "slot": 4,
       "id": "04-spotlight-bounty-search",
       "title": "Spotlight bounty-by-chain search",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Tallinn Open Firmware Desk",
+      "scenario": "Liis is comparing the Tallinn patch with earlier mixed payouts. Index the panel brief in F05E03, then look it up by the chain in its description.",
+      "idiom": "Configure SpotlightSearchTool with a bounded Core Spotlight source",
+      "status": "bottled",
+      "mode": "lookup",
+      "field": "Chain keyword",
+      "initial": "Solana"
     },
     {
       "slot": 5,
       "id": "05-chit-find-tool",
       "title": "Chit find tool",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "Chiara thinks the morning crew still owes her sheets. Issue the credit in F01E05 and repeat this search to compare the empty book with a live entry.",
+      "idiom": "Read a MainActor ledger inside a concurrent tool using a generated name",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Neighbor",
+      "initial": "Chiara"
     },
     {
       "slot": 6,
       "id": "06-settlement-apply-tool",
       "title": "Settlement apply tool",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Champagnole Spruce Yard",
+      "scenario": "Luc returned all four boards. Allow one match between the delivery of four and the return of four in a fresh sample ledger. The workshop book stays untouched.",
+      "idiom": "Approve a pair outside the model, then give its tool only those two ledger IDs",
+      "status": "bottled",
+      "mode": "confirm"
     },
     {
       "slot": 7,
       "id": "07-vision-evidence-tool",
       "title": "Vision evidence tool",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko photographed the path beside the paper checklist. The seal desk can read the sign and describe the stones. A witness must still identify who swept them.",
+      "idiom": "Combine a labeled image with Vision’s OCRTool in a PromptBuilder",
+      "status": "bottled",
+      "mode": "image"
     },
     {
       "slot": 8,
       "id": "08-spotlight-certificate-tool",
       "title": "Spotlight certificate tool",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Georgian National Museum Works on Paper, Tbilisi",
+      "scenario": "A visiting Tbilisi registrar is checking Kiyomizu’s filing system. List the path seal in F05E07, look for a second filing and leave the decision with the registrar.",
+      "idiom": "Pair Spotlight with a read-only revocation preview that checks the live register",
+      "status": "bottled",
+      "mode": "lookup"
     },
     {
       "slot": 9,
       "id": "09-vision-work-bench-tool",
       "title": "Vision work bench tool",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "The fourth impression arrived with a handwritten inventory tag. Photograph ALB-441 beside the print and let the bench match the tag against its register before suggesting a rubric.",
+      "idiom": "Ask Vision for a label before passing its text to a custom Tool",
+      "status": "bottled",
+      "mode": "image"
     },
     {
       "slot": 10,
       "id": "10-rubric-fetch-tool",
       "title": "Rubric fetch tool",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Lyon Design Coop",
+      "scenario": "The Lyon crew needs a rubric before anyone scores the wrist. Try the same question with a gallery entrance to see the criteria change with the brief.",
+      "idiom": "Give a tool a precise name and description, then return the chosen medium’s axes",
+      "status": "bottled",
+      "mode": "device",
+      "field": "Design brief",
+      "initial": "A marionette wrist with a cord that can be replaced in the dark."
     },
     {
       "slot": 11,
       "id": "11-tip-jar-tool-parallel",
       "title": "Tip jar tool parallel calls",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Bergen Boatwright Shed",
+      "scenario": "A volunteer in Bergen is also on the District Six guest list. The two checks can happen together. A plus sign shows which calls really appeared in one batch.",
+      "idiom": "Inspect the transcript for grouped tool calls without assuming execution order",
+      "status": "bottled",
+      "mode": "storeModel"
     },
     {
       "slot": 12,
       "id": "12-iou-spotlight-hybrid",
       "title": "IOU Spotlight hybrid",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "La Paz Shawl Counter",
+      "scenario": "Elena is borrowing Fabriano’s shorthand for her La Paz counter. Index a mill slip in F05E05, then turn its signed count into a caption without calling sheets shawls.",
+      "idiom": "Find an indexed amount, then translate its sign with a second tool",
+      "status": "bottled",
+      "mode": "lookup"
     },
     {
       "slot": 13,
       "id": "13-escrow-status-tool",
       "title": "Per-chain escrow status tool",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Chiang Mai Loom Lab",
+      "scenario": "Siriwan checks the loom before work, after release and again after 32 slots. The sample desk can distinguish a held amount from a settled payout.",
+      "idiom": "Return a Generable snapshot from the simulator’s actual escrow state",
+      "status": "bottled",
+      "mode": "device"
     }
   ]
 }

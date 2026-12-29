@@ -1,0 +1,30 @@
+{
+  "title": "Fabriano spoken tally",
+  "source": "FabrianoSpokenTally.swift",
+  "steps": [
+    {
+      "label": "Keep spoken workshop notes on the local model",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask for a preview without granting the model any ledger tools",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

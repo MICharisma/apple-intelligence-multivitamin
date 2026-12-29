@@ -30,3 +30,8 @@ Packages/*/Package.resolved
 __pycache__/
 *.pyc
 .venv/
+
+# Optional, locally licensed weights are never part of the catalog.
+/Optional/Resources/
+/Optional/LocalModels/.swiftpm/
+/Tests/ModelWalkthroughs/.swiftpm/

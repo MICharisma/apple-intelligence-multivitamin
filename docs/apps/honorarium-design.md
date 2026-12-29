@@ -1,6 +1,7 @@
 # Honorarium — Product & Feature Design
 
-**Status:** design review for Mike (no implementation code in this PR)  
+Original product brief. The [working counter](../../Packages/HonorariumKit/Sources/HonorariumKit/Domain/VenueDesk.swift) and [scheme’s local products](../../Apps/Honorarium/Honorarium.storekit) support all 54 lessons. The proposed navigation and type names below are design history. See [APPS.md](../../APPS.md) for the current desk.
+
 **Host id:** `honorarium`  
 **Kit:** `Packages/HonorariumKit`  
 **Catalog load:** 54 of 234 Multivitamin examples (exactly 3 slots in every feature 01–18)  

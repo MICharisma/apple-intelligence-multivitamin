@@ -1,0 +1,30 @@
+{
+  "title": "IOU Spotlight hybrid",
+  "source": "IouSpotlightHybrid.swift",
+  "steps": [
+    {
+      "label": "Turn the sign into the direction of the obligation",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Narrow the model’s search vocabulary to indexed items",
+      "api": "SpotlightSearchTool",
+      "regions": [
+        {
+          "name": "spotlightsearchtool-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

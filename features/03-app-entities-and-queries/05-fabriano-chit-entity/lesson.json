@@ -1,0 +1,44 @@
+{
+  "title": "Fabriano chit entity",
+  "source": "FabrianoChitEntity.swift",
+  "steps": [
+    {
+      "label": "Reflect the current status in the system image",
+      "api": "DisplayRepresentation",
+      "regions": [
+        {
+          "name": "displayrepresentation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Re-read the book so a closed mark is still resolvable",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "displayrepresentation-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Suggest only open sheets to Chiara",
+      "api": "suggestedEntities()",
+      "regions": [
+        {
+          "name": "suggestedentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

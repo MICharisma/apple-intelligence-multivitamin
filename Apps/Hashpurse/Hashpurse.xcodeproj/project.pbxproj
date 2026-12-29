@@ -3,80 +3,226 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		426782FD73372FC5700873A1 /* HashpurseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E4013BDB5FD8E72318AA40B /* HashpurseApp.swift */; };
-		2F1AE8742DDAC6773E71F992 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 582245C75143F010879C8F2D /* Assets.xcassets */; };
-		3061091C48918351B9C09703 /* MultivitaminCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 7D29BB2D3497A43C040530A6 /* MultivitaminCatalog */; };
-		499ECCB037741AD5799C4163 /* MultivitaminSupport in Frameworks */ = {isa = PBXBuildFile; productRef = DBFA8954F4CE01FC653FAEDF /* MultivitaminSupport */; };
-		4E44277DC5B31B84975D363B /* HashpurseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 050713290751D3BCA280615A /* HashpurseKit */; };
+		2204D8D0FCF9050B73D10F74 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = E4A76EF72B5472B0CAC19E08 /* Skills.skillsbundle */; };
+		453FCFF20745391EEC6B6287 /* SplitConfirmationPath.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E8B302802810B4A90EFE7D /* SplitConfirmationPath.swift */; };
+		8D2565B60627DCCDA7784762 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C0A2E1411D94E3334CBCF0D0 /* Assets.xcassets */; };
+		8D3D9DE664B86E515DD32EAD /* BountyQueryTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573E3770EA763E8219ACB4A5 /* BountyQueryTest.swift */; };
+		BCDEBF0A7D328E3535EDEE7D /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DB24B064F61C4779B1C38C8 /* LaunchTests.swift */; };
+		BF23C58596E8EE37A891A084 /* WalletEnumerableStableIds.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF09EAA6DB4050787F78BB7 /* WalletEnumerableStableIds.swift */; };
+		CFF221B1BB871BD12F623FB4 /* BountyScopeRubric.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F2A1C52ABC6BE83F7E0562E /* BountyScopeRubric.swift */; };
+		F3732564848431D3B7ECC87E /* HashpurseKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3FE41A888C2B6E998DD363D0 /* HashpurseKit */; };
+		F54654C345542CEEF17B13CE /* HashpurseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD13E953D54CD15F68BE9E9F /* HashpurseApp.swift */; };
+		F56ED09F4D3DDA5DF7622157 /* SplitFairnessEval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 156C2E1FF3C895AC01129198 /* SplitFairnessEval.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		0C6717F907B1BAF028D127AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4EF5E4997CF5102DEA9F868B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 535B4AC83B3177D3281F7301;
+			remoteInfo = Hashpurse;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		9E4013BDB5FD8E72318AA40B /* HashpurseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HashpurseApp.swift; sourceTree = "<group>"; };
-		582245C75143F010879C8F2D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		2FC2E3421ABBC7B7857BBE67 /* Hashpurse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hashpurse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0BF09EAA6DB4050787F78BB7 /* WalletEnumerableStableIds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletEnumerableStableIds.swift; sourceTree = "<group>"; };
+		0F2A1C52ABC6BE83F7E0562E /* BountyScopeRubric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BountyScopeRubric.swift; sourceTree = "<group>"; };
+		156C2E1FF3C895AC01129198 /* SplitFairnessEval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitFairnessEval.swift; sourceTree = "<group>"; };
+		573E3770EA763E8219ACB4A5 /* BountyQueryTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BountyQueryTest.swift; sourceTree = "<group>"; };
+		5DB24B064F61C4779B1C38C8 /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		5EB7C528AE91374194CE6D4A /* HashpurseEvaluations.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HashpurseEvaluations.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D356B189A66F9BF7EA3D9DA /* HashpurseIntentTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HashpurseIntentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCAB856EF8D7C9C13B7778BB /* Hashpurse.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Hashpurse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD13E953D54CD15F68BE9E9F /* HashpurseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HashpurseApp.swift; sourceTree = "<group>"; };
+		C0A2E1411D94E3334CBCF0D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C6E8B302802810B4A90EFE7D /* SplitConfirmationPath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplitConfirmationPath.swift; sourceTree = "<group>"; };
+		DF9B1B6864B094D27C8F9201 /* HashpurseKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HashpurseKit; path = ../../Packages/HashpurseKit; sourceTree = SOURCE_ROOT; };
+		E4A76EF72B5472B0CAC19E08 /* Skills.skillsbundle */ = {isa = PBXFileReference; path = Skills.skillsbundle; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		78ECFA8290E2608196A2FB87 /* Frameworks */ = {
+		FCA240D17E013D723A6C8E27 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4E44277DC5B31B84975D363B /* HashpurseKit in Frameworks */,
-				3061091C48918351B9C09703 /* MultivitaminCatalog in Frameworks */,
-				499ECCB037741AD5799C4163 /* MultivitaminSupport in Frameworks */,
+				F3732564848431D3B7ECC87E /* HashpurseKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		C1DB11021D54AEDB46E40280 = {
+		0C4A1C17652960E7E4C1C499 /* apple-intelligence-multivitamin */ = {
 			isa = PBXGroup;
 			children = (
-				445A0204A860D79C93A1850B /* Hashpurse */,
-				1E51C51C9F6B49FAA90A93FB /* Packages */,
-				83FB2DE9926F917DDADA8BC0 /* Products */,
+				3F31D951863D9F6136F6FC6F /* Packages */,
+				BFFAA872480AA7722965684E /* Tests */,
 			);
+			name = "apple-intelligence-multivitamin";
+			path = ../..;
 			sourceTree = "<group>";
 		};
-		445A0204A860D79C93A1850B /* Hashpurse */ = {
+		21DEDB05E030F7EE7B442489 /* AppIntentsScaffolding */ = {
 			isa = PBXGroup;
 			children = (
-				9E4013BDB5FD8E72318AA40B /* HashpurseApp.swift */,
-				582245C75143F010879C8F2D /* Assets.xcassets */,
+				5DB24B064F61C4779B1C38C8 /* LaunchTests.swift */,
 			);
-			name = Hashpurse;
+			path = AppIntentsScaffolding;
 			sourceTree = "<group>";
 		};
-		1E51C51C9F6B49FAA90A93FB /* Packages */ = {
+		24896BE90A3949E7A5C64BC2 /* E04_SplitConfirmationPath */ = {
 			isa = PBXGroup;
 			children = (
+				C6E8B302802810B4A90EFE7D /* SplitConfirmationPath.swift */,
+			);
+			path = E04_SplitConfirmationPath;
+			sourceTree = "<group>";
+		};
+		25C740EB3345385C9621EB43 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DF9B1B6864B094D27C8F9201 /* HashpurseKit */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
 		};
-		83FB2DE9926F917DDADA8BC0 /* Products */ = {
+		35DD2DAE7DA9EBBA03BC9C81 /* F17 */ = {
 			isa = PBXGroup;
 			children = (
-				2FC2E3421ABBC7B7857BBE67 /* Hashpurse.app */,
+				AA6714980DCFEAC33DE21295 /* E03_SplitFairnessEval */,
+				E7A4CF10B165B68F33FD0132 /* E04_BountyScopeRubric */,
+			);
+			path = F17;
+			sourceTree = "<group>";
+		};
+		3B851691331F47CEAAC5F6BE /* HashpurseKit */ = {
+			isa = PBXGroup;
+			children = (
+				AC5F1CB2FCAED526CFAB9A21 /* Examples */,
+			);
+			path = HashpurseKit;
+			sourceTree = "<group>";
+		};
+		3F31D951863D9F6136F6FC6F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C7F87F4A12F0D3EDDB5CE805 /* HashpurseKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		876222B2791D0F1FE52ED7E6 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3B851691331F47CEAAC5F6BE /* HashpurseKit */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		89760DAD87DB313F0423657F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BCAB856EF8D7C9C13B7778BB /* Hashpurse.app */,
+				5EB7C528AE91374194CE6D4A /* HashpurseEvaluations.xctest */,
+				6D356B189A66F9BF7EA3D9DA /* HashpurseIntentTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A4BD35576718971AF9FDE77B /* E03_BountyQueryTest */ = {
+			isa = PBXGroup;
+			children = (
+				573E3770EA763E8219ACB4A5 /* BountyQueryTest.swift */,
+			);
+			path = E03_BountyQueryTest;
+			sourceTree = "<group>";
+		};
+		A7FAFCEA49F50054E0EEC232 = {
+			isa = PBXGroup;
+			children = (
+				C0A2E1411D94E3334CBCF0D0 /* Assets.xcassets */,
+				BD13E953D54CD15F68BE9E9F /* HashpurseApp.swift */,
+				E4A76EF72B5472B0CAC19E08 /* Skills.skillsbundle */,
+				0C4A1C17652960E7E4C1C499 /* apple-intelligence-multivitamin */,
+				25C740EB3345385C9621EB43 /* Packages */,
+				89760DAD87DB313F0423657F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA6714980DCFEAC33DE21295 /* E03_SplitFairnessEval */ = {
+			isa = PBXGroup;
+			children = (
+				156C2E1FF3C895AC01129198 /* SplitFairnessEval.swift */,
+			);
+			path = E03_SplitFairnessEval;
+			sourceTree = "<group>";
+		};
+		AC5F1CB2FCAED526CFAB9A21 /* Examples */ = {
+			isa = PBXGroup;
+			children = (
+				F4C4B36DFFA419A5DF7E2372 /* F09 */,
+				35DD2DAE7DA9EBBA03BC9C81 /* F17 */,
+			);
+			path = Examples;
+			sourceTree = "<group>";
+		};
+		B251AF1D254ED7540398256B /* E13_WalletEnumerableStableIds */ = {
+			isa = PBXGroup;
+			children = (
+				0BF09EAA6DB4050787F78BB7 /* WalletEnumerableStableIds.swift */,
+			);
+			path = E13_WalletEnumerableStableIds;
+			sourceTree = "<group>";
+		};
+		BFFAA872480AA7722965684E /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				21DEDB05E030F7EE7B442489 /* AppIntentsScaffolding */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C7F87F4A12F0D3EDDB5CE805 /* HashpurseKit */ = {
+			isa = PBXGroup;
+			children = (
+				876222B2791D0F1FE52ED7E6 /* Sources */,
+			);
+			path = HashpurseKit;
+			sourceTree = "<group>";
+		};
+		E7A4CF10B165B68F33FD0132 /* E04_BountyScopeRubric */ = {
+			isa = PBXGroup;
+			children = (
+				0F2A1C52ABC6BE83F7E0562E /* BountyScopeRubric.swift */,
+			);
+			path = E04_BountyScopeRubric;
+			sourceTree = "<group>";
+		};
+		F4C4B36DFFA419A5DF7E2372 /* F09 */ = {
+			isa = PBXGroup;
+			children = (
+				A4BD35576718971AF9FDE77B /* E03_BountyQueryTest */,
+				24896BE90A3949E7A5C64BC2 /* E04_SplitConfirmationPath */,
+				B251AF1D254ED7540398256B /* E13_WalletEnumerableStableIds */,
+			);
+			path = F09;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		ECDCEEEFBAC974D247F3B2EA /* Hashpurse */ = {
+		535B4AC83B3177D3281F7301 /* Hashpurse */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D2D16F5FDB6FECE637BDE685 /* Build configuration list for PBXNativeTarget "Hashpurse" */;
+			buildConfigurationList = 37BC0168BC68BBFBA3C56404 /* Build configuration list for PBXNativeTarget "Hashpurse" */;
 			buildPhases = (
-				41175D8443215F7603C0A6D1 /* Sources */,
-				78ECFA8290E2608196A2FB87 /* Frameworks */,
-				17155A2EAA43E891448698EB /* Resources */,
+				DAFD496BE655E4A2D51687BB /* Sources */,
+				940C65EDD500359DFFD82BCE /* Resources */,
+				FCA240D17E013D723A6C8E27 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -84,233 +230,468 @@
 			);
 			name = Hashpurse;
 			packageProductDependencies = (
-				050713290751D3BCA280615A /* HashpurseKit */,
-				7D29BB2D3497A43C040530A6 /* MultivitaminCatalog */,
-				DBFA8954F4CE01FC653FAEDF /* MultivitaminSupport */,
+				3FE41A888C2B6E998DD363D0 /* HashpurseKit */,
 			);
 			productName = Hashpurse;
-			productReference = 2FC2E3421ABBC7B7857BBE67 /* Hashpurse.app */;
+			productReference = BCAB856EF8D7C9C13B7778BB /* Hashpurse.app */;
 			productType = "com.apple.product-type.application";
+		};
+		BEB4DA334368A1109CC7FC7F /* HashpurseIntentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6002A8E1275B904BFE7C57EC /* Build configuration list for PBXNativeTarget "HashpurseIntentTests" */;
+			buildPhases = (
+				0F3A1B42B00869BC91DB1B47 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ABC923CADCA092460741B4DD /* PBXTargetDependency */,
+			);
+			name = HashpurseIntentTests;
+			packageProductDependencies = (
+			);
+			productName = HashpurseIntentTests;
+			productReference = 6D356B189A66F9BF7EA3D9DA /* HashpurseIntentTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		E0A61BF0213A92AF1CF6FA59 /* HashpurseEvaluations */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 77DBF5830F8A186F974B9A1C /* Build configuration list for PBXNativeTarget "HashpurseEvaluations" */;
+			buildPhases = (
+				0B2E3578F9C9B765FD34799B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HashpurseEvaluations;
+			packageProductDependencies = (
+			);
+			productName = HashpurseEvaluations;
+			productReference = 5EB7C528AE91374194CE6D4A /* HashpurseEvaluations.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		695EDBE2DB97F77A6C0C72AC /* Project object */ = {
+		4EF5E4997CF5102DEA9F868B /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2700;
+				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					ECDCEEEFBAC974D247F3B2EA = {
-						CreatedOnToolsVersion = 27.0;
+					BEB4DA334368A1109CC7FC7F = {
+						TestTargetID = 535B4AC83B3177D3281F7301;
 					};
 				};
 			};
-			buildConfigurationList = 24570D8FDC5B4DDCFA370E81 /* Build configuration list for PBXProject "Hashpurse" */;
-			compatibilityVersion = "Xcode 15.0";
+			buildConfigurationList = 97414F66D731148D7C600D8B /* Build configuration list for PBXProject "Hashpurse" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = C1DB11021D54AEDB46E40280;
+			mainGroup = A7FAFCEA49F50054E0EEC232;
+			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				933705C23213A13CFF7524FC /* XCLocalSwiftPackageReference "../../Packages/HashpurseKit" */,
-				01E7D5B5A044C520717E702C /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */,
-				87F1FB8B6099E8BBF1A82A8B /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */,
+				347C861027EB5FC5517F2A95 /* XCLocalSwiftPackageReference "../../Packages/HashpurseKit" */,
 			);
-			productRefGroup = 83FB2DE9926F917DDADA8BC0 /* Products */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 89760DAD87DB313F0423657F /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				ECDCEEEFBAC974D247F3B2EA /* Hashpurse */,
+				535B4AC83B3177D3281F7301 /* Hashpurse */,
+				BEB4DA334368A1109CC7FC7F /* HashpurseIntentTests */,
+				E0A61BF0213A92AF1CF6FA59 /* HashpurseEvaluations */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		17155A2EAA43E891448698EB /* Resources */ = {
+		940C65EDD500359DFFD82BCE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2F1AE8742DDAC6773E71F992 /* Assets.xcassets in Resources */,
+				8D2565B60627DCCDA7784762 /* Assets.xcassets in Resources */,
+				2204D8D0FCF9050B73D10F74 /* Skills.skillsbundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		41175D8443215F7603C0A6D1 /* Sources */ = {
+		0B2E3578F9C9B765FD34799B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				426782FD73372FC5700873A1 /* HashpurseApp.swift in Sources */,
+				CFF221B1BB871BD12F623FB4 /* BountyScopeRubric.swift in Sources */,
+				F56ED09F4D3DDA5DF7622157 /* SplitFairnessEval.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0F3A1B42B00869BC91DB1B47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D3D9DE664B86E515DD32EAD /* BountyQueryTest.swift in Sources */,
+				BCDEBF0A7D328E3535EDEE7D /* LaunchTests.swift in Sources */,
+				453FCFF20745391EEC6B6287 /* SplitConfirmationPath.swift in Sources */,
+				BF23C58596E8EE37A891A084 /* WalletEnumerableStableIds.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAFD496BE655E4A2D51687BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F54654C345542CEEF17B13CE /* HashpurseApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		ABC923CADCA092460741B4DD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 535B4AC83B3177D3281F7301 /* Hashpurse */;
+			targetProxy = 0C6717F907B1BAF028D127AB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		8F421F679CA896FB94DC9B13 /* Debug */ = {
+		35B9B6D3B4144F43C3B34F0F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		5450406649C9CE9A162A7C0D /* Release */ = {
+		3A91391E05AE2B6F5DDA0D00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse.Evaluations;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3DCA88102297E6B2556EAC76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hashpurse;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7FED4F16E92B22C208F26D0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse.Evaluations;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C5BA09ADF626006878EA75BE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse.IntentTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hashpurse;
+			};
+			name = Debug;
+		};
+		C6250F53817FB3E321FFEA74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse.IntentTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Hashpurse;
+			};
+			name = Release;
+		};
+		DA874B791B123D56659AE681 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Release;
-		};
-		B2D991D55ED69F97B69168CE /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Hashpurse";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E54F4B406E1517882481BC58 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Hashpurse;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
-		};
-		A79BE610256620CEEF290BD3 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Hashpurse";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Hashpurse;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		24570D8FDC5B4DDCFA370E81 /* Build configuration list for PBXProject "Hashpurse" */ = {
+		37BC0168BC68BBFBA3C56404 /* Build configuration list for PBXNativeTarget "Hashpurse" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				8F421F679CA896FB94DC9B13 /* Debug */,
-				5450406649C9CE9A162A7C0D /* Release */,
+				E54F4B406E1517882481BC58 /* Debug */,
+				3DCA88102297E6B2556EAC76 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		D2D16F5FDB6FECE637BDE685 /* Build configuration list for PBXNativeTarget "Hashpurse" */ = {
+		6002A8E1275B904BFE7C57EC /* Build configuration list for PBXNativeTarget "HashpurseIntentTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B2D991D55ED69F97B69168CE /* Debug */,
-				A79BE610256620CEEF290BD3 /* Release */,
+				C5BA09ADF626006878EA75BE /* Debug */,
+				C6250F53817FB3E321FFEA74 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		77DBF5830F8A186F974B9A1C /* Build configuration list for PBXNativeTarget "HashpurseEvaluations" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A91391E05AE2B6F5DDA0D00 /* Debug */,
+				7FED4F16E92B22C208F26D0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97414F66D731148D7C600D8B /* Build configuration list for PBXProject "Hashpurse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35B9B6D3B4144F43C3B34F0F /* Debug */,
+				DA874B791B123D56659AE681 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		933705C23213A13CFF7524FC /* XCLocalSwiftPackageReference "../../Packages/HashpurseKit" */ = {
+		347C861027EB5FC5517F2A95 /* XCLocalSwiftPackageReference "../../Packages/HashpurseKit" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../Packages/HashpurseKit;
-		};
-		01E7D5B5A044C520717E702C /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminCatalog;
-		};
-		87F1FB8B6099E8BBF1A82A8B /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminSupport;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		050713290751D3BCA280615A /* HashpurseKit */ = {
+		3FE41A888C2B6E998DD363D0 /* HashpurseKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 933705C23213A13CFF7524FC /* XCLocalSwiftPackageReference "../../Packages/HashpurseKit" */;
 			productName = HashpurseKit;
-		};
-		7D29BB2D3497A43C040530A6 /* MultivitaminCatalog */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 01E7D5B5A044C520717E702C /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */;
-			productName = MultivitaminCatalog;
-		};
-		DBFA8954F4CE01FC653FAEDF /* MultivitaminSupport */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 87F1FB8B6099E8BBF1A82A8B /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */;
-			productName = MultivitaminSupport;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 695EDBE2DB97F77A6C0C72AC /* Project object */;
+	rootObject = 4EF5E4997CF5102DEA9F868B /* Project object */;
 }

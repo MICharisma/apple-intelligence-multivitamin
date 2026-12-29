@@ -1,0 +1,30 @@
+{
+  "title": "Comparison set schema",
+  "source": "ComparisonSetSchema.swift",
+  "steps": [
+    {
+      "label": "Reject duplicate briefs before comparing them",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "set-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep each curator’s reference paired with its title",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "set-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

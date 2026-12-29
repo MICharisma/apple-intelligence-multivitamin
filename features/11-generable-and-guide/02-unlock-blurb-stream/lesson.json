@@ -1,0 +1,30 @@
+{
+  "title": "Unlock blurb stream",
+  "source": "UnlockBlurbStream.swift",
+  "steps": [
+    {
+      "label": "Ask for two separately arriving fields",
+      "api": "streamResponse",
+      "regions": [
+        {
+          "name": "streamresponse-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Render the heading even while the caption is missing",
+      "api": "PartiallyGenerated",
+      "regions": [
+        {
+          "name": "partiallygenerated-2",
+          "role": "primary"
+        },
+        {
+          "name": "streamresponse-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

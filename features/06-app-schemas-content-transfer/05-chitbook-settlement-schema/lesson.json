@@ -1,0 +1,30 @@
+{
+  "title": "Chitbook settlement schema",
+  "source": "ChitbookSettlementSchema.swift",
+  "steps": [
+    {
+      "label": "Offer a tab-separated row to a spreadsheet paste target",
+      "api": "ProxyRepresentation",
+      "regions": [
+        {
+          "name": "proxyrepresentation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Drag three columns directly from the desk",
+      "api": "draggable",
+      "regions": [
+        {
+          "name": "draggable-2",
+          "role": "primary"
+        },
+        {
+          "name": "proxyrepresentation-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

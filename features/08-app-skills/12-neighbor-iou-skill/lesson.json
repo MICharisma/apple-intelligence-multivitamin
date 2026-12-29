@@ -1,0 +1,44 @@
+{
+  "title": "Neighbor IOU skill",
+  "source": "NeighborIouSkill.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Disallow an invisible third party",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Wait for both references",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

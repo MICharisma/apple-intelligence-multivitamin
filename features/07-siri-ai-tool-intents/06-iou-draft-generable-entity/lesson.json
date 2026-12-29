@@ -1,0 +1,44 @@
+{
+  "title": "IOU draft generable entity",
+  "source": "IouDraftGenerableEntity.swift",
+  "steps": [
+    {
+      "label": "Let Siri assemble an editable IOU instead of finding an existing row",
+      "api": "@AppEntity(.generable)",
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Accept a freshly generated draft as the tool argument",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Validate the shift even after generation",
+      "api": "TransientAppEntity",
+      "regions": [
+        {
+          "name": "transientappentity-3",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

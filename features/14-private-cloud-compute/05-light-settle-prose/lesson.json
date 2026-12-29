@@ -1,0 +1,30 @@
+{
+  "title": "Light settle prose",
+  "source": "LightSettleProse.swift",
+  "steps": [
+    {
+      "label": "Spend the smallest reasoning level on a single balanced line",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the receipt small enough to fit the mill book",
+      "api": "GenerationOptions",
+      "regions": [
+        {
+          "name": "generationoptions-2",
+          "role": "primary"
+        },
+        {
+          "name": "contextoptions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

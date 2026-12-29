@@ -1,0 +1,30 @@
+{
+  "title": "Qamsar still settle snippet",
+  "source": "QamsarStillSettleSnippet.swift",
+  "steps": [
+    {
+      "label": "Compare open slips instead of two identical net balances",
+      "api": "ShowsSnippetView",
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Pass two immutable counts to the snippet",
+      "api": "SnippetIntent",
+      "regions": [
+        {
+          "name": "snippetintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "showssnippetview-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

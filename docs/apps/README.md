@@ -1,13 +1,11 @@
-# Mega-app design specs
+# The five desks
 
-One deep design doc per mega-app, reviewed before bottling that app’s Multivitamin examples.
+Start with [the hands-on guide](../../APPS.md) or [a reading path](../../README.md#follow-a-story). The original briefs describe the wider product ideas. The implementations and catalog show exactly which behavior each lesson uses.
 
-| App | Doc | Status |
+| Host | Working desk | Original brief |
 | --- | --- | --- |
-| Honorarium | [honorarium-design.md](honorarium-design.md) | Local StoreKit |
-| Hashpurse | [hashpurse-design.md](hashpurse-design.md) | Local simulator |
-| Chitbook | — | Pending |
-| Deedmark | — | Pending |
-| Painted Bench | — | Pending |
-
-Sketches remain in [APPS.md](../../APPS.md). Do not put implementation code here.
+| Honorarium | [Local venue counter](../../Packages/HonorariumKit/Sources/HonorariumKit/Domain/VenueDesk.swift) | [StoreKit and tiers](honorarium-design.md) |
+| Hashpurse | [Simulated purse](../../Packages/HashpurseKit/Sources/HashpurseKit/Simulation/Purse.swift) | [Bounties and rails](hashpurse-design.md) |
+| Chitbook | [Workshop ledger](../../Packages/ChitbookKit/Sources/ChitbookKit/Domain/Ledger.swift) | [Chits and settlements](../../APPS.md#3-chitbook) |
+| Deedmark | [Evidence and seals](../../Packages/DeedmarkKit/Sources/DeedmarkKit/Domain/SealDesk.swift) | [Witnesses](../../APPS.md#4-deedmark) |
+| Painted Bench | [Critique desk](../../Packages/PaintedBenchKit/Sources/PaintedBenchKit/Domain/CritiqueDesk.swift) | [Rubrics and scores](../../APPS.md#5-painted-bench) |

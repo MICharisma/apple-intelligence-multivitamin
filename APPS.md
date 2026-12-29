@@ -10,13 +10,23 @@ Five coherent apps, one compensation theme. Every Multivitamin example lives ins
 | `deedmark` | **Deedmark** | Certificates as rewards, backed by evidenced deeds |
 | `painted-bench` | **Painted Bench** | Identify and evaluate art, design, and concepts |
 
-Shared package: `MultivitaminCatalog` indexes every example → host app → feature slot. See [ARCHITECTURE.md](ARCHITECTURE.md).
+The [catalog](CATALOG.md) maps every lesson to one host. Each kit owns a working desk and an ordered list of lessons. The following sketches also describe potential product extensions. Use these paths to try the implemented desks.
+
+| Scheme | Examples | Try this in the desk |
+| --- | ---: | --- |
+| [Honorarium](Packages/HonorariumKit/Sources/HonorariumKit/Domain/VenueDesk.swift) | 54 | Check local entitlements. Compare a €3 consumable with the Greda molds unlock. Only the latter can supply the reference in F06E01. |
+| [Hashpurse](Packages/HashpurseKit/Sources/HashpurseKit/Simulation/Purse.swift) | 48 | Post the blade hold and review as Sigríður. Advance the clock until the inspector and both welders settle. Try Wellington again without revealing the Lightning preimage. |
+| [Chitbook](Packages/ChitbookKit/Sources/ChitbookKit/Domain/Ledger.swift) | 53 | Match the Lucanas cards. Issue sheets in Fabriano and reverse a mark. Watch which entries leave the open book. |
+| [Deedmark](Packages/DeedmarkKit/Sources/DeedmarkKit/Domain/SealDesk.swift) | 37 | Compare the private Kiyomizu photograph with the Accra report. Review a citation, seal it, then give a reason for revocation. |
+| [PaintedBench](Packages/PaintedBenchKit/Sources/PaintedBenchKit/Domain/CritiqueDesk.swift) | 42 | Score the Albertina print and the Mapo panel. Compare the criteria and review the ranking. A mean of 85 permits a nomination. |
+
+The [architecture](ARCHITECTURE.md) explains how these desks share references. A handoff is a reviewable record. Importing a file never grants a right, issues a seal, releases a hold or changes a balance.
 
 ---
 
 ## 1. Honorarium
 
-**Detailed design (review):** [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md) — product UX, StoreKit 2 domain model, all 54 example blueprints, Skills, on-device vs PCC, evaluations, and bottling order.
+**Original product design** · [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md) — product UX, StoreKit 2 domain model, all 54 example blueprints, Skills, on-device vs PCC, evaluations, and bottling order.
 
 **One-liner.** A StoreKit-backed tip and unlock desk for ateliers, schools, workshops, and small venues that compensate people with paid tiers, tip jars, and unlockable packs.
 
@@ -223,4 +233,4 @@ These bridges keep the five apps one theme without merging them:
 | IOU bridges a split | Chitbook → Hashpurse | Local chit until a simulated chain pays |
 | Offering transfer | Honorarium ↔ Painted Bench | App Schema content transfer of a pack tied to a scored work |
 
-App Schemas and Spotlight indexing are the primary transfer surfaces; examples that use a bridge still name a **single host** mega-app (the one that owns the primary type) and mention the peer in the scenario text.
+Chapter 06 uses App Schemas, Shortcuts and JSON handoffs. Chapter 05 shows local indexing and removal separately. See [DeskHandoff](Packages/MultivitaminCatalog/Sources/MultivitaminCatalog/DeskHandoff.swift) for the routes and checks.

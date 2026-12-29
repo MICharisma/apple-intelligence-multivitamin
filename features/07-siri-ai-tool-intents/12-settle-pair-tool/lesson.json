@@ -1,0 +1,30 @@
+{
+  "title": "Settle pair tool",
+  "source": "SettlePairTool.swift",
+  "steps": [
+    {
+      "label": "Preserve both independently resolved identities",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Revalidate against the ledger after the conversation pauses",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

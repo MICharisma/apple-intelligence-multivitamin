@@ -1,0 +1,44 @@
+{
+  "title": "Albertina bench-to-seal skill",
+  "source": "AlbertinaBenchToSeal.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start with the saved critique",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish eligibility from a certificate",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

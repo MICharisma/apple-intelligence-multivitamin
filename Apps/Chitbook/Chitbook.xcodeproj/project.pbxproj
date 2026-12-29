@@ -3,80 +3,255 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		42B384B7A8EE8955AC25EDDC /* ChitbookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F984C2F768C43FE08762F48C /* ChitbookApp.swift */; };
-		4634F19E0215C1F5ED6595CA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2202357AAEE7F2E85C50A4AA /* Assets.xcassets */; };
-		E98753DD7FD39B22136E26EE /* MultivitaminCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 295CB0F7251AD2307F667317 /* MultivitaminCatalog */; };
-		3CFEEF672EB84CBC41F64FB9 /* MultivitaminSupport in Frameworks */ = {isa = PBXBuildFile; productRef = FA57133E1D1D1EA5DD07C8E0 /* MultivitaminSupport */; };
-		DEC30AEC255D5CE9E858419A /* ChitbookKit in Frameworks */ = {isa = PBXBuildFile; productRef = E3F03A663AE0213DA1407B08 /* ChitbookKit */; };
+		23FF01714A348FAF41A79D8A /* IouReturnValueTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E4D80F36DE4DDEBFAA59650 /* IouReturnValueTest.swift */; };
+		25CAB3D5FBA69902345137A3 /* ChitbookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58231C41616BB0D64E1F737E /* ChitbookApp.swift */; };
+		58767F75CABBBAB3CBCB2FE8 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = 886FA1F5B9C45B9DBE9E5BF2 /* Skills.skillsbundle */; };
+		78064524082704CBA2E4BA31 /* SettlementPairTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20AA65396FB501A85721D667 /* SettlementPairTest.swift */; };
+		8E4145057BA4A534F4234EFB /* ChitEnumerableTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA76DA2254C2A6C23003DFAF /* ChitEnumerableTest.swift */; };
+		9DAA36D7ED307DAEF7966F9D /* IouRewriteJudge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C230544488579A26F7EE93BA /* IouRewriteJudge.swift */; };
+		A89958628B3F262B9E2EA7FA /* ChitSummaryVariance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04700A9538EB8EFB610639F3 /* ChitSummaryVariance.swift */; };
+		A9C6AC37404CFD11BBC04D80 /* SettlementAccuracyEval.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BA33A0D8759AC84E5666177 /* SettlementAccuracyEval.swift */; };
+		B71D16E2CC8BEEBF648F81D3 /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26CFE5B9388D78037AA91B1A /* LaunchTests.swift */; };
+		BFE25066CB912666AA7CF098 /* ChitbookKit in Frameworks */ = {isa = PBXBuildFile; productRef = C313430433C45EE29B135C42 /* ChitbookKit */; };
+		DC71A28DF3FFBCA2E01D0E35 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA649CE144D509FBB8880C6F /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		0DEFD9D50FA966EFA39FA3F0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 672CF0ACE3AF2CDF1E188F21 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A034591C1EB8B39A99B26511;
+			remoteInfo = Chitbook;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		F984C2F768C43FE08762F48C /* ChitbookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChitbookApp.swift; sourceTree = "<group>"; };
-		2202357AAEE7F2E85C50A4AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		6C21720A5BF7F2F3D2E17252 /* Chitbook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Chitbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04700A9538EB8EFB610639F3 /* ChitSummaryVariance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChitSummaryVariance.swift; sourceTree = "<group>"; };
+		20AA65396FB501A85721D667 /* SettlementPairTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementPairTest.swift; sourceTree = "<group>"; };
+		26CFE5B9388D78037AA91B1A /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		288BD945D2E2196A467CF6A7 /* ChitbookEvaluations.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChitbookEvaluations.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		58231C41616BB0D64E1F737E /* ChitbookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChitbookApp.swift; sourceTree = "<group>"; };
+		5E4D80F36DE4DDEBFAA59650 /* IouReturnValueTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IouReturnValueTest.swift; sourceTree = "<group>"; };
+		720CFB526A33A0F230A170CD /* ChitbookIntentTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ChitbookIntentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7C1F5EA803E48D65879280AE /* Chitbook.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Chitbook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		886FA1F5B9C45B9DBE9E5BF2 /* Skills.skillsbundle */ = {isa = PBXFileReference; path = Skills.skillsbundle; sourceTree = "<group>"; };
+		8BA33A0D8759AC84E5666177 /* SettlementAccuracyEval.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementAccuracyEval.swift; sourceTree = "<group>"; };
+		AA649CE144D509FBB8880C6F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B54EFD0AF0B0AA6799E2A377 /* ChitbookKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = ChitbookKit; path = ../../Packages/ChitbookKit; sourceTree = SOURCE_ROOT; };
+		C230544488579A26F7EE93BA /* IouRewriteJudge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IouRewriteJudge.swift; sourceTree = "<group>"; };
+		EA76DA2254C2A6C23003DFAF /* ChitEnumerableTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChitEnumerableTest.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		CC1FCC2555014513D83A63A2 /* Frameworks */ = {
+		C6B8A2BBF3BF4D6323C3F9CD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DEC30AEC255D5CE9E858419A /* ChitbookKit in Frameworks */,
-				E98753DD7FD39B22136E26EE /* MultivitaminCatalog in Frameworks */,
-				3CFEEF672EB84CBC41F64FB9 /* MultivitaminSupport in Frameworks */,
+				BFE25066CB912666AA7CF098 /* ChitbookKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A46FCF29A84400142F60F5B0 = {
+		122E061C8786F4C3DF49B6AC /* E05_ChitEnumerableTest */ = {
 			isa = PBXGroup;
 			children = (
-				8265F625DEF57271BD648C84 /* Chitbook */,
-				F3DFC0EAB604BBF6D6C04F89 /* Packages */,
-				589D77C7B4720CAE24ED2137 /* Products */,
+				EA76DA2254C2A6C23003DFAF /* ChitEnumerableTest.swift */,
+			);
+			path = E05_ChitEnumerableTest;
+			sourceTree = "<group>";
+		};
+		1B7C8B8A6F636521AA960A04 /* F17 */ = {
+			isa = PBXGroup;
+			children = (
+				A79BEF32694CE5204368110B /* E05_SettlementAccuracyEval */,
+				EBB91E9018F55F801A199599 /* E06_IouRewriteJudge */,
+				ED955B33E7ED83A1B0951E81 /* E12_ChitSummaryVariance */,
+			);
+			path = F17;
+			sourceTree = "<group>";
+		};
+		37100C362F479DB881DA05FC = {
+			isa = PBXGroup;
+			children = (
+				AA649CE144D509FBB8880C6F /* Assets.xcassets */,
+				58231C41616BB0D64E1F737E /* ChitbookApp.swift */,
+				886FA1F5B9C45B9DBE9E5BF2 /* Skills.skillsbundle */,
+				D9FF82087679F471B666C185 /* apple-intelligence-multivitamin */,
+				D2612C599D996D0184430952 /* Packages */,
+				6810875A2F634A7EC90130B1 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		8265F625DEF57271BD648C84 /* Chitbook */ = {
+		381A612C38B1C5848C059595 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
-				F984C2F768C43FE08762F48C /* ChitbookApp.swift */,
-				2202357AAEE7F2E85C50A4AA /* Assets.xcassets */,
+				3D0A1442A041E24D6B04F3C4 /* ChitbookKit */,
 			);
-			name = Chitbook;
+			path = Packages;
 			sourceTree = "<group>";
 		};
-		F3DFC0EAB604BBF6D6C04F89 /* Packages */ = {
+		3D0A1442A041E24D6B04F3C4 /* ChitbookKit */ = {
 			isa = PBXGroup;
 			children = (
+				FD067C5AC46B54E1C8EAD974 /* Sources */,
+			);
+			path = ChitbookKit;
+			sourceTree = "<group>";
+		};
+		54E75191A8FA8263A6A604A3 /* E06_IouReturnValueTest */ = {
+			isa = PBXGroup;
+			children = (
+				5E4D80F36DE4DDEBFAA59650 /* IouReturnValueTest.swift */,
+			);
+			path = E06_IouReturnValueTest;
+			sourceTree = "<group>";
+		};
+		5E1686E66D9D345DA287A88A /* E12_SettlementPairTest */ = {
+			isa = PBXGroup;
+			children = (
+				20AA65396FB501A85721D667 /* SettlementPairTest.swift */,
+			);
+			path = E12_SettlementPairTest;
+			sourceTree = "<group>";
+		};
+		6810875A2F634A7EC90130B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7C1F5EA803E48D65879280AE /* Chitbook.app */,
+				288BD945D2E2196A467CF6A7 /* ChitbookEvaluations.xctest */,
+				720CFB526A33A0F230A170CD /* ChitbookIntentTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		98A968D438EAF228653EF5CA /* AppIntentsScaffolding */ = {
+			isa = PBXGroup;
+			children = (
+				26CFE5B9388D78037AA91B1A /* LaunchTests.swift */,
+			);
+			path = AppIntentsScaffolding;
+			sourceTree = "<group>";
+		};
+		A79BEF32694CE5204368110B /* E05_SettlementAccuracyEval */ = {
+			isa = PBXGroup;
+			children = (
+				8BA33A0D8759AC84E5666177 /* SettlementAccuracyEval.swift */,
+			);
+			path = E05_SettlementAccuracyEval;
+			sourceTree = "<group>";
+		};
+		AA1729FCB551F82582EBD96C /* F09 */ = {
+			isa = PBXGroup;
+			children = (
+				122E061C8786F4C3DF49B6AC /* E05_ChitEnumerableTest */,
+				54E75191A8FA8263A6A604A3 /* E06_IouReturnValueTest */,
+				5E1686E66D9D345DA287A88A /* E12_SettlementPairTest */,
+			);
+			path = F09;
+			sourceTree = "<group>";
+		};
+		D2612C599D996D0184430952 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				B54EFD0AF0B0AA6799E2A377 /* ChitbookKit */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
 		};
-		589D77C7B4720CAE24ED2137 /* Products */ = {
+		D9FF82087679F471B666C185 /* apple-intelligence-multivitamin */ = {
 			isa = PBXGroup;
 			children = (
-				6C21720A5BF7F2F3D2E17252 /* Chitbook.app */,
+				381A612C38B1C5848C059595 /* Packages */,
+				F3575EEADB2701008B0EEEE8 /* Tests */,
 			);
-			name = Products;
+			name = "apple-intelligence-multivitamin";
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		DF72617B0552AA4FB9039AFC /* Examples */ = {
+			isa = PBXGroup;
+			children = (
+				AA1729FCB551F82582EBD96C /* F09 */,
+				1B7C8B8A6F636521AA960A04 /* F17 */,
+			);
+			path = Examples;
+			sourceTree = "<group>";
+		};
+		E0BC2AB16D899C1871714204 /* ChitbookKit */ = {
+			isa = PBXGroup;
+			children = (
+				DF72617B0552AA4FB9039AFC /* Examples */,
+			);
+			path = ChitbookKit;
+			sourceTree = "<group>";
+		};
+		EBB91E9018F55F801A199599 /* E06_IouRewriteJudge */ = {
+			isa = PBXGroup;
+			children = (
+				C230544488579A26F7EE93BA /* IouRewriteJudge.swift */,
+			);
+			path = E06_IouRewriteJudge;
+			sourceTree = "<group>";
+		};
+		ED955B33E7ED83A1B0951E81 /* E12_ChitSummaryVariance */ = {
+			isa = PBXGroup;
+			children = (
+				04700A9538EB8EFB610639F3 /* ChitSummaryVariance.swift */,
+			);
+			path = E12_ChitSummaryVariance;
+			sourceTree = "<group>";
+		};
+		F3575EEADB2701008B0EEEE8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				98A968D438EAF228653EF5CA /* AppIntentsScaffolding */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		FD067C5AC46B54E1C8EAD974 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E0BC2AB16D899C1871714204 /* ChitbookKit */,
+			);
+			path = Sources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		119080BBD303DD656E68CF5E /* Chitbook */ = {
+		01BD40275313896831F4CAEA /* ChitbookIntentTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 90AB803C7E263A4C9A88CBF0 /* Build configuration list for PBXNativeTarget "Chitbook" */;
+			buildConfigurationList = CD95E00DAC239205C036DE21 /* Build configuration list for PBXNativeTarget "ChitbookIntentTests" */;
 			buildPhases = (
-				D63AA171CC640210BE74CB7D /* Sources */,
-				CC1FCC2555014513D83A63A2 /* Frameworks */,
-				0E77ED9517F106A2F1EB363E /* Resources */,
+				62F6C56C0EF37FCD41F6467D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7C2A9E704703074F2056EA9 /* PBXTargetDependency */,
+			);
+			name = ChitbookIntentTests;
+			packageProductDependencies = (
+			);
+			productName = ChitbookIntentTests;
+			productReference = 720CFB526A33A0F230A170CD /* ChitbookIntentTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A034591C1EB8B39A99B26511 /* Chitbook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B031CE604EC72E69399FDFFB /* Build configuration list for PBXNativeTarget "Chitbook" */;
+			buildPhases = (
+				D15D0DD11E1E30FAA56FC6AC /* Sources */,
+				FAF3F48144D281567D680461 /* Resources */,
+				C6B8A2BBF3BF4D6323C3F9CD /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -84,172 +259,391 @@
 			);
 			name = Chitbook;
 			packageProductDependencies = (
-				E3F03A663AE0213DA1407B08 /* ChitbookKit */,
-				295CB0F7251AD2307F667317 /* MultivitaminCatalog */,
-				FA57133E1D1D1EA5DD07C8E0 /* MultivitaminSupport */,
+				C313430433C45EE29B135C42 /* ChitbookKit */,
 			);
 			productName = Chitbook;
-			productReference = 6C21720A5BF7F2F3D2E17252 /* Chitbook.app */;
+			productReference = 7C1F5EA803E48D65879280AE /* Chitbook.app */;
 			productType = "com.apple.product-type.application";
+		};
+		CF1B1A6AC24E56C0F1848233 /* ChitbookEvaluations */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6AE7AA93107212F9211610C6 /* Build configuration list for PBXNativeTarget "ChitbookEvaluations" */;
+			buildPhases = (
+				8BD53A10260AE43D7FBECC93 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChitbookEvaluations;
+			packageProductDependencies = (
+			);
+			productName = ChitbookEvaluations;
+			productReference = 288BD945D2E2196A467CF6A7 /* ChitbookEvaluations.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		9095CCE0CC7FF77DC49C39FB /* Project object */ = {
+		672CF0ACE3AF2CDF1E188F21 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2700;
+				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					119080BBD303DD656E68CF5E = {
-						CreatedOnToolsVersion = 27.0;
+					01BD40275313896831F4CAEA = {
+						TestTargetID = A034591C1EB8B39A99B26511;
 					};
 				};
 			};
-			buildConfigurationList = 59EE9DFB759EB9188B892376 /* Build configuration list for PBXProject "Chitbook" */;
-			compatibilityVersion = "Xcode 15.0";
+			buildConfigurationList = F4779352CE74F2826B4E57B1 /* Build configuration list for PBXProject "Chitbook" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = A46FCF29A84400142F60F5B0;
+			mainGroup = 37100C362F479DB881DA05FC;
+			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				F0E5B391C403C0BF83A1A3A8 /* XCLocalSwiftPackageReference "../../Packages/ChitbookKit" */,
-				555F005A85123530368A9671 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */,
-				2D555366F3D7E9B489DC07CA /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */,
+				ADFEBC645927CFE640409338 /* XCLocalSwiftPackageReference "../../Packages/ChitbookKit" */,
 			);
-			productRefGroup = 589D77C7B4720CAE24ED2137 /* Products */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6810875A2F634A7EC90130B1 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				119080BBD303DD656E68CF5E /* Chitbook */,
+				A034591C1EB8B39A99B26511 /* Chitbook */,
+				01BD40275313896831F4CAEA /* ChitbookIntentTests */,
+				CF1B1A6AC24E56C0F1848233 /* ChitbookEvaluations */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		0E77ED9517F106A2F1EB363E /* Resources */ = {
+		FAF3F48144D281567D680461 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4634F19E0215C1F5ED6595CA /* Assets.xcassets in Resources */,
+				DC71A28DF3FFBCA2E01D0E35 /* Assets.xcassets in Resources */,
+				58767F75CABBBAB3CBCB2FE8 /* Skills.skillsbundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		D63AA171CC640210BE74CB7D /* Sources */ = {
+		62F6C56C0EF37FCD41F6467D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				42B384B7A8EE8955AC25EDDC /* ChitbookApp.swift in Sources */,
+				8E4145057BA4A534F4234EFB /* ChitEnumerableTest.swift in Sources */,
+				23FF01714A348FAF41A79D8A /* IouReturnValueTest.swift in Sources */,
+				B71D16E2CC8BEEBF648F81D3 /* LaunchTests.swift in Sources */,
+				78064524082704CBA2E4BA31 /* SettlementPairTest.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BD53A10260AE43D7FBECC93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A89958628B3F262B9E2EA7FA /* ChitSummaryVariance.swift in Sources */,
+				9DAA36D7ED307DAEF7966F9D /* IouRewriteJudge.swift in Sources */,
+				A9C6AC37404CFD11BBC04D80 /* SettlementAccuracyEval.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D15D0DD11E1E30FAA56FC6AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25CAB3D5FBA69902345137A3 /* ChitbookApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A7C2A9E704703074F2056EA9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A034591C1EB8B39A99B26511 /* Chitbook */;
+			targetProxy = 0DEFD9D50FA966EFA39FA3F0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		02E3362520EEDF42F8037C49 /* Debug */ = {
+		0BE2B36E40A1C94B732B8B50 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_TESTABILITY = YES;
-				GCC_DYNAMIC_NO_PIC = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				MACOSX_DEPLOYMENT_TARGET = 27.0;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Debug;
-		};
-		E682354D0D165D7DDB6B9CA8 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ENABLE_MODULES = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				MACOSX_DEPLOYMENT_TARGET = 27.0;
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Release;
-		};
-		96907EAB026496EB003C0AD0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Chitbook";
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		A3CE6A3C9813AF22DD6DDD5B /* Release */ = {
+		3D8088BB8242E5AE7317606C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Chitbook";
+				INFOPLIST_KEY_CFBundleDisplayName = Chitbook;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		67F225C0EA7AF83C2A95D620 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook.IntentTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Chitbook;
+			};
+			name = Debug;
+		};
+		8EF70BA210F414D90ADF8590 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook.IntentTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Chitbook;
+			};
+			name = Release;
+		};
+		959169355CEEEAF0B153E951 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Chitbook;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A9EAD456BC6AFDFFD24B0144 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook.Evaluations;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D33A571D05E93D578AA1BE73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Chitbook.Evaluations;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D715BA16635AE346632B705D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -259,58 +653,57 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		59EE9DFB759EB9188B892376 /* Build configuration list for PBXProject "Chitbook" */ = {
+		6AE7AA93107212F9211610C6 /* Build configuration list for PBXNativeTarget "ChitbookEvaluations" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				02E3362520EEDF42F8037C49 /* Debug */,
-				E682354D0D165D7DDB6B9CA8 /* Release */,
+				D33A571D05E93D578AA1BE73 /* Debug */,
+				A9EAD456BC6AFDFFD24B0144 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		90AB803C7E263A4C9A88CBF0 /* Build configuration list for PBXNativeTarget "Chitbook" */ = {
+		B031CE604EC72E69399FDFFB /* Build configuration list for PBXNativeTarget "Chitbook" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				96907EAB026496EB003C0AD0 /* Debug */,
-				A3CE6A3C9813AF22DD6DDD5B /* Release */,
+				959169355CEEEAF0B153E951 /* Debug */,
+				3D8088BB8242E5AE7317606C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		CD95E00DAC239205C036DE21 /* Build configuration list for PBXNativeTarget "ChitbookIntentTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67F225C0EA7AF83C2A95D620 /* Debug */,
+				8EF70BA210F414D90ADF8590 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4779352CE74F2826B4E57B1 /* Build configuration list for PBXProject "Chitbook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0BE2B36E40A1C94B732B8B50 /* Debug */,
+				D715BA16635AE346632B705D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		F0E5B391C403C0BF83A1A3A8 /* XCLocalSwiftPackageReference "../../Packages/ChitbookKit" */ = {
+		ADFEBC645927CFE640409338 /* XCLocalSwiftPackageReference "../../Packages/ChitbookKit" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../Packages/ChitbookKit;
-		};
-		555F005A85123530368A9671 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminCatalog;
-		};
-		2D555366F3D7E9B489DC07CA /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminSupport;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		E3F03A663AE0213DA1407B08 /* ChitbookKit */ = {
+		C313430433C45EE29B135C42 /* ChitbookKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = F0E5B391C403C0BF83A1A3A8 /* XCLocalSwiftPackageReference "../../Packages/ChitbookKit" */;
 			productName = ChitbookKit;
-		};
-		295CB0F7251AD2307F667317 /* MultivitaminCatalog */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 555F005A85123530368A9671 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */;
-			productName = MultivitaminCatalog;
-		};
-		FA57133E1D1D1EA5DD07C8E0 /* MultivitaminSupport */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 2D555366F3D7E9B489DC07CA /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */;
-			productName = MultivitaminSupport;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 9095CCE0CC7FF77DC49C39FB /* Project object */;
+	rootObject = 672CF0ACE3AF2CDF1E188F21 /* Project object */;
 }

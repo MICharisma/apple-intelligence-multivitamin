@@ -1,0 +1,44 @@
+{
+  "title": "Poster series triptych",
+  "source": "PosterSeriesTriptych.swift",
+  "steps": [
+    {
+      "label": "Ask for exactly three panel references in reading order",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the three posters identifiable even if the ranking changes",
+      "api": "Attachment.label",
+      "regions": [
+        {
+          "name": "attachment-label-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Catch a repeated name that passes the length check",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-3",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-label-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

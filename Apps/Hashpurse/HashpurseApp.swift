@@ -1,19 +1,51 @@
-import SwiftUI
+import AppIntents
 import HashpurseKit
-import MultivitaminCatalog
-import MultivitaminSupport
+import SwiftUI
+#if canImport(LocalModels)
+import LocalModels
+#endif
 
 @main
 struct HashpurseApp: App {
-    private let hostMegaApp: MegaAppID = HashpurseKit.megaApp
+    init() {
+        #if canImport(LocalModels)
+        DeskAdapters.install()
+        #endif
+    }
 
     var body: some Scene {
-        WindowGroup {
-            ScaffoldRootView(
-                appName: HashpurseKit.displayName,
-                tagline: "Simulated multi-chain bounties, splits, and payouts"
-            )
-            .accessibilityIdentifier(hostMegaApp.rawValue)
-        }
+        WindowGroup { HashpurseKit.rootView() }
+    }
+}
+
+struct HashpurseShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        // region: shortcut-03
+        // focus: intent: PostBladeBounty()
+        AppShortcut(
+            intent: PostBladeBounty(),
+            phrases: ["Post the turbine hold with \(.applicationName)"],
+            shortTitle: "Post Base hold", systemImageName: "gearshape.2"
+        )
+        // endregion: shortcut-03
+
+        // region: shortcut-04
+        // focus: \(\.$host)
+        AppShortcut(
+            intent: ReadHostCut(),
+            phrases: ["Ask \(.applicationName) for \(\.$host)",
+                              "Check \(\.$chain) hosts in \(.applicationName)"],
+            shortTitle: "Radio split", systemImageName: "radio"
+        )
+        // endregion: shortcut-04
+
+        // region: shortcut-13
+        // focus: shortTitle: "Solana fee · 32 slots"
+        AppShortcut(
+            intent: ConfirmLoomRelease(),
+            phrases: ["Check loom escrow with \(.applicationName)"],
+            shortTitle: "Solana fee · 32 slots", systemImageName: "loom"
+        )
+        // endregion: shortcut-13
     }
 }

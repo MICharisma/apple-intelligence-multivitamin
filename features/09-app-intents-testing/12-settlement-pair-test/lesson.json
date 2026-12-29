@@ -1,0 +1,44 @@
+{
+  "title": "Settlement pair test",
+  "source": "SettlementPairTest.swift",
+  "steps": [
+    {
+      "label": "Bind two independent entity references without relying on query order",
+      "api": "makeReference",
+      "regions": [
+        {
+          "name": "makereference-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Match both roles before invoking the installed intent",
+      "api": "makeIntent",
+      "regions": [
+        {
+          "name": "makeintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "makereference-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Verify the pair disappears from the open-pair picker",
+      "api": "allEntities()",
+      "regions": [
+        {
+          "name": "allentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "makeintent-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

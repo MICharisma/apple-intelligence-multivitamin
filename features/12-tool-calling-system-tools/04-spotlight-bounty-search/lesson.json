@@ -1,0 +1,30 @@
+{
+  "title": "Spotlight bounty-by-chain search",
+  "source": "SpotlightBountySearch.swift",
+  "steps": [
+    {
+      "label": "Limit the lookup to five items from the app index",
+      "api": "CoreSpotlightSource",
+      "regions": [
+        {
+          "name": "corespotlightsource-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the model access to indexed briefs without a file search",
+      "api": "SpotlightSearchTool",
+      "regions": [
+        {
+          "name": "spotlightsearchtool-2",
+          "role": "primary"
+        },
+        {
+          "name": "corespotlightsource-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

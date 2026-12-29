@@ -1,0 +1,44 @@
+{
+  "title": "Turbine multi-leg release tool",
+  "source": "TurbineReleaseTool.swift",
+  "steps": [
+    {
+      "label": "Resolve the inspector and two welders as chain-scoped entities",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reject a duplicate, a missing welder or a substituted chain",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require approval of all legs before touching the posted hold",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

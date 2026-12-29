@@ -1,0 +1,30 @@
+{
+  "title": "Lagos Lightning transcript resume",
+  "source": "LagosTranscriptResume.swift",
+  "steps": [
+    {
+      "label": "Capture the completed turn only after a response",
+      "api": "Transcript",
+      "regions": [
+        {
+          "name": "transcript-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start a second session with the preserved chain context",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "transcript-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

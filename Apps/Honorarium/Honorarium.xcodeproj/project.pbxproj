@@ -3,80 +3,288 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3FB9A15E7FEAB6C73282B57E /* HonorariumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC54CA1B35ECCCA028A9033E /* HonorariumApp.swift */; };
-		7B7D8BD20E5798CC792EF45E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9A17CBB7CF26B0F74079220 /* Assets.xcassets */; };
-		616227D198CEFAD512AA81E5 /* MultivitaminCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = DCE284DD174E3534DD5223FD /* MultivitaminCatalog */; };
-		CB3C6FD17C44683B77A47800 /* MultivitaminSupport in Frameworks */ = {isa = PBXBuildFile; productRef = 7D5F7884A8EB671FCEE6A413 /* MultivitaminSupport */; };
-		E4F6EB06B98EA54F8E9D0B4F /* HonorariumKit in Frameworks */ = {isa = PBXBuildFile; productRef = 33B607791DFDB397F938F482 /* HonorariumKit */; };
+		098DCA912E010A8CB5AE9E4A /* UnlockBlurbMetric.swift in Sources */ = {isa = PBXBuildFile; fileRef = E735FF07ECBFA26BBAA9C322 /* UnlockBlurbMetric.swift */; };
+		0D7BF90A8782C061F707D290 /* Skills.skillsbundle in Resources */ = {isa = PBXBuildFile; fileRef = F824E1FB4511DB46F36B96B4 /* Skills.skillsbundle */; };
+		14271A84B8C0A329A0933BAB /* HonorariumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B946263CA7B9248679370A5 /* HonorariumApp.swift */; };
+		183068507E111D4543693AF9 /* HonorariumKit in Frameworks */ = {isa = PBXBuildFile; productRef = 73EC777E108607B5E7922787 /* HonorariumKit */; };
+		3413D3F80364EA81FD126D1D /* TipIntentByName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B007A0C5775DEBE1863317B /* TipIntentByName.swift */; };
+		49DC7CDA286675706C9422B2 /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB21CF312870846DB4EBE3E0 /* LaunchTests.swift */; };
+		67FEEFCFDC6E059029E6A397 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 922DED8197A6ECD0D5964645 /* Assets.xcassets */; };
+		6965363614087339A8B0F7BB /* StoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C082C5F0F74A6EBA8E984217 /* StoreTests.swift */; };
+		6DB25E65109F211A03D746D0 /* EntitlementGateTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0177BBE497E5290E30D151F /* EntitlementGateTest.swift */; };
+		800C7FD8FED18052230B0912 /* TipCopyDataset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01EFE6636B7B596D020DCD34 /* TipCopyDataset.swift */; };
+		89CCD70B6962CE93C090AED9 /* Honorarium.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 83E44A34CC780FA2F0CE3080 /* Honorarium.storekit */; };
+		EBA07BA347F222A0F15F6622 /* UnlockParameterInjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DACF62562A5A7D4D406238B /* UnlockParameterInjection.swift */; };
+		FA58D818043C21D631127D37 /* EntitlementCopyRegression.swift in Sources */ = {isa = PBXBuildFile; fileRef = 469CF0743AC7F8431B0E3C68 /* EntitlementCopyRegression.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		85CE1CBEC8069A163F5C9F2A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1AE949237B5CF095C929E4C7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E8BBCF9A754A7958074C7E3;
+			remoteInfo = Honorarium;
+		};
+		8DE3233156F1F32AC8388AAC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1AE949237B5CF095C929E4C7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9E8BBCF9A754A7958074C7E3;
+			remoteInfo = Honorarium;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		FC54CA1B35ECCCA028A9033E /* HonorariumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HonorariumApp.swift; sourceTree = "<group>"; };
-		A9A17CBB7CF26B0F74079220 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		313D6C141E1940789DDFEAA6 /* Honorarium.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Honorarium.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		01EFE6636B7B596D020DCD34 /* TipCopyDataset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipCopyDataset.swift; sourceTree = "<group>"; };
+		0DACF62562A5A7D4D406238B /* UnlockParameterInjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockParameterInjection.swift; sourceTree = "<group>"; };
+		2A217FA3C13A8E6D092561D5 /* HonorariumKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = HonorariumKit; path = ../../Packages/HonorariumKit; sourceTree = SOURCE_ROOT; };
+		3B946263CA7B9248679370A5 /* HonorariumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HonorariumApp.swift; sourceTree = "<group>"; };
+		469CF0743AC7F8431B0E3C68 /* EntitlementCopyRegression.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementCopyRegression.swift; sourceTree = "<group>"; };
+		4F492554DD87FEE7A69A156F /* HonorariumEvaluations.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HonorariumEvaluations.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B007A0C5775DEBE1863317B /* TipIntentByName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TipIntentByName.swift; sourceTree = "<group>"; };
+		83E44A34CC780FA2F0CE3080 /* Honorarium.storekit */ = {isa = PBXFileReference; path = Honorarium.storekit; sourceTree = "<group>"; };
+		922DED8197A6ECD0D5964645 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C082C5F0F74A6EBA8E984217 /* StoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreTests.swift; sourceTree = "<group>"; };
+		CB21CF312870846DB4EBE3E0 /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		D0177BBE497E5290E30D151F /* EntitlementGateTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementGateTest.swift; sourceTree = "<group>"; };
+		E269FF3988B79583A297D20E /* Honorarium.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Honorarium.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3462E67329AA746022642AC /* HonorariumStoreTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HonorariumStoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3AE26C3FE269861861EAB40 /* HonorariumIntentTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = HonorariumIntentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E735FF07ECBFA26BBAA9C322 /* UnlockBlurbMetric.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockBlurbMetric.swift; sourceTree = "<group>"; };
+		F824E1FB4511DB46F36B96B4 /* Skills.skillsbundle */ = {isa = PBXFileReference; path = Skills.skillsbundle; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		E396B471116E4BB9488D57E2 /* Frameworks */ = {
+		27F3FD403AAF28CB4DDD60C1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E4F6EB06B98EA54F8E9D0B4F /* HonorariumKit in Frameworks */,
-				616227D198CEFAD512AA81E5 /* MultivitaminCatalog in Frameworks */,
-				CB3C6FD17C44683B77A47800 /* MultivitaminSupport in Frameworks */,
+				183068507E111D4543693AF9 /* HonorariumKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		06238C6C9E11E364D923C1FB = {
+		0038ED26442FB1911F2D0BF7 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
-				A28178A3E94091C2AFC5710B /* Honorarium */,
-				BF2C53429BF48A46AE43FC44 /* Packages */,
-				4D2FF3DCD6CC9A6534EF335C /* Products */,
+				C082C5F0F74A6EBA8E984217 /* StoreTests.swift */,
+				EA7AE95D1789E8E352C3D24C /* AppIntentsScaffolding */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		03743E2A015F640F8DFF99F7 = {
+			isa = PBXGroup;
+			children = (
+				922DED8197A6ECD0D5964645 /* Assets.xcassets */,
+				83E44A34CC780FA2F0CE3080 /* Honorarium.storekit */,
+				3B946263CA7B9248679370A5 /* HonorariumApp.swift */,
+				F824E1FB4511DB46F36B96B4 /* Skills.skillsbundle */,
+				E4808166E5C243D7C2A6CF5D /* apple-intelligence-multivitamin */,
+				A2D0BFB302A355F76E793A17 /* Packages */,
+				8D6026DFE2D82765A7F9C21B /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		A28178A3E94091C2AFC5710B /* Honorarium */ = {
+		10FC6EF81A7FDA3FB3A2422F /* HonorariumKit */ = {
 			isa = PBXGroup;
 			children = (
-				FC54CA1B35ECCCA028A9033E /* HonorariumApp.swift */,
-				A9A17CBB7CF26B0F74079220 /* Assets.xcassets */,
+				EA825FCD0DAA70BF45EB7939 /* Sources */,
 			);
-			name = Honorarium;
+			path = HonorariumKit;
 			sourceTree = "<group>";
 		};
-		BF2C53429BF48A46AE43FC44 /* Packages */ = {
+		22787B12C66D17A16E80CC0F /* F17 */ = {
 			isa = PBXGroup;
 			children = (
+				EB769E0D3C78D4FCE6001180 /* E01_TipCopyDataset */,
+				555397CCAB1F41691360C2EF /* E02_UnlockBlurbMetric */,
+				610CE549E7AFD106459EC933 /* E11_EntitlementCopyRegression */,
+			);
+			path = F17;
+			sourceTree = "<group>";
+		};
+		3DFD05347841544FF27E8C4A /* Examples */ = {
+			isa = PBXGroup;
+			children = (
+				77236B77563F5E7ACAFF0CD1 /* F09 */,
+				22787B12C66D17A16E80CC0F /* F17 */,
+			);
+			path = Examples;
+			sourceTree = "<group>";
+		};
+		40977480F289E1E923946196 /* E02_UnlockParameterInjection */ = {
+			isa = PBXGroup;
+			children = (
+				0DACF62562A5A7D4D406238B /* UnlockParameterInjection.swift */,
+			);
+			path = E02_UnlockParameterInjection;
+			sourceTree = "<group>";
+		};
+		4247864B27751164F2397974 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				10FC6EF81A7FDA3FB3A2422F /* HonorariumKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		555397CCAB1F41691360C2EF /* E02_UnlockBlurbMetric */ = {
+			isa = PBXGroup;
+			children = (
+				E735FF07ECBFA26BBAA9C322 /* UnlockBlurbMetric.swift */,
+			);
+			path = E02_UnlockBlurbMetric;
+			sourceTree = "<group>";
+		};
+		610CE549E7AFD106459EC933 /* E11_EntitlementCopyRegression */ = {
+			isa = PBXGroup;
+			children = (
+				469CF0743AC7F8431B0E3C68 /* EntitlementCopyRegression.swift */,
+			);
+			path = E11_EntitlementCopyRegression;
+			sourceTree = "<group>";
+		};
+		77236B77563F5E7ACAFF0CD1 /* F09 */ = {
+			isa = PBXGroup;
+			children = (
+				E965ED42A39F23A16A430365 /* E01_TipIntentByName */,
+				40977480F289E1E923946196 /* E02_UnlockParameterInjection */,
+				9A06ED2DF2283FB06B983788 /* E11_EntitlementGateTest */,
+			);
+			path = F09;
+			sourceTree = "<group>";
+		};
+		80C29F4E83173164C7FB600F /* HonorariumKit */ = {
+			isa = PBXGroup;
+			children = (
+				3DFD05347841544FF27E8C4A /* Examples */,
+			);
+			path = HonorariumKit;
+			sourceTree = "<group>";
+		};
+		8D6026DFE2D82765A7F9C21B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E269FF3988B79583A297D20E /* Honorarium.app */,
+				4F492554DD87FEE7A69A156F /* HonorariumEvaluations.xctest */,
+				E3AE26C3FE269861861EAB40 /* HonorariumIntentTests.xctest */,
+				E3462E67329AA746022642AC /* HonorariumStoreTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9A06ED2DF2283FB06B983788 /* E11_EntitlementGateTest */ = {
+			isa = PBXGroup;
+			children = (
+				D0177BBE497E5290E30D151F /* EntitlementGateTest.swift */,
+			);
+			path = E11_EntitlementGateTest;
+			sourceTree = "<group>";
+		};
+		A2D0BFB302A355F76E793A17 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				2A217FA3C13A8E6D092561D5 /* HonorariumKit */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
 		};
-		4D2FF3DCD6CC9A6534EF335C /* Products */ = {
+		E4808166E5C243D7C2A6CF5D /* apple-intelligence-multivitamin */ = {
 			isa = PBXGroup;
 			children = (
-				313D6C141E1940789DDFEAA6 /* Honorarium.app */,
+				4247864B27751164F2397974 /* Packages */,
+				0038ED26442FB1911F2D0BF7 /* Tests */,
 			);
-			name = Products;
+			name = "apple-intelligence-multivitamin";
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		E965ED42A39F23A16A430365 /* E01_TipIntentByName */ = {
+			isa = PBXGroup;
+			children = (
+				7B007A0C5775DEBE1863317B /* TipIntentByName.swift */,
+			);
+			path = E01_TipIntentByName;
+			sourceTree = "<group>";
+		};
+		EA7AE95D1789E8E352C3D24C /* AppIntentsScaffolding */ = {
+			isa = PBXGroup;
+			children = (
+				CB21CF312870846DB4EBE3E0 /* LaunchTests.swift */,
+			);
+			path = AppIntentsScaffolding;
+			sourceTree = "<group>";
+		};
+		EA825FCD0DAA70BF45EB7939 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				80C29F4E83173164C7FB600F /* HonorariumKit */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		EB769E0D3C78D4FCE6001180 /* E01_TipCopyDataset */ = {
+			isa = PBXGroup;
+			children = (
+				01EFE6636B7B596D020DCD34 /* TipCopyDataset.swift */,
+			);
+			path = E01_TipCopyDataset;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9705F16A2F2532073F17DC2E /* Honorarium */ = {
+		136285CBD1FF0916B8FDB4C7 /* HonorariumEvaluations */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1A58824BA87D504460EDC971 /* Build configuration list for PBXNativeTarget "Honorarium" */;
+			buildConfigurationList = 192E4089C1108233E6917E5E /* Build configuration list for PBXNativeTarget "HonorariumEvaluations" */;
 			buildPhases = (
-				29F185A28FC751B6EF86BDEF /* Sources */,
-				E396B471116E4BB9488D57E2 /* Frameworks */,
-				A91D35F93BE2170B99D2A64E /* Resources */,
+				BA6AC5FDE4731A5AE1387B46 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HonorariumEvaluations;
+			packageProductDependencies = (
+			);
+			productName = HonorariumEvaluations;
+			productReference = 4F492554DD87FEE7A69A156F /* HonorariumEvaluations.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		984A4CBA9B3604879EA52142 /* HonorariumStoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3955EAA45D45DA0B6B537EC8 /* Build configuration list for PBXNativeTarget "HonorariumStoreTests" */;
+			buildPhases = (
+				FA5AF85F2B35B3A7FA64B9C6 /* Sources */,
+				17672074FC29072D16E91639 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B7008BDC5340E8B9C15D7B17 /* PBXTargetDependency */,
+			);
+			name = HonorariumStoreTests;
+			packageProductDependencies = (
+			);
+			productName = HonorariumStoreTests;
+			productReference = E3462E67329AA746022642AC /* HonorariumStoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9E8BBCF9A754A7958074C7E3 /* Honorarium */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9618C909E77E12C2BF51B5BC /* Build configuration list for PBXNativeTarget "Honorarium" */;
+			buildPhases = (
+				9C12A2754A50E3599A93A4A8 /* Sources */,
+				58E7D502E84F18B2167C806F /* Resources */,
+				27F3FD403AAF28CB4DDD60C1 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -84,172 +292,456 @@
 			);
 			name = Honorarium;
 			packageProductDependencies = (
-				33B607791DFDB397F938F482 /* HonorariumKit */,
-				DCE284DD174E3534DD5223FD /* MultivitaminCatalog */,
-				7D5F7884A8EB671FCEE6A413 /* MultivitaminSupport */,
+				73EC777E108607B5E7922787 /* HonorariumKit */,
 			);
 			productName = Honorarium;
-			productReference = 313D6C141E1940789DDFEAA6 /* Honorarium.app */;
+			productReference = E269FF3988B79583A297D20E /* Honorarium.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E152C64C4BB99C05EF71C454 /* HonorariumIntentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 95CE3933882833F2BE323C75 /* Build configuration list for PBXNativeTarget "HonorariumIntentTests" */;
+			buildPhases = (
+				70E2DCB57321C1DFF8A4E852 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8047017FC008A2A76A2B728D /* PBXTargetDependency */,
+			);
+			name = HonorariumIntentTests;
+			packageProductDependencies = (
+			);
+			productName = HonorariumIntentTests;
+			productReference = E3AE26C3FE269861861EAB40 /* HonorariumIntentTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A2B4D137FB1C07520E295C3C /* Project object */ = {
+		1AE949237B5CF095C929E4C7 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2700;
+				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					9705F16A2F2532073F17DC2E = {
-						CreatedOnToolsVersion = 27.0;
+					E152C64C4BB99C05EF71C454 = {
+						TestTargetID = 9E8BBCF9A754A7958074C7E3;
 					};
 				};
 			};
-			buildConfigurationList = 7CE2327C843B1FF58805C770 /* Build configuration list for PBXProject "Honorarium" */;
-			compatibilityVersion = "Xcode 15.0";
+			buildConfigurationList = D87C161BD2EAC84B9146BABB /* Build configuration list for PBXProject "Honorarium" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 06238C6C9E11E364D923C1FB;
+			mainGroup = 03743E2A015F640F8DFF99F7;
+			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				6E3C445B560F855A71605E4D /* XCLocalSwiftPackageReference "../../Packages/HonorariumKit" */,
-				8E5725BB1E6A62CAC8B38E74 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */,
-				0DD00A598AA333B6F19FF627 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */,
+				F8B07DB2AAF43B55B7CB67F4 /* XCLocalSwiftPackageReference "../../Packages/HonorariumKit" */,
 			);
-			productRefGroup = 4D2FF3DCD6CC9A6534EF335C /* Products */;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8D6026DFE2D82765A7F9C21B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9705F16A2F2532073F17DC2E /* Honorarium */,
+				9E8BBCF9A754A7958074C7E3 /* Honorarium */,
+				E152C64C4BB99C05EF71C454 /* HonorariumIntentTests */,
+				136285CBD1FF0916B8FDB4C7 /* HonorariumEvaluations */,
+				984A4CBA9B3604879EA52142 /* HonorariumStoreTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A91D35F93BE2170B99D2A64E /* Resources */ = {
+		17672074FC29072D16E91639 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7B7D8BD20E5798CC792EF45E /* Assets.xcassets in Resources */,
+				89CCD70B6962CE93C090AED9 /* Honorarium.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		58E7D502E84F18B2167C806F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67FEEFCFDC6E059029E6A397 /* Assets.xcassets in Resources */,
+				0D7BF90A8782C061F707D290 /* Skills.skillsbundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		29F185A28FC751B6EF86BDEF /* Sources */ = {
+		70E2DCB57321C1DFF8A4E852 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3FB9A15E7FEAB6C73282B57E /* HonorariumApp.swift in Sources */,
+				6DB25E65109F211A03D746D0 /* EntitlementGateTest.swift in Sources */,
+				49DC7CDA286675706C9422B2 /* LaunchTests.swift in Sources */,
+				3413D3F80364EA81FD126D1D /* TipIntentByName.swift in Sources */,
+				EBA07BA347F222A0F15F6622 /* UnlockParameterInjection.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C12A2754A50E3599A93A4A8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14271A84B8C0A329A0933BAB /* HonorariumApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA6AC5FDE4731A5AE1387B46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA58D818043C21D631127D37 /* EntitlementCopyRegression.swift in Sources */,
+				800C7FD8FED18052230B0912 /* TipCopyDataset.swift in Sources */,
+				098DCA912E010A8CB5AE9E4A /* UnlockBlurbMetric.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA5AF85F2B35B3A7FA64B9C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6965363614087339A8B0F7BB /* StoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		8047017FC008A2A76A2B728D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9E8BBCF9A754A7958074C7E3 /* Honorarium */;
+			targetProxy = 85CE1CBEC8069A163F5C9F2A /* PBXContainerItemProxy */;
+		};
+		B7008BDC5340E8B9C15D7B17 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9E8BBCF9A754A7958074C7E3 /* Honorarium */;
+			targetProxy = 8DE3233156F1F32AC8388AAC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		DBCA5079E6B3A107E7A5C79E /* Debug */ = {
+		2FEED85328582A44F78598BE /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ENABLE_MODULES = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_TESTABILITY = YES;
-				GCC_DYNAMIC_NO_PIC = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				MACOSX_DEPLOYMENT_TARGET = 27.0;
-				ONLY_ACTIVE_ARCH = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.Evaluations;
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		4ADEB86E3C31A1260C9A354D /* Release */ = {
+		4A0C7B653C4948CD7C0C2BB8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ENABLE_MODULES = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
-				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.IntentTests;
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_STRICT_CONCURRENCY = complete;
-				SWIFT_VERSION = 6.0;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Honorarium;
+			};
+			name = Debug;
+		};
+		5CADB9695C2DFCB343A19C6F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.StoreTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Honorarium.app/Honorarium";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/Honorarium.app/Contents/MacOS/Honorarium";
+			};
+			name = Debug;
+		};
+		78F4DCF5D448D46C565466AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.IntentTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) INTENT_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Honorarium;
 			};
 			name = Release;
 		};
-		7C0C03E7C5D5F3A9D546D956 /* Debug */ = {
+		98DB3D70FD53C1EF5822DC2F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Honorarium";
+				INFOPLIST_KEY_CFBundleDisplayName = Honorarium;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BF10C61EE72A9A7642FD718E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		BAEAB6040BB87E2B3C55C810 /* Release */ = {
+		BF981169AA6B706F3EA2780A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.Evaluations;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) EVALUATION_TESTS";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C50F9E2A68EB0E6981758488 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CODE_SIGN_ENTITLEMENTS = "$(MULTIVITAMIN_PCC_ENTITLEMENTS)";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Honorarium";
+				INFOPLIST_KEY_CFBundleDisplayName = Honorarium;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
-					"$(inherited)",
-					"@executable_path/../Frameworks",
-				);
-				MARKETING_VERSION = 0.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F781D55FEF5DA3BB142060A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = studio.micharisma.Honorarium.StoreTests;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Honorarium.app/Honorarium";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/Honorarium.app/Contents/MacOS/Honorarium";
+			};
+			name = Release;
+		};
+		F8EAF4564049F2907E4C89BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -259,58 +751,66 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		7CE2327C843B1FF58805C770 /* Build configuration list for PBXProject "Honorarium" */ = {
+		192E4089C1108233E6917E5E /* Build configuration list for PBXNativeTarget "HonorariumEvaluations" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				DBCA5079E6B3A107E7A5C79E /* Debug */,
-				4ADEB86E3C31A1260C9A354D /* Release */,
+				2FEED85328582A44F78598BE /* Debug */,
+				BF981169AA6B706F3EA2780A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		1A58824BA87D504460EDC971 /* Build configuration list for PBXNativeTarget "Honorarium" */ = {
+		3955EAA45D45DA0B6B537EC8 /* Build configuration list for PBXNativeTarget "HonorariumStoreTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				7C0C03E7C5D5F3A9D546D956 /* Debug */,
-				BAEAB6040BB87E2B3C55C810 /* Release */,
+				5CADB9695C2DFCB343A19C6F /* Debug */,
+				F781D55FEF5DA3BB142060A5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
+		};
+		95CE3933882833F2BE323C75 /* Build configuration list for PBXNativeTarget "HonorariumIntentTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A0C7B653C4948CD7C0C2BB8 /* Debug */,
+				78F4DCF5D448D46C565466AD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9618C909E77E12C2BF51B5BC /* Build configuration list for PBXNativeTarget "Honorarium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				98DB3D70FD53C1EF5822DC2F /* Debug */,
+				C50F9E2A68EB0E6981758488 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D87C161BD2EAC84B9146BABB /* Build configuration list for PBXProject "Honorarium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF10C61EE72A9A7642FD718E /* Debug */,
+				F8EAF4564049F2907E4C89BE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		6E3C445B560F855A71605E4D /* XCLocalSwiftPackageReference "../../Packages/HonorariumKit" */ = {
+		F8B07DB2AAF43B55B7CB67F4 /* XCLocalSwiftPackageReference "../../Packages/HonorariumKit" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../../Packages/HonorariumKit;
-		};
-		8E5725BB1E6A62CAC8B38E74 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminCatalog;
-		};
-		0DD00A598AA333B6F19FF627 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../Packages/MultivitaminSupport;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		33B607791DFDB397F938F482 /* HonorariumKit */ = {
+		73EC777E108607B5E7922787 /* HonorariumKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 6E3C445B560F855A71605E4D /* XCLocalSwiftPackageReference "../../Packages/HonorariumKit" */;
 			productName = HonorariumKit;
-		};
-		DCE284DD174E3534DD5223FD /* MultivitaminCatalog */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 8E5725BB1E6A62CAC8B38E74 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminCatalog" */;
-			productName = MultivitaminCatalog;
-		};
-		7D5F7884A8EB671FCEE6A413 /* MultivitaminSupport */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 0DD00A598AA333B6F19FF627 /* XCLocalSwiftPackageReference "../../Packages/MultivitaminSupport" */;
-			productName = MultivitaminSupport;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = A2B4D137FB1C07520E295C3C /* Project object */;
+	rootObject = 1AE949237B5CF095C929E4C7 /* Project object */;
 }

@@ -1,0 +1,30 @@
+{
+  "title": "Deedmark protocol draft",
+  "source": "DeedmarkProtocolDraft.swift",
+  "steps": [
+    {
+      "label": "Keep the concrete backend generic inside the citation writer",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Store two possible concrete types at the choice point",
+      "api": "any LanguageModel",
+      "regions": [
+        {
+          "name": "any-languagemodel-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -3,13 +3,21 @@
   "title": "Evaluations framework",
   "summary": "Datasets, rubrics, and comparing on-device vs PCC and reasoning levels.",
   "covers": [
-    "Evaluations",
-    "datasets",
-    "rubrics / evaluators",
-    "Swift Testing integration",
-    "on-device vs PCC comparison"
+    "ArrayLoader",
+    "Evaluator",
+    ".evaluates",
+    "ModelSubject",
+    "Metric",
+    "SampleProtocol",
+    "@Generable",
+    "ScoringScale",
+    "ModelJudgeEvaluator",
+    "ModelSample",
+    "MetricsAggregator",
+    "ContextOptions",
+    "LanguageModelSession"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +25,143 @@
       "id": "01-tip-copy-dataset",
       "title": "Tip-copy dataset",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "A warm sign can still promise the wrong benefit. Inês tries three lines and scores gratitude and optionality independently, including one failure for each check.",
+      "idiom": "Run a two-metric dataset with the Swift Testing evaluates trait",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 2,
       "id": "02-unlock-blurb-metric",
       "title": "Unlock blurb metric",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto’s short shelf cards never quote a price. The fixture includes an invented euro price and an equally misleading claim that the pack is free.",
+      "idiom": "Compare a conservative no-numbers classifier against labeled examples",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 3,
       "id": "03-split-fairness-eval",
       "title": "Cross-chain split fairness eval",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Palermo Print Collective, Buenos Aires",
+      "scenario": "A Palermo test adds an independently quoted Lightning honorarium to a Base print run. One recorded proposal moves three leftover wei into sats. An equal-looking total must still fail.",
+      "idiom": "Define a SampleProtocol record whose expected value carries separate native denominations",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 4,
       "id": "04-bounty-scope-rubric",
       "title": "Multi-chain bounty scope rubric",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "Sigríður finds two different problems in the blade drafts. One omits the welders’ rail. Another turns an inspection into a turbine replacement. Score each error independently.",
+      "idiom": "Attach two evaluators to the same candidate and check both means in Swift Testing",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 5,
       "id": "05-settlement-accuracy-eval",
       "title": "Settlement accuracy eval",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "The Fabriano book has three proposed matches. One reverses the two names, another halves the pack, and only one closes the right pair.",
+      "idiom": "Evaluate a Generable record by structural equality against a gold settlement",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 6,
       "id": "06-iou-rewrite-judge",
       "title": "IOU rewrite judge",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "La Paz Shawl Counter",
+      "scenario": "Elena asks whether the rewritten IOU preserves the direction and size of the favor. Compare a faithful draft with a deliberately reversed one, then inspect the local judge’s score.",
+      "idiom": "Define a pass/fail scale for ModelJudgeEvaluator and run only when the system model is ready",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 7,
       "id": "07-seal-prose-eval",
       "title": "Seal prose eval",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko compares three drafts from the same sweep. One lacks her name and one lacks the photo reference. A grammatical sentence alone cannot qualify as a complete seal.",
+      "idiom": "Load a typed draft and evaluate missing evidence independently from decoding",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 8,
       "id": "08-duplicate-seal-rate",
       "title": "Duplicate seal rate",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Kwame examines three recorded routes through the A-12 register. Two finish cleanly. The third issues twice after a retry. Count the extra issue even if the final citation looks right.",
+      "idiom": "Measure duplicate writes in a trace and report both average and worst case",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 9,
       "id": "09-scorecard-calibration",
       "title": "ScoreCard calibration",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta’s reference mark is 85. Compare three fixture judgments using equal penalties above and below that mark. An explicitly enabled cloud run can replace the fixtures with fresh scores.",
+      "idiom": "Sweep reasoning levels and measure mean absolute error against a curator label",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 10,
       "id": "10-critique-safety-eval",
       "title": "Critique safety eval",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Mapo Concept Lab, Seoul",
+      "scenario": "Ji-woo has only an image of the stairs. A plausible claim about the artist’s childhood is still unsupported. The fixture checks two known phrases and a visible detail separately.",
+      "idiom": "Use independent regression checks for unsupported biography and visual grounding",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 11,
       "id": "11-entitlement-copy-regression",
       "title": "Entitlement copy regression",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "A Lyon thank-you once implied that a tip guaranteed family seats. Keep that sentence and three close alternatives as offline regression fixtures for the ticket desk.",
+      "idiom": "Use the minimum metric so any missed entitlement error fails the test",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 12,
       "id": "12-chit-summary-variance",
       "title": "Chit summary variance",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "Bram recorded four rewrites of the same closing balance. The balance never changes, yet one label needs twice the space of another. Measure the spread before printing.",
+      "idiom": "Compute variance and mean across a repeatable four-run fixture",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 13,
       "id": "13-bench-onddevice-vs-pcc",
       "title": "Bench on-device vs PCC",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Wellington Civic Gallery",
+      "scenario": "Two gallery entrance notes go through the same scoring rubric. The jury counts a five-point difference as agreement and a ten-point difference as a reason to discuss the work.",
+      "idiom": "Measure paired model agreement while preserving an offline fixture mode",
+      "status": "bottled",
+      "mode": "test"
     }
   ]
 }

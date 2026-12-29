@@ -1,0 +1,30 @@
+{
+  "title": "Seal grade stream",
+  "source": "SealGradeStream.swift",
+  "steps": [
+    {
+      "label": "Wait for a whole valid grade rather than a prefix",
+      "api": "PartiallyGenerated",
+      "regions": [
+        {
+          "name": "partiallygenerated-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Publish progress to SwiftUI without minting a seal",
+      "api": "streamResponse",
+      "regions": [
+        {
+          "name": "streamresponse-2",
+          "role": "primary"
+        },
+        {
+          "name": "partiallygenerated-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

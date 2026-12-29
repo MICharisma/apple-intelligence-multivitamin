@@ -1,0 +1,30 @@
+{
+  "title": "Rubric query miss",
+  "source": "RubricQueryMiss.swift",
+  "steps": [
+    {
+      "label": "Verify that an unaccented word reaches both matching rubrics",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a legitimate empty result from a broken query",
+      "api": "entities(matching:)",
+      "regions": [
+        {
+          "name": "entities-matching-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Hashpurse→Chitbook cross-chain remainder",
+  "source": "HashpurseToChitbookBridge.swift",
+  "steps": [
+    {
+      "label": "Keep a chain’s smallest unit attached to its amount",
+      "api": "Codable",
+      "regions": [
+        {
+          "name": "codable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Record which simulated invoice still needs to clear",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "codable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

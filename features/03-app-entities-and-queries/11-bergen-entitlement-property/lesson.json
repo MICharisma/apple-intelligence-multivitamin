@@ -1,0 +1,44 @@
+{
+  "title": "Bergen entitlement property query",
+  "source": "BergenEntitlementProperty.swift",
+  "steps": [
+    {
+      "label": "Carry the exact product ID into the filter",
+      "api": "EqualToComparator",
+      "regions": [
+        {
+          "name": "equaltocomparator-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start from verified active rights, leaving spent tips out",
+      "api": "EntityPropertyQuery",
+      "regions": [
+        {
+          "name": "entitypropertyquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "equaltocomparator-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Honor both conjunction and alternatives for repeated constraints",
+      "api": "ComparatorMode",
+      "regions": [
+        {
+          "name": "comparatormode-3",
+          "role": "primary"
+        },
+        {
+          "name": "entitypropertyquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

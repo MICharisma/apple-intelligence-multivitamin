@@ -5,11 +5,19 @@
   "covers": [
     "AppShortcutsProvider",
     "AppShortcut",
-    "phrases",
-    "Spotlight",
-    "Action Button"
+    "IntentCurrencyAmount",
+    "systemImageName",
+    "AppEnum",
+    "@Parameter",
+    "AppShortcutPhrase",
+    "AppEntity",
+    "suggestedEntities()",
+    "IntentDescription",
+    "ReturnsValue",
+    "ParameterSummary",
+    "requestConfirmation"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +25,182 @@
       "id": "01-lisbon-tip-phrases",
       "title": "Lisbon tip phrases",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês uses the Portuguese phrase on Christmas Eve. The next customer uses English. Both requests arrive at the same three-price jar.",
+      "idiom": "Two applicationName phrases address one tip intent",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Honorarium/HonorariumApp.swift"
+      }
     },
     {
       "slot": 2,
       "id": "02-kyoto-unlock-spotlight",
       "title": "Kyoto unlock Spotlight",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto is searching Spotlight with one hand on the koto. The tile needs only two words, but opening it should still say which fingering pack he chose.",
+      "idiom": "A short title and music symbol identify the full unlock action",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Honorarium/HonorariumApp.swift"
+      }
     },
     {
       "slot": 3,
       "id": "03-reykjavik-action-button-bounty",
       "title": "Reykjavík Action Button Base bounty",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "Sigríður was just looking at a Solana repair. At the turbine she presses the Action Button to post a new Base hold without inheriting that previous choice.",
+      "idiom": "An AppEnum default makes an Action Button posting unambiguous",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Hashpurse/HashpurseApp.swift"
+      }
     },
     {
       "slot": 4,
       "id": "04-lagos-split-phrases",
       "title": "Lagos multi-chain split phrases",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Lagos Market Radio",
+      "scenario": "At shift change Adaeze can ask for the night host by name or begin with the destination. The active Lagos split only pays the two hosts on Base.",
+      "idiom": "Two separate phrases each interpolate one typed parameter",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Hashpurse/HashpurseApp.swift"
+      }
     },
     {
       "slot": 5,
       "id": "05-fabriano-credit-shortcut",
       "title": "Fabriano credit shortcut",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "The rack at Fabriano holds twenty-four sheets. Chiara wants one tap for an ordinary rack and the full credit action for the short rack at closing.",
+      "idiom": "Build an AppShortcut around the action’s 24-sheet default",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Chitbook/ChitbookApp.swift"
+      }
     },
     {
       "slot": 6,
       "id": "06-lucanas-settle-spotlight",
       "title": "Lucanas settle Spotlight",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Lucanas Shearing Nail, Peru",
+      "scenario": "Marisol says “saldar fichas” while her neighbor searches in English. Either phrase brings up the same two slips from Lucanas.",
+      "idiom": "Two phrases lead to a single pair-settlement action",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Chitbook/ChitbookApp.swift"
+      }
     },
     {
       "slot": 7,
       "id": "07-kiyomizu-seal-phrases",
       "title": "Kiyomizu seal phrases",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko has only a moment before the gate opens. Her spoken shortcut names Deedmark and the path, then gives her a chance to check the photograph.",
+      "idiom": "Move the required applicationName token between two natural phrases",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Deedmark/DeedmarkApp.swift"
+      }
     },
     {
       "slot": 8,
       "id": "08-accra-agent-report-button",
       "title": "Accra agent-report Action Button",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Kwame has one free hand at the drainage desk. The Action Button looks up the latest agent report and reads it back before he certifies it.",
+      "idiom": "An optional report falls back to suggestedEntities and still requires confirmation",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Deedmark/DeedmarkApp.swift"
+      }
     },
     {
       "slot": 9,
       "id": "09-albertina-bench-phrases",
       "title": "Albertina bench phrases",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta calls for the Albertina impression from across the room. The title resolves to ALB-441 without changing the score she saved yesterday.",
+      "idiom": "An entity key path interpolates a work into an AppShortcutPhrase",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/PaintedBench/PaintedBenchApp.swift"
+      }
     },
     {
       "slot": 10,
       "id": "10-cape-town-listening-spotlight",
       "title": "Cape Town listening Spotlight",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "Thandiwe remembers the horn break but forgets the shortcut title. She tries “highlife” in Spotlight and reads the latest note from the room.",
+      "idiom": "Put searchKeywords on the intent description and keep the tile short",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/PaintedBench/PaintedBenchApp.swift"
+      }
     },
     {
       "slot": 11,
       "id": "11-oaxaca-tip-action-button",
       "title": "Oaxaca tip Action Button",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Oaxaca Clay Guild shopfront",
+      "scenario": "The molds are already unlocked. Yaretzi assigns a different action to the button for thanking the kiln crew, with one fixed tip to review.",
+      "idiom": "A parameter-free shortcut still asks for purchase confirmation",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Honorarium/HonorariumApp.swift"
+      }
     },
     {
       "slot": 12,
       "id": "12-haarlem-tally-phrases",
       "title": "Haarlem tally phrases",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "Bram’s visiting apprentice asks for the tally in English. Bram uses the Dutch phrase. Both hear the same current morning count.",
+      "idiom": "The app provider collects the kit’s three workshop actions",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Chitbook/ChitbookApp.swift"
+      }
     },
     {
       "slot": 13,
       "id": "13-chiang-mai-escrow-spotlight",
       "title": "Chiang Mai Solana escrow Spotlight",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Chiang Mai Loom Lab",
+      "scenario": "Siriwan sees more than one escrow action in Spotlight. The words Solana and 32 slots distinguish the loom repair from the turbine hold.",
+      "idiom": "A human-sized shortcut title names the funding chain and confirmation depth",
+      "status": "bottled",
+      "mode": "preview",
+      "sharedSources": {
+        "Shortcuts.swift": "Apps/Hashpurse/HashpurseApp.swift"
+      }
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "title": "Partner evidence summarizer",
+  "source": "PartnerEvidenceSummarizer.swift",
+  "steps": [
+    {
+      "label": "Select public fields before the optional partner step",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start a separate local review with the original report",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

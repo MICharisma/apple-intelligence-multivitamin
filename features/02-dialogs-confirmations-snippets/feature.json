@@ -3,13 +3,26 @@
   "title": "Dialogs, confirmations, and SwiftUI result snippets",
   "summary": "RequestConfirmation, dialog strings, and SnippetIntent / SwiftUI results.",
   "covers": [
+    "Product.displayPrice",
     "requestConfirmation",
+    "ProvidesDialog",
     "IntentDialog",
-    "ShowsSnippetIntent",
+    "AppStore.sync()",
+    "ReturnsValue",
     "SnippetIntent",
-    "SwiftUI result views"
+    "ForEach",
+    "ShowsSnippetIntent",
+    "@MainActor",
+    "ShowsSnippetView",
+    ".result(value:snippetIntent:)",
+    "isDiscoverable",
+    "ConfirmationActionName",
+    "OpensIntent",
+    ".result(opensIntent:dialog:)",
+    "LocalizedStringResource",
+    "ParameterSummary"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +30,147 @@
       "id": "01-oaxaca-mold-unlock-confirm",
       "title": "Oaxaca mold unlock confirm",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Oaxaca Clay Guild shopfront",
+      "scenario": "Yaretzi Morales needs the greda molds for a second firing. Before she commits, the guild counter must quote the current price and wait for her answer.",
+      "idiom": "A buy confirmation precedes a non-consumable purchase",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 2,
       "id": "02-lyon-family-seat-dialog",
       "title": "Lyon family seat dialog",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "Camille Dupont has changed phones before the matinee. She asks for the shared family seat by name. A successful sync alone cannot tell her whether it is still active.",
+      "idiom": "Read the refreshed family entitlement into an interpolated IntentDialog",
+      "status": "bottled",
+      "mode": "preview",
+      "field": "Family contact",
+      "initial": "Camille"
     },
     {
       "slot": 3,
       "id": "03-buenos-aires-festival-split-confirm",
       "title": "Buenos Aires Ethereum/Base split confirm",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Palermo Print Collective, Buenos Aires",
+      "scenario": "Lucía Fernández divides the festival tip between five printers on Base. The simulated Ethereum pot leaves three wei unassigned, which she wants to see before approving anything.",
+      "idiom": "One payment confirmation itemizes the funding rail and five destination fees",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 4,
       "id": "04-lagos-radio-tip-snippet",
       "title": "Lagos Lightning tip snippet",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Lagos Market Radio",
+      "scenario": "A listener tips Adaeze Okonkwo during the handover between radio shifts. She checks the Lightning invoice above two simulated Base legs, one for each host.",
+      "idiom": "An independent SnippetIntent lists destination legs with ForEach",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 5,
       "id": "05-haarlem-bite-tally-dialog",
       "title": "Haarlem bite tally dialog",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Haarlem Bite Bench",
+      "scenario": "Bram Visser is wearing acid-resistant gloves at the bite bench. He wants to hear the morning tally without touching a screen.",
+      "idiom": "A dialog-only result reads the morning tally aloud",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 6,
       "id": "06-arequipa-kilo-credit-snippet",
       "title": "Arequipa kilo-credit snippet",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Arequipa Scour Shed",
+      "scenario": "Sofía Huamán weighs the first rinse. She wants a large number on screen and the very same number in the shortcut that prepares tomorrow’s load.",
+      "idiom": "A numeric return and a SwiftUI capsule share one snapshot",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 7,
       "id": "07-lyon-repair-thread-confirm",
       "title": "Lyon repair-thread confirm",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Lyon Marionette Coop",
+      "scenario": "Émile Renaud and Camille tested a marionette’s new wrist after the matinee. Before the workshop seals the repair, Émile checks that the right conversation is attached.",
+      "idiom": "Interpolate the selected thread’s participants into a private confirmation",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 8,
       "id": "08-accra-revoke-seal-dialog",
       "title": "Accra revoke-seal dialog",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Ama Boateng discovers that a culvert appears twice in A-12. She checks the seal number and records why the public register needs a correction.",
+      "idiom": "A destructive custom confirmation names the seal before revocation",
+      "status": "bottled",
+      "mode": "preview",
+      "field": "Reason for withdrawal",
+      "initial": "The crew logged one culvert twice."
     },
     {
       "slot": 9,
       "id": "09-mapo-panel-score-snippet",
       "title": "Mapo panel score snippet",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Mapo Concept Lab, Seoul",
+      "scenario": "Min-jun Lee thinks the stairwell pause works, but the reader’s gaze slips off the door. Three meters let the cleanup team see which mark brought the average down.",
+      "idiom": "A snippet draws one SwiftUI ProgressView per criterion",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 10,
       "id": "10-vienna-impression-dialog",
       "title": "Vienna impression dialog",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta Lang hears where the burr is wearing thin before she goes back to Elif’s draft. The follow-up opens the same accession on the bench.",
+      "idiom": "Combine a spoken observation and an OpensIntent result",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 11,
       "id": "11-tallinn-fiddle-tip-confirm",
       "title": "Tallinn fiddle tip confirm",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Tallinn Fiddle Atelier",
+      "scenario": "Liis Kask stayed an extra hour to quiet a buzz in the bridge. The tip prompt should sound familiar to the Tallinn staff and still work for a visiting player.",
+      "idiom": "A localized accept label with alternate spoken answers",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 12,
       "id": "12-qamsar-still-settle-snippet",
       "title": "Qamsar still settle snippet",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Qamsar Still House, Iran",
+      "scenario": "Parisa Karimi’s copper-still book already nets to zero. After the cooling shift she checks the count of open slips, the number that should actually change.",
+      "idiom": "A parameterized SnippetIntent compares two snapshots side by side",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 13,
       "id": "13-chiang-mai-escrow-confirm",
       "title": "Chiang Mai Solana escrow confirm",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Chiang Mai Loom Lab",
+      "scenario": "Siriwan Chaiyasit is ready to pay for a repaired shuttle. She asks to hear the Solana priority fee and the number of slots before releasing the simulated hold.",
+      "idiom": "A ParameterSummary names the chain while the live confirmation quotes its fee and depth",
+      "status": "bottled",
+      "mode": "preview"
     }
   ]
 }

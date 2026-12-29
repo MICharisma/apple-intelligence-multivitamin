@@ -1,0 +1,44 @@
+{
+  "title": "Chit enumerable test",
+  "source": "ChitEnumerableTest.swift",
+  "steps": [
+    {
+      "label": "Address the installed app by its registered action name",
+      "api": "IntentDefinitions",
+      "regions": [
+        {
+          "name": "intentdefinitions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Query the open mill marks from the same process",
+      "api": "allEntities()",
+      "regions": [
+        {
+          "name": "allentities-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdefinitions-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read a typed property from the returned entity",
+      "api": "AnyAppEntity",
+      "regions": [
+        {
+          "name": "anyappentity-3",
+          "role": "primary"
+        },
+        {
+          "name": "allentities-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

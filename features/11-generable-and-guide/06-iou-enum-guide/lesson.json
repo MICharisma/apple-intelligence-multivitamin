@@ -1,0 +1,30 @@
+{
+  "title": "IOU enum guide",
+  "source": "IouEnumGuide.swift",
+  "steps": [
+    {
+      "label": "Restrict the draft to a small workshop vocabulary",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Explain the distinction between proofing, cleaning and delivery",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

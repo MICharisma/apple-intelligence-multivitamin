@@ -1,0 +1,30 @@
+{
+  "title": "Compare reasoning levels",
+  "source": "CompareReasoningLevels.swift",
+  "steps": [
+    {
+      "label": "Keep the prompt fixed while changing a single setting",
+      "api": "ReasoningLevel",
+      "regions": [
+        {
+          "name": "reasoninglevel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start each comparison with an empty history",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "reasoninglevel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Albertina bench phrases",
+  "source": "AlbertinaBenchPhrases.swift",
+  "steps": [
+    {
+      "label": "Give the curator a slot for a work title",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-09",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use the accession query for the spoken title",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-09",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Select the resolved work without inventing a score",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Bench fm batch",
+  "source": "BenchFmBatch.swift",
+  "steps": [
+    {
+      "label": "Use a fresh private directory for the run",
+      "api": "mktemp",
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Generate a separate response for each member of the triptych",
+      "api": "fm respond",
+      "regions": [
+        {
+          "name": "fm-respond-2",
+          "role": "primary"
+        },
+        {
+          "name": "mktemp-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Write the array expected by the Painted Bench evaluation loader",
+      "api": "JSONLoader",
+      "regions": [
+        {
+          "name": "jsonloader-3",
+          "role": "primary"
+        },
+        {
+          "name": "fm-respond-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

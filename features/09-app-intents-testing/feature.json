@@ -1,14 +1,26 @@
 {
   "id": "09-app-intents-testing",
   "title": "AppIntentsTesting for intents and queries",
-  "summary": "Out-of-process AppIntentsTesting scaffolding for agents (not product UI).",
+  "summary": "Drive the installed app, inspect intent results and verify changes with AppIntentsTesting.",
   "covers": [
+    "IntentDefinitions",
+    "makeIntent",
+    "run()",
+    "makeReference",
+    "AnyAppIntent",
+    "ResolvedIntentResult",
+    "EntityStringQuery",
+    "AnyAppEntity",
     "AppIntentsTesting",
-    "XCUITest bundle",
-    "intent-by-name APIs",
-    "entity query tests"
+    "XCUIApplication",
+    "allEntities()",
+    "AnyTransientAppEntity",
+    "suggestedEntities()",
+    "entities(matching:)",
+    "EntityQuery",
+    "entities(identifiers:)"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -16,91 +28,143 @@
       "id": "01-tip-intent-by-name",
       "title": "Tip intent by name",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "The Belém menu has no four-euro jar. The test deliberately requests one and expects the counter to name the valid prices before checkout can start.",
+      "idiom": "Resolve a tool by bundle and name, then exercise its pre-purchase validation",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 2,
       "id": "02-unlock-parameter-injection",
       "title": "Unlock parameter injection",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Haruto’s saved shortcut remembers the fingering product ID. It should still open the Kyoto listing even if the order of the shop changes.",
+      "idiom": "Inject an entity reference through the dynamic parameter subscript",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 3,
       "id": "03-bounty-query-test",
       "title": "Bounty query by chain test",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "The turbine welders receive Solana, but the repair is funded on Base. A search for a Solana-funded blade should miss even though two destinations use it.",
+      "idiom": "An out-of-process string query distinguishes funding from destination",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 4,
       "id": "04-split-confirmation-path",
       "title": "Cross-chain split confirmation path",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Lagos Market Radio",
+      "scenario": "Adaeze cancels the review once before accepting the Lagos split. The harness reads the rail after each decision, so a stray simulated payout cannot hide behind a dismissed sheet.",
+      "idiom": "Use XCUITest for the system sheet and AppIntentsTesting for the rail state",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 5,
       "id": "05-chit-enumerable-test",
       "title": "Chit enumerable test",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "A mill shift is only useful if the picker can find it again. The test credits seventeen sheets and asks the installed copy of Chitbook how many open racks it sees.",
+      "idiom": "Drive a named action, enumerate open chits and read a typed property",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 6,
       "id": "06-iou-return-value-test",
       "title": "IOU return value test",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Vera District Print Room, Tbilisi",
+      "scenario": "Nino has two late proofs. The test reads the balance after each IOU to catch a shortcut that returns the last hour instead of the new debt.",
+      "idiom": "Decode two typed ReturnsValue payloads in an out-of-process test",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 7,
       "id": "07-certificate-intent-test",
       "title": "Certificate intent test",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko is still comparing the path photograph with K-71. The test passes a real evidence reference into the draft tool and checks that the register stays empty.",
+      "idiom": "Inspect a returned transient entity and independently query the register",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 8,
       "id": "08-revoke-dialog-test",
       "title": "Revoke dialog test",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Accra Drainage Desk",
+      "scenario": "Ama wants the public correction to identify the exact seal and the reason. A wording test would catch an edit that accidentally removed either one.",
+      "idiom": "Test a shared confirmation string through a read-only preview action",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 9,
       "id": "09-bench-critique-intent-smoke",
       "title": "Bench critique intent smoke",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta opens the Albertina assay from a shortcut. The draft reference lets the test verify the selected impression before she starts scoring.",
+      "idiom": "A parameterless foreground intent returns a stable draft ID",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 10,
       "id": "10-rubric-query-miss",
       "title": "Rubric query miss",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Lyon Design Coop",
+      "scenario": "The Palermo desk knows two rubrics for line work. It has none for basalt. The test checks a successful lookup before it accepts an empty answer.",
+      "idiom": "Pair a ranked positive control with an empty-result assertion",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 11,
       "id": "11-entitlement-gate-test",
       "title": "Entitlement gate test",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "District Six Listening Room, Cape Town",
+      "scenario": "The District Six guest list includes Thandiwe’s stage name. That alone should never expose the backstage list to a fresh wallet.",
+      "idiom": "Verify an empty query and the matching access failure across processes",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 12,
       "id": "12-settlement-pair-test",
       "title": "Settlement pair test",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Champagnole Spruce Yard",
+      "scenario": "Marisol has two known slip IDs. The test supplies each in a separate role, checks the returned match and makes sure neither can appear in another open pair.",
+      "idiom": "Run a settlement with two type-erased entity parameters and verify the picker state",
+      "status": "bottled",
+      "mode": "test"
     },
     {
       "slot": 13,
       "id": "13-wallet-enumerable-stable-ids",
       "title": "Multi-chain wallet stable ids",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Wellington Ferry Co-op",
+      "scenario": "Aroha restarts her phone at the ferry terminal. A saved wallet reference and its fallback destination must still resolve after the purse rebuilds its fixtures.",
+      "idiom": "Compare wallet and child identifiers across two actual app launches",
+      "status": "bottled",
+      "mode": "test"
     }
   ]
 }

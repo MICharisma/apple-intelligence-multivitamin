@@ -1,0 +1,30 @@
+{
+  "title": "Multi-chain bounty scope rubric",
+  "source": "BountyScopeRubric.swift",
+  "steps": [
+    {
+      "label": "Check funding and both destinations even when the title looks right",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Grade scope independently of the payment fields",
+      "api": "Metric",
+      "regions": [
+        {
+          "name": "metric-2",
+          "role": "primary"
+        },
+        {
+          "name": "evaluator-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

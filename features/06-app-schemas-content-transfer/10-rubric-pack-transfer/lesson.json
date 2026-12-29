@@ -1,0 +1,30 @@
+{
+  "title": "Rubric pack transfer",
+  "source": "RubricPackTransfer.swift",
+  "steps": [
+    {
+      "label": "Keep a print or music rubric out of the concept pack",
+      "api": "Codable",
+      "regions": [
+        {
+          "name": "codable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the criteria in order across a dictionary round trip",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "codable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

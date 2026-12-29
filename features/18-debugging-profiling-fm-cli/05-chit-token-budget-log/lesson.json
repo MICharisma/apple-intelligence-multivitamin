@@ -1,0 +1,30 @@
+{
+  "title": "Chit token budget log",
+  "source": "ChitTokenBudgetLog.swift",
+  "steps": [
+    {
+      "label": "Count only the seven signed tally lines",
+      "api": "tokenCount(for:)",
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Log aggregate counts without recording neighbors or notes",
+      "api": "Logger",
+      "regions": [
+        {
+          "name": "logger-2",
+          "role": "primary"
+        },
+        {
+          "name": "tokencount-for-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

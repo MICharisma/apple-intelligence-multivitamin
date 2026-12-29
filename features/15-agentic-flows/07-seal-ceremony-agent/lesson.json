@@ -1,0 +1,30 @@
+{
+  "title": "Seal ceremony agent",
+  "source": "SealCeremonyAgent.swift",
+  "steps": [
+    {
+      "label": "Pause for a human decision on the exact proposed text",
+      "api": "LessonInput.confirm",
+      "regions": [
+        {
+          "name": "lessoninput-confirm-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Construct the write tool only after approval",
+      "api": "Tool",
+      "regions": [
+        {
+          "name": "tool-2",
+          "role": "primary"
+        },
+        {
+          "name": "lessoninput-confirm-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -2,42 +2,108 @@
 
 @AppIntent(.tool), visibility, @AppEntity(.generable), TransientAppEntity.
 
-Status: **0 of 13 bottled** (catalog spec only).
+[All chapters](../../CATALOG.md)
 
-Official direction: Apple Intelligence / App Intents / Foundation Models docs for iOS 27 & macOS 27 (Siri AI Developer Preview notes apply to 27.3+ APIs).
+## [01 · Belém tip as tool](01-belem-tip-tool/)
 
-## Examples (0 of 13 bottled)
+**Honorarium** · Pastelaria Belém, Lisbon
 
-01. **Belém tip as tool** — planned · host `Honorarium` · `01-belem-tip-tool`
-02. **Kyoto entitlement internal tool** — planned · host `Honorarium` · `02-kyoto-entitlement-internal`
-03. **Turbine multi-leg release tool** — planned · host `Hashpurse` · `03-turbine-release-tool`
-04. **Cross-chain split preview transient** — planned · host `Hashpurse` · `04-split-preview-transient`
-05. **Chit balance tool** — planned · host `Chitbook` · `05-chit-balance-tool`
-06. **IOU draft generable entity** — planned · host `Chitbook` · `06-iou-draft-generable-entity`
-07. **Dawn seal tool** — planned · host `Deedmark` · `07-dawn-seal-tool`
-08. **Draft certificate transient** — planned · host `Deedmark` · `08-draft-certificate-transient`
-09. **Start bench critique tool** — planned · host `Painted Bench` · `09-start-bench-critique-tool`
-10. **Score partial generable entity** — planned · host `Painted Bench` · `10-score-partial-generable-entity`
-11. **Restore purchases internal** — planned · host `Honorarium` · `11-restore-purchases-internal`
-12. **Settle pair tool** — planned · host `Chitbook` · `12-settle-pair-tool`
-13. **Multi-chain payout memo generable** — planned · host `Hashpurse` · `13-payout-memo-generable`
+Inês asks Siri to thank the pastry crew. The words Christmas and Belém could also describe her order pack, so the tool explains which purchase it can make.
 
-## What each scenario adds
+Use a focused IntentDescription on a foreground Siri tool
 
-| Slot | Host | Idiom focus |
-| --- | --- | --- |
-| 01 | Honorarium | @AppIntent(.tool) with rich IntentDescription |
-| 02 | Honorarium | static var visibility: .internal |
-| 03 | Hashpurse | @AppIntent(.tool) with ChainAddress entity parameters |
-| 04 | Hashpurse | TransientAppEntity draft SplitPlan with [SplitLeg] |
-| 05 | Chitbook | tool intent ReturnsValue without OpensIntent |
-| 06 | Chitbook | @AppEntity(.generable) on IOUDraftEntity |
-| 07 | Deedmark | @AppIntent(.tool) preferring foreground app context |
-| 08 | Deedmark | TransientAppEntity + separate commit tool |
-| 09 | Painted Bench | @AppIntent(.tool) metadata titles for parameters |
-| 10 | Painted Bench | @AppEntity(.generable) nested properties |
-| 11 | Honorarium | internal tool omitted from App Shortcuts |
-| 12 | Chitbook | two-entity tool parameters |
-| 13 | Hashpurse | @AppEntity(.generable) with guided ChainID fields |
+## [02 · Kyoto entitlement internal tool](02-kyoto-entitlement-internal/)
 
-Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).
+**Honorarium** · Koto Workshop, Kyoto
+
+Before Haruto opens a lesson, Siri needs to know whether he has access. The shop can answer yes or no while keeping its internal product key out of the conversation.
+
+Use .internal on the lookup property of a transient tool result
+
+## [03 · Turbine multi-leg release tool](03-turbine-release-tool/)
+
+**Hashpurse** · Hellisheiði Turbine Desk, Reykjavík
+
+The Base hold is posted. Sigríður asks for release to the Ethereum inspector and both Solana welders. The tool must reject a second copy of one welder in place of the other.
+
+Validate an array of chain-scoped entity parameters before a tool releases escrow
+
+## [04 · Cross-chain split preview transient](04-split-preview-transient/)
+
+**Hashpurse** · Mapo Webtoon Bench, Seoul
+
+Ji-woo asks what the three cleanup legs would cost before committing to them. The answer should disappear with the conversation and leave the simulator untouched.
+
+Return a TransientAppEntity containing three split-leg entities
+
+## [05 · Chit balance tool](05-chit-balance-tool/)
+
+**Chitbook** · Fabriano Mill Desk, Italy
+
+Chiara’s hands are wet. She wants the current sheet count spoken to her without another shift posting to the ledger.
+
+A background tool returns an Int and leaves the book unchanged
+
+## [06 · IOU draft generable entity](06-iou-draft-generable-entity/)
+
+**Chitbook** · Vera District Print Room, Tbilisi
+
+Nino starts with one overtime hour, then remembers a second proof. Siri can revise the draft and read it back to her before a single mark enters the book.
+
+A generable transient entity separates draft refinement from posting
+
+## [07 · Dawn seal tool](07-dawn-seal-tool/)
+
+**Deedmark** · Kiyomizu Dawn Sweep Network, Kyoto
+
+Aiko has the photograph open. When she says “seal this”, the tool brings her checklist to the foreground and waits for her confirmation.
+
+A foreground tool consumes the visible EvidenceEntity and asks before sealing
+
+## [08 · Draft certificate transient](08-draft-certificate-transient/)
+
+**Deedmark** · Georgian National Museum Works on Paper, Tbilisi
+
+Camille needs to show the puppet repair wording to Émile. Only after he reads it should the second tool place a certificate in the register.
+
+A transient draft passes between a nonmutating tool and a confirmed commit tool
+
+## [09 · Start bench critique tool](09-start-bench-critique-tool/)
+
+**Painted Bench** · Albertina Bench, Vienna
+
+Greta has just found the fourth impression in Spotlight. Starting a critique should bring up line, burr and plate tone. Try a panel instead to see the rubric change.
+
+A richly described entity parameter connects a Spotlight result to a critique tool
+
+## [10 · Score partial generable entity](10-score-partial-generable-entity/)
+
+**Painted Bench** · Mapo Concept Lab, Seoul
+
+Min-jun is still deciding the pacing mark. The other two marks and his note can stay in the conversation while he hears a provisional score.
+
+Nested generable entities model the marks and the observation separately
+
+## [11 · Restore purchases internal](11-restore-purchases-internal/)
+
+**Honorarium** · Tallinn Fiddle Atelier
+
+Liis asks why a fiddle tip did not reappear after a restore. The wallet can refresh and report how many seats are active without offering to purchase anything.
+
+Keep a restore helper out of discovery and mark its source property internal
+
+## [12 · Settle pair tool](12-settle-pair-tool/)
+
+**Chitbook** · Lucanas Shearing Nail, Peru
+
+Marisol points to the two cards she already has open. If a neighbor closes one during the confirmation, the desk must catch the change when it finally settles them.
+
+Two ChitEntity parameters are rechecked at commit time
+
+## [13 · Multi-chain payout memo generable](13-payout-memo-generable/)
+
+**Hashpurse** · Bergen Dockside Hack Night
+
+A Bergen tool lender needs a note for the next simulated leg. Siri supplies the reason while the purse supplies the fee and the confirmation rule.
+
+A generable ChainID field selects the deterministic quote used by a memo tool

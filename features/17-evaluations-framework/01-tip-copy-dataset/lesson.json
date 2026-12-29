@@ -1,0 +1,44 @@
+{
+  "title": "Tip-copy dataset",
+  "source": "TipCopyDataset.swift",
+  "steps": [
+    {
+      "label": "Include one polite line, one blunt line and one misleading line",
+      "api": "ArrayLoader",
+      "regions": [
+        {
+          "name": "arrayloader-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Score gratitude separately from the terms of the tip",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-2",
+          "role": "primary"
+        },
+        {
+          "name": "arrayloader-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Attach the evaluation to Swift Testing and inspect both rates",
+      "api": ".evaluates",
+      "regions": [
+        {
+          "name": "evaluates-3",
+          "role": "primary"
+        },
+        {
+          "name": "evaluator-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,9 @@
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES">
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic"
+      runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -14,9 +16,37 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "119080BBD303DD656E68CF5E"
+               BlueprintIdentifier = "A034591C1EB8B39A99B26511"
                BuildableName = "Chitbook.app"
                BlueprintName = "Chitbook"
+               ReferencedContainer = "container:Chitbook.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CF1B1A6AC24E56C0F1848233"
+               BuildableName = "ChitbookEvaluations.xctest"
+               BlueprintName = "ChitbookEvaluations"
+               ReferencedContainer = "container:Chitbook.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "01BD40275313896831F4CAEA"
+               BuildableName = "ChitbookIntentTests.xctest"
+               BlueprintName = "ChitbookIntentTests"
                ReferencedContainer = "container:Chitbook.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +57,42 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "A034591C1EB8B39A99B26511"
+            BuildableName = "Chitbook.app"
+            BlueprintName = "Chitbook"
+            ReferencedContainer = "container:Chitbook.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "01BD40275313896831F4CAEA"
+               BuildableName = "ChitbookIntentTests.xctest"
+               BlueprintName = "ChitbookIntentTests"
+               ReferencedContainer = "container:Chitbook.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "CF1B1A6AC24E56C0F1848233"
+               BuildableName = "ChitbookEvaluations.xctest"
+               BlueprintName = "ChitbookEvaluations"
+               ReferencedContainer = "container:Chitbook.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -43,12 +108,14 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "119080BBD303DD656E68CF5E"
+            BlueprintIdentifier = "A034591C1EB8B39A99B26511"
             BuildableName = "Chitbook.app"
             BlueprintName = "Chitbook"
             ReferencedContainer = "container:Chitbook.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -60,7 +127,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "119080BBD303DD656E68CF5E"
+            BlueprintIdentifier = "A034591C1EB8B39A99B26511"
             BuildableName = "Chitbook.app"
             BlueprintName = "Chitbook"
             ReferencedContainer = "container:Chitbook.xcodeproj">

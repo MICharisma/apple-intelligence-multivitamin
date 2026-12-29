@@ -1,0 +1,44 @@
+{
+  "title": "Tallinn fiddle tip confirm",
+  "source": "TallinnFiddleTipConfirm.swift",
+  "steps": [
+    {
+      "label": "Name the action in the atelier’s language",
+      "api": "LocalizedStringResource",
+      "regions": [
+        {
+          "name": "localizedstringresource-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Allow either Estonian or English answers",
+      "api": "ConfirmationActionName",
+      "regions": [
+        {
+          "name": "confirmationactionname-2",
+          "role": "primary"
+        },
+        {
+          "name": "localizedstringresource-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pair the local label with the current price",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "confirmationactionname-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

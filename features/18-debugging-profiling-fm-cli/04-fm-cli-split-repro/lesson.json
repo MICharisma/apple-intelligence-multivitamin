@@ -1,0 +1,44 @@
+{
+  "title": "fm CLI cross-chain split repro",
+  "source": "FmCliSplitRepro.swift",
+  "steps": [
+    {
+      "label": "Use a fresh private directory for the run",
+      "api": "mktemp",
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Describe the destination list separately from the funding rail",
+      "api": "fm schema object",
+      "regions": [
+        {
+          "name": "fm-schema-object-2",
+          "role": "primary"
+        },
+        {
+          "name": "mktemp-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the same prompt file and schema on every attempt",
+      "api": "fm respond",
+      "regions": [
+        {
+          "name": "fm-respond-3",
+          "role": "primary"
+        },
+        {
+          "name": "fm-schema-object-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

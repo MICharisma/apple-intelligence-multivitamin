@@ -4,7 +4,9 @@
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
-      buildImplicitDependencies = "YES">
+      buildImplicitDependencies = "YES"
+      buildArchitectures = "Automatic"
+      runPostActionsOnFailure = "NO">
       <BuildActionEntries>
          <BuildActionEntry
             buildForTesting = "YES"
@@ -14,9 +16,37 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C949B208827B792A25006EB7"
+               BlueprintIdentifier = "F455CE32A15588452F0AC04A"
                BuildableName = "Deedmark.app"
                BlueprintName = "Deedmark"
+               ReferencedContainer = "container:Deedmark.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E4578800492790DA0AD8273C"
+               BuildableName = "DeedmarkEvaluations.xctest"
+               BlueprintName = "DeedmarkEvaluations"
+               ReferencedContainer = "container:Deedmark.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "D8540ED2C1A2E344C6EF49C6"
+               BuildableName = "DeedmarkIntentTests.xctest"
+               BlueprintName = "DeedmarkIntentTests"
                ReferencedContainer = "container:Deedmark.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -27,7 +57,42 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES"
-      shouldAutocreateTestPlan = "YES">
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "F455CE32A15588452F0AC04A"
+            BuildableName = "Deedmark.app"
+            BlueprintName = "Deedmark"
+            ReferencedContainer = "container:Deedmark.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "D8540ED2C1A2E344C6EF49C6"
+               BuildableName = "DeedmarkIntentTests.xctest"
+               BlueprintName = "DeedmarkIntentTests"
+               ReferencedContainer = "container:Deedmark.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "E4578800492790DA0AD8273C"
+               BuildableName = "DeedmarkEvaluations.xctest"
+               BlueprintName = "DeedmarkEvaluations"
+               ReferencedContainer = "container:Deedmark.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
@@ -43,12 +108,14 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "C949B208827B792A25006EB7"
+            BlueprintIdentifier = "F455CE32A15588452F0AC04A"
             BuildableName = "Deedmark.app"
             BlueprintName = "Deedmark"
             ReferencedContainer = "container:Deedmark.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
@@ -60,7 +127,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "C949B208827B792A25006EB7"
+            BlueprintIdentifier = "F455CE32A15588452F0AC04A"
             BuildableName = "Deedmark.app"
             BlueprintName = "Deedmark"
             ReferencedContainer = "container:Deedmark.xcodeproj">

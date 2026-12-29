@@ -1,0 +1,30 @@
+{
+  "title": "Albertina medium instructions",
+  "source": "AlbertinaMediumInstructions.swift",
+  "steps": [
+    {
+      "label": "Build one rule set from the work’s medium and criteria",
+      "api": "Instructions",
+      "regions": [
+        {
+          "name": "instructions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Match a fresh session to the selected object",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

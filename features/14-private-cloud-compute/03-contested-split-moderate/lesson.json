@@ -1,0 +1,30 @@
+{
+  "title": "Contested cross-chain split reasoning",
+  "source": "ContestedSplitModerate.swift",
+  "steps": [
+    {
+      "label": "Keep the review to a single moderate turn",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Calculate the indivisible Ethereum remainder outside the response",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-2",
+          "role": "primary"
+        },
+        {
+          "name": "contextoptions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Lisbon Belém tip jar",
+  "source": "LisbonBelemTipJar.swift",
+  "steps": [
+    {
+      "label": "Keep the decimal amount and its currency together",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve only the three prices offered at the counter",
+      "api": "Decimal",
+      "regions": [
+        {
+          "name": "decimal-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the local checkout outcome aloud",
+      "api": "ProvidesDialog",
+      "regions": [
+        {
+          "name": "providesdialog-3",
+          "role": "primary"
+        },
+        {
+          "name": "decimal-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

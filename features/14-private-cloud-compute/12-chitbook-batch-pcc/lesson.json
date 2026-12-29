@@ -1,0 +1,30 @@
+{
+  "title": "Chitbook batch PCC",
+  "source": "ChitbookBatchPcc.swift",
+  "steps": [
+    {
+      "label": "Preserve the order and sign of all seven entries",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Make one request for the week and leave arithmetic to the ledger",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-2",
+          "role": "primary"
+        },
+        {
+          "name": "prompt-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

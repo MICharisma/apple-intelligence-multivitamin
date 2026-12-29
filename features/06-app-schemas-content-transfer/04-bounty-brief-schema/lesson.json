@@ -1,0 +1,44 @@
+{
+  "title": "Multi-chain bounty brief schema",
+  "source": "BountyBriefSchema.swift",
+  "steps": [
+    {
+      "label": "Accept a JSON attachment from a mail shortcut",
+      "api": "IntentFile",
+      "regions": [
+        {
+          "name": "intentfile-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decode and check the recipient before reading any leg",
+      "api": "JSONDecoder",
+      "regions": [
+        {
+          "name": "jsondecoder-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentfile-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep each destination and amount together under its own key",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-3",
+          "role": "primary"
+        },
+        {
+          "name": "jsondecoder-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

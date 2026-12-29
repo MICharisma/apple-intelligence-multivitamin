@@ -1,0 +1,44 @@
+{
+  "title": "Restore purchases internal",
+  "source": "RestorePurchasesInternal.swift",
+  "steps": [
+    {
+      "label": "Keep the restore source private when reporting the count",
+      "api": "visibility",
+      "regions": [
+        {
+          "name": "visibility-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Leave the wallet helper out of general action discovery",
+      "api": "isDiscoverable",
+      "regions": [
+        {
+          "name": "isdiscoverable-2",
+          "role": "primary"
+        },
+        {
+          "name": "visibility-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Exclude consumable fiddle tips from the restored seat count",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-3",
+          "role": "primary"
+        },
+        {
+          "name": "isdiscoverable-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

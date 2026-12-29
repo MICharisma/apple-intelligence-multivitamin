@@ -1,0 +1,30 @@
+{
+  "title": "Shearing mark card",
+  "source": "ShearingMarkCard.swift",
+  "steps": [
+    {
+      "label": "Name the card before asking for a count in isolation",
+      "api": "Attachment",
+      "regions": [
+        {
+          "name": "attachment-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Compare the reading only with a positive open credit",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "ScoreCard calibration",
+  "source": "ScorecardCalibration.swift",
+  "steps": [
+    {
+      "label": "Keep the print note identical across a three-level reasoning sweep",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Penalize high and low marks by the same distance",
+      "api": "Metric",
+      "regions": [
+        {
+          "name": "metric-2",
+          "role": "primary"
+        },
+        {
+          "name": "contextoptions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

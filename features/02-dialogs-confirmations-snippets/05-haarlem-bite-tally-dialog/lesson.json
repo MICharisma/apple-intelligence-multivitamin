@@ -1,0 +1,30 @@
+{
+  "title": "Haarlem bite tally dialog",
+  "source": "HaarlemBiteTallyDialog.swift",
+  "steps": [
+    {
+      "label": "Use the morning bath balance as it stands now",
+      "api": "@MainActor",
+      "regions": [
+        {
+          "name": "mainactor-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send a spoken answer with no visual result",
+      "api": "ProvidesDialog",
+      "regions": [
+        {
+          "name": "providesdialog-2",
+          "role": "primary"
+        },
+        {
+          "name": "mainactor-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

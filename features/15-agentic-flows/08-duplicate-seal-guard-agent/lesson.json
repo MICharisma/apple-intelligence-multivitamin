@@ -1,0 +1,44 @@
+{
+  "title": "Duplicate seal guard agent",
+  "source": "DuplicateSealGuardAgent.swift",
+  "steps": [
+    {
+      "label": "Search for the original public report without granting write access",
+      "api": "SpotlightSearchTool",
+      "regions": [
+        {
+          "name": "spotlightsearchtool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Prefer the authoritative register even when the search index is stale",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "spotlightsearchtool-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Present the known report, never a model-supplied citation",
+      "api": "LessonInput.confirm",
+      "regions": [
+        {
+          "name": "lessoninput-confirm-3",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

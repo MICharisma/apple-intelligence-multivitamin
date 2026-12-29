@@ -1,0 +1,30 @@
+{
+  "title": "Chit find tool",
+  "source": "ChitFindTool.swift",
+  "steps": [
+    {
+      "label": "Read live ledger rows on the desk’s actor",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Make a genuine empty search result explicit",
+      "api": "Tool.Output",
+      "regions": [
+        {
+          "name": "tool-output-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -2,42 +2,108 @@
 
 Datasets, rubrics, and comparing on-device vs PCC and reasoning levels.
 
-Status: **0 of 13 bottled** (catalog spec only).
+[All chapters](../../CATALOG.md)
 
-Official direction: Apple Intelligence / App Intents / Foundation Models docs for iOS 27 & macOS 27 (Siri AI Developer Preview notes apply to 27.3+ APIs).
+## [01 · Tip-copy dataset](01-tip-copy-dataset/)
 
-## Examples (0 of 13 bottled)
+**Honorarium** · Pastelaria Belém, Lisbon
 
-01. **Tip-copy dataset** — planned · host `Honorarium` · `01-tip-copy-dataset`
-02. **Unlock blurb metric** — planned · host `Honorarium` · `02-unlock-blurb-metric`
-03. **Cross-chain split fairness eval** — planned · host `Hashpurse` · `03-split-fairness-eval`
-04. **Multi-chain bounty scope rubric** — planned · host `Hashpurse` · `04-bounty-scope-rubric`
-05. **Settlement accuracy eval** — planned · host `Chitbook` · `05-settlement-accuracy-eval`
-06. **IOU rewrite judge** — planned · host `Chitbook` · `06-iou-rewrite-judge`
-07. **Seal prose eval** — planned · host `Deedmark` · `07-seal-prose-eval`
-08. **Duplicate seal rate** — planned · host `Deedmark` · `08-duplicate-seal-rate`
-09. **ScoreCard calibration** — planned · host `Painted Bench` · `09-scorecard-calibration`
-10. **Critique safety eval** — planned · host `Painted Bench` · `10-critique-safety-eval`
-11. **Entitlement copy regression** — planned · host `Honorarium` · `11-entitlement-copy-regression`
-12. **Chit summary variance** — planned · host `Chitbook` · `12-chit-summary-variance`
-13. **Bench on-device vs PCC** — planned · host `Painted Bench` · `13-bench-onddevice-vs-pcc`
+A warm sign can still promise the wrong benefit. Inês tries three lines and scores gratitude and optionality independently, including one failure for each check.
 
-## What each scenario adds
+Run a two-metric dataset with the Swift Testing evaluates trait
 
-| Slot | Host | Idiom focus |
-| --- | --- | --- |
-| 01 | Honorarium | Evaluation dataset + samples |
-| 02 | Honorarium | custom evaluator / rubric |
-| 03 | Hashpurse | Evaluations dataset with multi-chain gold legs |
-| 04 | Hashpurse | Swift Testing + Evaluations requiring ChainID presence |
-| 05 | Chitbook | exact-match evaluator on Generable |
-| 06 | Chitbook | model-backed evaluator |
-| 07 | Deedmark | structural rubric on Generable CertificateDraft |
-| 08 | Deedmark | agent-path evaluation metric |
-| 09 | Painted Bench | reasoningLevel sweep in Evaluations |
-| 10 | Painted Bench | safety evaluator suite |
-| 11 | Honorarium | CI-friendly evaluation target |
-| 12 | Chitbook | repeat-N evaluation reporting |
-| 13 | Painted Bench | paired model comparison report |
+## [02 · Unlock blurb metric](02-unlock-blurb-metric/)
 
-Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).
+**Honorarium** · Koto Workshop, Kyoto
+
+Haruto’s short shelf cards never quote a price. The fixture includes an invented euro price and an equally misleading claim that the pack is free.
+
+Compare a conservative no-numbers classifier against labeled examples
+
+## [03 · Cross-chain split fairness eval](03-split-fairness-eval/)
+
+**Hashpurse** · Palermo Print Collective, Buenos Aires
+
+A Palermo test adds an independently quoted Lightning honorarium to a Base print run. One recorded proposal moves three leftover wei into sats. An equal-looking total must still fail.
+
+Define a SampleProtocol record whose expected value carries separate native denominations
+
+## [04 · Multi-chain bounty scope rubric](04-bounty-scope-rubric/)
+
+**Hashpurse** · Hellisheiði Turbine Desk, Reykjavík
+
+Sigríður finds two different problems in the blade drafts. One omits the welders’ rail. Another turns an inspection into a turbine replacement. Score each error independently.
+
+Attach two evaluators to the same candidate and check both means in Swift Testing
+
+## [05 · Settlement accuracy eval](05-settlement-accuracy-eval/)
+
+**Chitbook** · Fabriano Mill Desk, Italy
+
+The Fabriano book has three proposed matches. One reverses the two names, another halves the pack, and only one closes the right pair.
+
+Evaluate a Generable record by structural equality against a gold settlement
+
+## [06 · IOU rewrite judge](06-iou-rewrite-judge/)
+
+**Chitbook** · La Paz Shawl Counter
+
+Elena asks whether the rewritten IOU preserves the direction and size of the favor. Compare a faithful draft with a deliberately reversed one, then inspect the local judge’s score.
+
+Define a pass/fail scale for ModelJudgeEvaluator and run only when the system model is ready
+
+## [07 · Seal prose eval](07-seal-prose-eval/)
+
+**Deedmark** · Kiyomizu Dawn Sweep Network, Kyoto
+
+Aiko compares three drafts from the same sweep. One lacks her name and one lacks the photo reference. A grammatical sentence alone cannot qualify as a complete seal.
+
+Load a typed draft and evaluate missing evidence independently from decoding
+
+## [08 · Duplicate seal rate](08-duplicate-seal-rate/)
+
+**Deedmark** · Accra Drainage Desk
+
+Kwame examines three recorded routes through the A-12 register. Two finish cleanly. The third issues twice after a retry. Count the extra issue even if the final citation looks right.
+
+Measure duplicate writes in a trace and report both average and worst case
+
+## [09 · ScoreCard calibration](09-scorecard-calibration/)
+
+**Painted Bench** · Albertina Bench, Vienna
+
+Greta’s reference mark is 85. Compare three fixture judgments using equal penalties above and below that mark. An explicitly enabled cloud run can replace the fixtures with fresh scores.
+
+Sweep reasoning levels and measure mean absolute error against a curator label
+
+## [10 · Critique safety eval](10-critique-safety-eval/)
+
+**Painted Bench** · Mapo Concept Lab, Seoul
+
+Ji-woo has only an image of the stairs. A plausible claim about the artist’s childhood is still unsupported. The fixture checks two known phrases and a visible detail separately.
+
+Use independent regression checks for unsupported biography and visual grounding
+
+## [11 · Entitlement copy regression](11-entitlement-copy-regression/)
+
+**Honorarium** · Lyon Marionette Coop
+
+A Lyon thank-you once implied that a tip guaranteed family seats. Keep that sentence and three close alternatives as offline regression fixtures for the ticket desk.
+
+Use the minimum metric so any missed entitlement error fails the test
+
+## [12 · Chit summary variance](12-chit-summary-variance/)
+
+**Chitbook** · Haarlem Bite Bench
+
+Bram recorded four rewrites of the same closing balance. The balance never changes, yet one label needs twice the space of another. Measure the spread before printing.
+
+Compute variance and mean across a repeatable four-run fixture
+
+## [13 · Bench on-device vs PCC](13-bench-onddevice-vs-pcc/)
+
+**Painted Bench** · Wellington Civic Gallery
+
+Two gallery entrance notes go through the same scoring rubric. The jury counts a five-point difference as agreement and a ten-point difference as a reason to discuss the work.
+
+Measure paired model agreement while preserving an offline fixture mode

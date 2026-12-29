@@ -1,0 +1,252 @@
+{
+  "identifier": "E100AD7C",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1.00",
+      "familyShareable": false,
+      "internalID": "1600000001",
+      "localizations": [
+        {
+          "description": "Belém counter tip 1 at the local venue desk",
+          "displayName": "Belém counter tip 1",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "lisbon.belem.tip.jar.1",
+      "referenceName": "Belém counter tip 1",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "3.00",
+      "familyShareable": false,
+      "internalID": "1600000002",
+      "localizations": [
+        {
+          "description": "Belém counter tip 3 at the local venue desk",
+          "displayName": "Belém counter tip 3",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "lisbon.belem.tip.jar.3",
+      "referenceName": "Belém counter tip 3",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "5.00",
+      "familyShareable": false,
+      "internalID": "1600000003",
+      "localizations": [
+        {
+          "description": "Belém counter tip 5 at the local venue desk",
+          "displayName": "Belém counter tip 5",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "lisbon.belem.tip.jar.5",
+      "referenceName": "Belém counter tip 5",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "9.99",
+      "familyShareable": false,
+      "internalID": "1600000004",
+      "localizations": [
+        {
+          "description": "Christmas orders at the local venue desk",
+          "displayName": "Christmas orders",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "lisbon.belem.christmas-pack.2026",
+      "referenceName": "Christmas orders",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "9.00",
+      "familyShareable": false,
+      "internalID": "1600000005",
+      "localizations": [
+        {
+          "description": "Advanced fingering at the local venue desk",
+          "displayName": "Advanced fingering",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "kyoto.koto.fingering.advanced",
+      "referenceName": "Advanced fingering",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "10.00",
+      "familyShareable": false,
+      "internalID": "1600000006",
+      "localizations": [
+        {
+          "description": "Greda molds at the local venue desk",
+          "displayName": "Greda molds",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "oaxaca.clay.mold.greda-set",
+      "referenceName": "Greda molds",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "4.00",
+      "familyShareable": false,
+      "internalID": "1600000007",
+      "localizations": [
+        {
+          "description": "Backstage setlists at the local venue desk",
+          "displayName": "Backstage setlists",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "capetown.districtsix.setlist.backstage",
+      "referenceName": "Backstage setlists",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "5.00",
+      "familyShareable": false,
+      "internalID": "1600000008",
+      "localizations": [
+        {
+          "description": "Extra fiddle hour at the local venue desk",
+          "displayName": "Extra fiddle hour",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "tallinn.fiddle.extra-hour",
+      "referenceName": "Extra fiddle hour",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "7.50",
+      "familyShareable": false,
+      "internalID": "1600000009",
+      "localizations": [
+        {
+          "description": "Lofting hour at the local venue desk",
+          "displayName": "Lofting hour",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "bergen.boatwright.lofting-hour",
+      "referenceName": "Lofting hour",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "2.00",
+      "familyShareable": false,
+      "internalID": "1600000013",
+      "localizations": [
+        {
+          "description": "Support the second firing",
+          "displayName": "Kiln tip",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "oaxaca.clay.kiln.tip.2",
+      "referenceName": "Kiln tip",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_locale": "en_US",
+    "_storefront": "PRT",
+    "_failTransactionsEnabled": false,
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "97000010",
+      "localizations": [],
+      "name": "Family seats",
+      "subscriptions": [
+        {
+          "displayPrice": "7.99",
+          "familyShareable": true,
+          "internalID": "1600000010",
+          "localizations": [
+            {
+              "description": "Family seats at the local venue desk",
+              "displayName": "Family seats",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "lyon.marionette.family.monthly",
+          "referenceName": "Family seats",
+          "type": "RecurringSubscription",
+          "adHocOffers": [],
+          "codeOffers": [],
+          "groupNumber": 1,
+          "introductoryOffer": null,
+          "recurringSubscriptionPeriod": "P1M",
+          "subscriptionGroupID": "97000010"
+        }
+      ]
+    },
+    {
+      "id": "97000011",
+      "localizations": [],
+      "name": "Koto lessons",
+      "subscriptions": [
+        {
+          "displayPrice": "18.00",
+          "familyShareable": false,
+          "internalID": "1600000011",
+          "localizations": [
+            {
+              "description": "Koto lessons at the local venue desk",
+              "displayName": "Koto lessons",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "kyoto.koto.lesson.monthly",
+          "referenceName": "Koto lessons",
+          "type": "RecurringSubscription",
+          "adHocOffers": [],
+          "codeOffers": [],
+          "groupNumber": 1,
+          "introductoryOffer": null,
+          "recurringSubscriptionPeriod": "P1M",
+          "subscriptionGroupID": "97000011"
+        }
+      ]
+    },
+    {
+      "id": "97000012",
+      "localizations": [],
+      "name": "District Six membership",
+      "subscriptions": [
+        {
+          "displayPrice": "25.00",
+          "familyShareable": false,
+          "internalID": "1600000012",
+          "localizations": [
+            {
+              "description": "District Six membership at the local venue desk",
+              "displayName": "District Six membership",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "capetown.districtsix.member.yearly",
+          "referenceName": "District Six membership",
+          "type": "RecurringSubscription",
+          "adHocOffers": [],
+          "codeOffers": [],
+          "groupNumber": 1,
+          "introductoryOffer": null,
+          "recurringSubscriptionPeriod": "P1Y",
+          "subscriptionGroupID": "97000012"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

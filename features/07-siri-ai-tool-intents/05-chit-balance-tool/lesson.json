@@ -1,0 +1,30 @@
+{
+  "title": "Chit balance tool",
+  "source": "ChitBalanceTool.swift",
+  "steps": [
+    {
+      "label": "Make the sheet count available without opening a window",
+      "api": "@AppIntent(.tool)",
+      "regions": [
+        {
+          "name": "appintent-tool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give Siri the live integer for its answer",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "appintent-tool-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

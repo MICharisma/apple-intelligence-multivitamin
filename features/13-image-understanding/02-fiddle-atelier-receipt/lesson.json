@@ -1,0 +1,30 @@
+{
+  "title": "Fiddle atelier receipt scan",
+  "source": "FiddleAtelierReceipt.swift",
+  "steps": [
+    {
+      "label": "Keep the photographed entry distinct from the visitor’s note",
+      "api": "Attachment.label",
+      "regions": [
+        {
+          "name": "attachment-label-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Suggest only the catalog item, leaving the amount to the local store",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-label-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

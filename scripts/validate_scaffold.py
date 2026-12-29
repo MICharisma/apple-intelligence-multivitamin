@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Validate Xcode workspace / package scaffold shape (safe on Linux — no Apple SDK)."""
+"""Validate the Xcode workspace, shared schemes and bundled resources (safe on Linux — no Apple SDK)."""
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -82,13 +83,39 @@ def main() -> int:
         if ".iOS(.v27)" not in text or ".macOS(.v27)" not in text:
             errors.append(f"{manifest.relative_to(ROOT)}: need iOS/macOS v27 platforms")
 
-    # Ensure we have not bottled feature-01 example trees yet.
-    bottled = list(ROOT.glob("Packages/*Kit/Sources/*Kit/Examples/F0*"))
-    if bottled:
-        errors.append(
-            "Examples/FNN trees present — PR #2 must stay empty of bottled features: "
-            + ", ".join(str(p.relative_to(ROOT)) for p in bottled[:5])
-        )
+    entries = json.loads((ROOT / "multivitamin.json").read_text())["examples"]
+    skills = {ROOT / e["skill"] for e in entries if "skill" in e}
+    if len(skills) != 13 or skills != set(ROOT.glob("Apps/*/Skills.skillsbundle/Skills/*/SKILL.md")):
+        errors.append("expected 13 skills, one per chapter 08 lesson")
+    for path in skills:
+        if not path.exists() or not path.read_text().startswith(f"---\nname: {path.parent.name}\ndescription: "):
+            errors.append(f"{path.relative_to(ROOT)}: expected matching name and description")
+    for app in APPS:
+        project = ROOT / "Apps" / app / f"{app}.xcodeproj"
+        if not (project / "project.pbxproj").is_file():
+            continue
+        pbx = (project / "project.pbxproj").read_text()
+        for target in ("Skills.skillsbundle in Resources", f"{app}Kit in Frameworks", "LaunchTests.swift in Sources"):
+            if target not in pbx:
+                errors.append(f"{app} missing {target}")
+        scheme = project / "xcshareddata" / "xcschemes" / f"{app}.xcscheme"
+        if not scheme.is_file():
+            continue
+        xml = scheme.read_text()
+        for suffix in ("IntentTests", "Evaluations"):
+            if f"{app}{suffix}.xctest" not in xml:
+                errors.append(f"{app} scheme missing {suffix}")
+        if app == "Honorarium" and "Honorarium.storekit" not in xml:
+            errors.append("Honorarium requires a local StoreKit configuration")
+    config = json.loads((ROOT / "Apps/Honorarium/Honorarium.storekit").read_text())
+    products = config["products"] + [p for g in config["subscriptionGroups"] for p in g["subscriptions"]]
+    if (len(products) != 13 or len({p["productID"] for p in products}) != 13
+            or config["settings"]["_storefront"] != "PRT"):
+        errors.append("expected 13 unique products in the local Portuguese storefront")
+    jars = {p["productID"]: p["displayPrice"] for p in products
+            if p["type"] == "Consumable" and p["productID"].startswith("lisbon.belem.tip.jar.")}
+    if jars != {f"lisbon.belem.tip.jar.{n}": f"{n}.00" for n in (1, 3, 5)}:
+        errors.append("Belém needs separate one, three and five euro consumables")
 
     # Spot-check banned placeholders in Swift app/kit sources.
     for path in ROOT.glob("Apps/**/*.swift"):
@@ -97,13 +124,13 @@ def main() -> int:
             errors.append(f"{path.relative_to(ROOT)}: banned com.example")
 
     if errors:
-        print("Scaffold validation FAILED:")
+        print("Workspace validation FAILED:")
         for error in errors:
             print(f"  - {error}")
         return 1
 
     print(
-        f"Scaffold OK: workspace + {len(APPS)} apps + {len(SHARED)} shared "
+        f"Workspace OK: 13 products + 13 skills + {len(APPS)} apps + {len(SHARED)} shared "
         f"+ {len(KITS)} kits (Swift 6.4 / iOS 27 / macOS 27)"
     )
     return 0

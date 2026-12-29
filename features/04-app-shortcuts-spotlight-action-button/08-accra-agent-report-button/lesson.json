@@ -1,0 +1,44 @@
+{
+  "title": "Accra agent-report Action Button",
+  "source": "AccraAgentReportButton.swift",
+  "steps": [
+    {
+      "label": "Put a one-tap report review on the Action Button",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-08",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Allow an explicit report to override the suggested one",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-08",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pick only a report from the suggested evidence",
+      "api": "suggestedEntities()",
+      "regions": [
+        {
+          "name": "suggestedentities-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

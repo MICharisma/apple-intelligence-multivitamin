@@ -1,0 +1,30 @@
+{
+  "title": "Settlement accuracy eval",
+  "source": "SettlementAccuracyEval.swift",
+  "steps": [
+    {
+      "label": "Use direction and amount as fields of the same comparable value",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Fail a swapped pair even when the quantity is right",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

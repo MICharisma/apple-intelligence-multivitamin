@@ -1,0 +1,44 @@
+{
+  "title": "Belém tip-copy session",
+  "source": "BelemTipCopySession.swift",
+  "steps": [
+    {
+      "label": "Put the counter’s house style outside the editable request",
+      "api": "Instructions",
+      "regions": [
+        {
+          "name": "instructions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bind those rules to the on-device model",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructions-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Change the occasion without rewriting the policy",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-3",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

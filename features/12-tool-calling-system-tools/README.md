@@ -2,42 +2,108 @@
 
 Tool protocol, custom tools, and system Vision / Spotlight tools.
 
-Status: **0 of 13 bottled** (catalog spec only).
+[All chapters](../../CATALOG.md)
 
-Official direction: Apple Intelligence / App Intents / Foundation Models docs for iOS 27 & macOS 27 (Siri AI Developer Preview notes apply to 27.3+ APIs).
+## [01 · Entitlement lookup tool](01-entitlement-lookup-tool/)
 
-## Examples (0 of 13 bottled)
+**Honorarium** · District Six Listening Room, Cape Town
 
-01. **Entitlement lookup tool** — planned · host `Honorarium` · `01-entitlement-lookup-tool`
-02. **Product catalog tool** — planned · host `Honorarium` · `02-product-catalog-tool`
-03. **Per-chain wallet balance tool** — planned · host `Hashpurse` · `03-wallet-balance-tool`
-04. **Spotlight bounty-by-chain search** — planned · host `Hashpurse` · `04-spotlight-bounty-search`
-05. **Chit find tool** — planned · host `Chitbook` · `05-chit-find-tool`
-06. **Settlement apply tool** — planned · host `Chitbook` · `06-settlement-apply-tool`
-07. **Vision evidence tool** — planned · host `Deedmark` · `07-vision-evidence-tool`
-08. **Spotlight certificate tool** — planned · host `Deedmark` · `08-spotlight-certificate-tool`
-09. **Vision work bench tool** — planned · host `Painted Bench` · `09-vision-work-bench-tool`
-10. **Rubric fetch tool** — planned · host `Painted Bench` · `10-rubric-fetch-tool`
-11. **Tip jar tool parallel calls** — planned · host `Honorarium` · `11-tip-jar-tool-parallel`
-12. **IOU Spotlight hybrid** — planned · host `Chitbook` · `12-iou-spotlight-hybrid`
-13. **Per-chain escrow status tool** — planned · host `Hashpurse` · `13-escrow-status-tool`
+Before the late set, the host checks a guest’s backstage pass. Run this before and after unlocking the local setlist to see how the same question changes.
 
-## What each scenario adds
+Look up a verified entitlement inside Tool.call, with no purchase method
 
-| Slot | Host | Idiom focus |
-| --- | --- | --- |
-| 01 | Honorarium | struct EntitlementLookup: Tool |
-| 02 | Honorarium | Tool arguments @Generable |
-| 03 | Hashpurse | Tool.call returning Generable [ChainBalance] |
-| 04 | Hashpurse | Spotlight tool query including chain noun |
-| 05 | Chitbook | Tool with string argument |
-| 06 | Chitbook | mutating tool with confirmation elsewhere |
-| 07 | Deedmark | system Vision tool enabled on session |
-| 08 | Deedmark | Spotlight + custom revoke tool together |
-| 09 | Painted Bench | Vision tool + custom RubricTool |
-| 10 | Painted Bench | Tool name/description tuned for model selection |
-| 11 | Honorarium | multiple tools; model may call more than one |
-| 12 | Chitbook | system + app tools in one session |
-| 13 | Hashpurse | Tool returning Generable status + ChainID |
+## [02 · Product catalog tool](02-product-catalog-tool/)
 
-Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).
+**Honorarium** · Oaxaca Clay Guild shopfront
+
+The potters have two offerings on the counter. A visitor who needs molds should see the Greda set, even though the kiln tip lives on the same shelf.
+
+Generate a city argument and compactMap the matching unlocks
+
+## [03 · Per-chain wallet balance tool](03-wallet-balance-tool/)
+
+**Hashpurse** · Wellington Ferry Co-op
+
+Aroha checks the Base pool, the crew’s Lightning allocation and the Bitcoin reserve before the ferry departs. Adding the three figures would produce a meaningless total.
+
+Build an array of Generable rows from simulated ChainID and Int64 pairs
+
+## [04 · Spotlight bounty-by-chain search](04-spotlight-bounty-search/)
+
+**Hashpurse** · Tallinn Open Firmware Desk
+
+Liis is comparing the Tallinn patch with earlier mixed payouts. Index the panel brief in F05E03, then look it up by the chain in its description.
+
+Configure SpotlightSearchTool with a bounded Core Spotlight source
+
+## [05 · Chit find tool](05-chit-find-tool/)
+
+**Chitbook** · Fabriano Mill Desk, Italy
+
+Chiara thinks the morning crew still owes her sheets. Issue the credit in F01E05 and repeat this search to compare the empty book with a live entry.
+
+Read a MainActor ledger inside a concurrent tool using a generated name
+
+## [06 · Settlement apply tool](06-settlement-apply-tool/)
+
+**Chitbook** · Champagnole Spruce Yard
+
+Luc returned all four boards. Allow one match between the delivery of four and the return of four in a fresh sample ledger. The workshop book stays untouched.
+
+Approve a pair outside the model, then give its tool only those two ledger IDs
+
+## [07 · Vision evidence tool](07-vision-evidence-tool/)
+
+**Deedmark** · Kiyomizu Dawn Sweep Network, Kyoto
+
+Aiko photographed the path beside the paper checklist. The seal desk can read the sign and describe the stones. A witness must still identify who swept them.
+
+Combine a labeled image with Vision’s OCRTool in a PromptBuilder
+
+## [08 · Spotlight certificate tool](08-spotlight-certificate-tool/)
+
+**Deedmark** · Georgian National Museum Works on Paper, Tbilisi
+
+A visiting Tbilisi registrar is checking Kiyomizu’s filing system. List the path seal in F05E07, look for a second filing and leave the decision with the registrar.
+
+Pair Spotlight with a read-only revocation preview that checks the live register
+
+## [09 · Vision work bench tool](09-vision-work-bench-tool/)
+
+**Painted Bench** · Albertina Bench, Vienna
+
+The fourth impression arrived with a handwritten inventory tag. Photograph ALB-441 beside the print and let the bench match the tag against its register before suggesting a rubric.
+
+Ask Vision for a label before passing its text to a custom Tool
+
+## [10 · Rubric fetch tool](10-rubric-fetch-tool/)
+
+**Painted Bench** · Lyon Design Coop
+
+The Lyon crew needs a rubric before anyone scores the wrist. Try the same question with a gallery entrance to see the criteria change with the brief.
+
+Give a tool a precise name and description, then return the chosen medium’s axes
+
+## [11 · Tip jar tool parallel calls](11-tip-jar-tool-parallel/)
+
+**Honorarium** · Bergen Boatwright Shed
+
+A volunteer in Bergen is also on the District Six guest list. The two checks can happen together. A plus sign shows which calls really appeared in one batch.
+
+Inspect the transcript for grouped tool calls without assuming execution order
+
+## [12 · IOU Spotlight hybrid](12-iou-spotlight-hybrid/)
+
+**Chitbook** · La Paz Shawl Counter
+
+Elena is borrowing Fabriano’s shorthand for her La Paz counter. Index a mill slip in F05E05, then turn its signed count into a caption without calling sheets shawls.
+
+Find an indexed amount, then translate its sign with a second tool
+
+## [13 · Per-chain escrow status tool](13-escrow-status-tool/)
+
+**Hashpurse** · Chiang Mai Loom Lab
+
+Siriwan checks the loom before work, after release and again after 32 slots. The sample desk can distinguish a held amount from a settled payout.
+
+Return a Generable snapshot from the simulator’s actual escrow state

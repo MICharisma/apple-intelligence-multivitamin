@@ -1,0 +1,44 @@
+{
+  "title": "Bounty evidence multi-chain agent",
+  "source": "BountyEvidenceAgent.swift",
+  "steps": [
+    {
+      "label": "Inspect the photo locally, with Vision available to read the tag",
+      "api": "OCRTool",
+      "regions": [
+        {
+          "name": "ocrtool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Show the exact text before allowing it to leave the device",
+      "api": "LessonInput.confirm",
+      "regions": [
+        {
+          "name": "lessoninput-confirm-2",
+          "role": "primary"
+        },
+        {
+          "name": "ocrtool-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use a clean history so the original image cannot travel with the text",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-3",
+          "role": "primary"
+        },
+        {
+          "name": "lessoninput-confirm-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

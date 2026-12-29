@@ -1,0 +1,30 @@
+{
+  "title": "La Paz IOU rewrite",
+  "source": "LaPazIouRewrite.swift",
+  "steps": [
+    {
+      "label": "Show the first pass while the shorter version is being drafted",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Refer to the same favor without copying the first prompt again",
+      "api": "Transcript",
+      "regions": [
+        {
+          "name": "transcript-2",
+          "role": "primary"
+        },
+        {
+          "name": "respond-to-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

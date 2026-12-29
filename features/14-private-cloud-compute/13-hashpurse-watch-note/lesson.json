@@ -1,0 +1,30 @@
+{
+  "title": "Hashpurse watchOS multi-chain note",
+  "source": "HashpurseWatchNote.swift",
+  "steps": [
+    {
+      "label": "Keep this helper portable to a Watch client without importing the desk UI",
+      "api": "PrivateCloudComputeLanguageModel",
+      "regions": [
+        {
+          "name": "privatecloudcomputelanguagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Set a small response budget for a glanceable summary",
+      "api": "GenerationOptions",
+      "regions": [
+        {
+          "name": "generationoptions-2",
+          "role": "primary"
+        },
+        {
+          "name": "privatecloudcomputelanguagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

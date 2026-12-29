@@ -1,4 +1,3 @@
-# HonorariumKit Examples
+# HonorariumKit examples
 
-Bottled Multivitamin scenarios land here as `FNN/Eaton…/` folders matching
-`multivitamin.json` `kitPath` values. PR #2 leaves this tree empty on purpose.
+Follow the feature and example numbers from [the catalog](../../../../../CATALOG.md). Each lesson uses the same desk as its host app.

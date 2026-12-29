@@ -1,0 +1,30 @@
+{
+  "title": "Bergen tip thanks",
+  "source": "BergenTipThanks.swift",
+  "steps": [
+    {
+      "label": "Specify a concrete image and a short word limit in ordinary language",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Return just the finished line",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-2",
+          "role": "primary"
+        },
+        {
+          "name": "prompt-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

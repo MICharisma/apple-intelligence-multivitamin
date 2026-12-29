@@ -1,0 +1,44 @@
+{
+  "title": "Certificate intent test",
+  "source": "CertificateIntentTest.swift",
+  "steps": [
+    {
+      "label": "Address the stone-path fixture without importing DeedmarkKit",
+      "api": "makeReference",
+      "regions": [
+        {
+          "name": "makereference-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the citation draft returned from the app",
+      "api": "AnyTransientAppEntity",
+      "regions": [
+        {
+          "name": "anytransientappentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "makereference-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Prove a draft did not accidentally mint an award",
+      "api": "suggestedEntities()",
+      "regions": [
+        {
+          "name": "suggestedentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "anytransientappentity-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

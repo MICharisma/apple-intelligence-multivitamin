@@ -1,0 +1,44 @@
+{
+  "title": "Tip intent by name",
+  "source": "TipIntentByName.swift",
+  "steps": [
+    {
+      "label": "Look up the installed intent without importing HonorariumKit",
+      "api": "IntentDefinitions",
+      "regions": [
+        {
+          "name": "intentdefinitions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Supply an unsupported price so no purchase sheet can open",
+      "api": "makeIntent",
+      "regions": [
+        {
+          "name": "makeintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdefinitions-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require rejection from the running app before any checkout",
+      "api": "run()",
+      "regions": [
+        {
+          "name": "run-3",
+          "role": "primary"
+        },
+        {
+          "name": "makeintent-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

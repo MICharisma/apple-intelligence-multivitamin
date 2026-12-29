@@ -1,0 +1,30 @@
+{
+  "title": "Chitbook mock model",
+  "source": "ChitbookMockModel.swift",
+  "steps": [
+    {
+      "label": "Make the signed quantity part of the executor configuration",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Deliver a deterministic fragment using the same response channel as a real model",
+      "api": "LanguageModelExecutor",
+      "regions": [
+        {
+          "name": "languagemodelexecutor-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Partner off by default",
+  "source": "PartnerOffDefault.swift",
+  "steps": [
+    {
+      "label": "Start with partner copy switched off",
+      "api": "@Property",
+      "regions": [
+        {
+          "name": "property-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Do not even construct an adapter for the default choice",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-2",
+          "role": "primary"
+        },
+        {
+          "name": "property-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

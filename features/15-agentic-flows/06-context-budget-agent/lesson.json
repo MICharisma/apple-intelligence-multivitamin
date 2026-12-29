@@ -1,0 +1,30 @@
+{
+  "title": "Context budget agent",
+  "source": "ContextBudgetAgent.swift",
+  "steps": [
+    {
+      "label": "Measure the proposed history with the active tokenizer",
+      "api": "tokenCount(for:)",
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reserve reply room and replace long histories with a deterministic summary",
+      "api": "contextSize",
+      "regions": [
+        {
+          "name": "contextsize-2",
+          "role": "primary"
+        },
+        {
+          "name": "tokencount-for-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Critique safety eval",
+  "source": "CritiqueSafetyEval.swift",
+  "steps": [
+    {
+      "label": "Catch two known biographical claims unsupported by the panel",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Grade a visible detail independently from the invented claim",
+      "api": "Evaluator",
+      "regions": [
+        {
+          "name": "evaluator-2",
+          "role": "primary"
+        },
+        {
+          "name": "evaluator-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

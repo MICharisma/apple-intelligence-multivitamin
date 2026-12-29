@@ -1,0 +1,30 @@
+{
+  "title": "Multi-chain payout memo generable",
+  "source": "PayoutMemoGenerable.swift",
+  "steps": [
+    {
+      "label": "Restrict a proposed destination to a known rail",
+      "api": "@AppEntity(.generable)",
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Derive fees and depth from the simulator instead of generated prose",
+      "api": "AppEnum",
+      "regions": [
+        {
+          "name": "appenum-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

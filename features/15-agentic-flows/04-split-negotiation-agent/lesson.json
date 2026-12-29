@@ -1,0 +1,30 @@
+{
+  "title": "Cross-chain split negotiation agent",
+  "source": "SplitNegotiationAgent.swift",
+  "steps": [
+    {
+      "label": "Begin in the routing phase",
+      "api": "@SessionState",
+      "regions": [
+        {
+          "name": "sessionstate-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Hand the second question to the fee specialist",
+      "api": "onResponse",
+      "regions": [
+        {
+          "name": "onresponse-2",
+          "role": "primary"
+        },
+        {
+          "name": "sessionstate-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

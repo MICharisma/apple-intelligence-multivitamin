@@ -1,0 +1,30 @@
+{
+  "title": "Multi-chain bounty brief instructions",
+  "source": "BountyBriefInstructions.swift",
+  "steps": [
+    {
+      "label": "Compose stable safety language and the current routes in one builder",
+      "api": "InstructionsBuilder",
+      "regions": [
+        {
+          "name": "instructionsbuilder-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check for the simulation label and every chain before showing the draft",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructionsbuilder-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

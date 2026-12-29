@@ -1,0 +1,44 @@
+{
+  "title": "Tbilisi counterparty string query",
+  "source": "TbilisiCounterpartyString.swift",
+  "steps": [
+    {
+      "label": "Take a name or the name of a desk",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Transliterate a Georgian place name before folding accents",
+      "api": "applyingTransform",
+      "regions": [
+        {
+          "name": "applyingtransform-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Preserve the original spelling in every returned entity",
+      "api": "compactMap",
+      "regions": [
+        {
+          "name": "compactmap-3",
+          "role": "primary"
+        },
+        {
+          "name": "applyingtransform-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

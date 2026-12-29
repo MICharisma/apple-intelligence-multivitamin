@@ -1,0 +1,30 @@
+{
+  "title": "Guild shelf photo unlock",
+  "source": "GuildShelfPhotoUnlock.swift",
+  "steps": [
+    {
+      "label": "Require an on-device model with vision before reading the shelf",
+      "api": "LanguageModelCapabilities",
+      "regions": [
+        {
+          "name": "languagemodelcapabilities-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Supply a single oriented photo as a prompt component",
+      "api": "Attachment",
+      "regions": [
+        {
+          "name": "attachment-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelcapabilities-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

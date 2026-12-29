@@ -1,0 +1,44 @@
+{
+  "title": "Tip receipt @Generable",
+  "source": "ReceiptGenerable.swift",
+  "steps": [
+    {
+      "label": "Separate a draft receipt from the StoreKit transaction",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Limit the draft to the price range displayed at the counter",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Request a typed draft rather than parsing prose",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-3",
+          "role": "primary"
+        },
+        {
+          "name": "guide-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

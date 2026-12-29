@@ -1,0 +1,44 @@
+{
+  "title": "Settlement proposal",
+  "source": "SettlementProposal.swift",
+  "steps": [
+    {
+      "label": "Confine proposed references to two existing slips",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bound the absolute quantity without allowing a signed debt",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Verify direction, identity and amount before showing a proposal",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-3",
+          "role": "primary"
+        },
+        {
+          "name": "guide-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

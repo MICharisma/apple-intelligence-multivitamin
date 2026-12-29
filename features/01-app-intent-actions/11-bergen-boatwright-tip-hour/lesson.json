@@ -1,0 +1,44 @@
+{
+  "title": "Bergen boatwright tip-hour",
+  "source": "BergenBoatwrightTipHour.swift",
+  "steps": [
+    {
+      "label": "Keep the time slip inside one billable hour",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the unit when converting the slip",
+      "api": "Measurement",
+      "regions": [
+        {
+          "name": "measurement-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show the actual work time and the fixed tip together",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "measurement-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

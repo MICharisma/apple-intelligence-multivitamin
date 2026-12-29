@@ -1,0 +1,30 @@
+{
+  "title": "Wellington chain-address index",
+  "source": "WellingtonWalletIndex.swift",
+  "steps": [
+    {
+      "label": "Start empty instead of inheriting the wallet’s entire display",
+      "api": "CSSearchableItemAttributeSet",
+      "regions": [
+        {
+          "name": "cssearchableitemattributeset-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reduce the addresses to distinct family names",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "cssearchableitemattributeset-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

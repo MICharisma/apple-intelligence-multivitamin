@@ -1,43 +1,109 @@
 # Model abstraction layer and partner model integrations
 
-LanguageModel protocol, partner models, Core ML / MLX-style backends.
+Use LanguageModel with local sessions, recorded partner responses and optional Core AI and MLX adapters.
 
-Status: **0 of 13 bottled** (catalog spec only).
+[All chapters](../../CATALOG.md)
 
-Official direction: Apple Intelligence / App Intents / Foundation Models docs for iOS 27 & macOS 27 (Siri AI Developer Preview notes apply to 27.3+ APIs).
+## [01 · LanguageModel protocol tip desk](01-language-model-protocol-tip/)
 
-## Examples (0 of 13 bottled)
+**Honorarium** · Pastelaria Belém, Lisbon
 
-01. **LanguageModel protocol tip desk** — planned · host `Honorarium` · `01-language-model-protocol-tip`
-02. **StoreKit partner reroute** — planned · host `Honorarium` · `02-storekit-partner-reroute`
-03. **MLX multi-chain bounty memo** — planned · host `Hashpurse` · `03-mlx-bounty-local`
-04. **CoreAI cross-chain split helper** — planned · host `Hashpurse` · `04-coreai-split-helper`
-05. **Chit protocol swap** — planned · host `Chitbook` · `05-chit-protocol-swap`
-06. **Partner off by default** — planned · host `Chitbook` · `06-partner-off-default`
-07. **Deedmark protocol draft** — planned · host `Deedmark` · `07-deedmark-protocol-draft`
-08. **Partner evidence summarizer** — planned · host `Deedmark` · `08-partner-evidence-summarizer`
-09. **Bench backend matrix** — planned · host `Painted Bench` · `09-bench-backend-matrix`
-10. **Partner rubric fine-tune note** — planned · host `Painted Bench` · `10-partner-rubric-finetune-note`
-11. **Honorarium model registry** — planned · host `Honorarium` · `11-honorarium-registry`
-12. **Chitbook mock model** — planned · host `Chitbook` · `12-chitbook-mock-model`
-13. **Hashpurse partner fee-tone adapter** — planned · host `Hashpurse` · `13-hashpurse-remote-partner`
+Inês wants every sign at the Belém counter to have the same tone. A session factory keeps the rules in one place even when the kitchen changes its writing model.
 
-## What each scenario adds
+Pass a concrete LanguageModel into a generic factory
 
-| Slot | Host | Idiom focus |
-| --- | --- | --- |
-| 01 | Honorarium | generic SessionFactory<M: LanguageModel> |
-| 02 | Honorarium | adapter boundary documentation + code |
-| 03 | Hashpurse | MLXLanguageModel generating multi-chain ChainMemo |
-| 04 | Hashpurse | CoreAILanguageModel → Generable SplitPlan |
-| 05 | Chitbook | dependency-injected LanguageModel |
-| 06 | Chitbook | flag-gated model registry |
-| 07 | Deedmark | any LanguageModel vs generic |
-| 08 | Deedmark | two-model pipeline with trust boundary |
-| 09 | Painted Bench | ModelBackend enum → LanguageModel |
-| 10 | Painted Bench | adapter returning same @Generable types |
-| 11 | Honorarium | actor ModelRegistry: Sendable |
-| 12 | Chitbook | fake LanguageModel for previews/tests |
-| 13 | Hashpurse | URLSession LanguageModel conformer, simulated chains only |
+## [02 · StoreKit partner reroute](02-storekit-partner-reroute/)
 
-Scenario folders and kit leaves are created when bottling begins. See [ARCHITECTURE.md](../../ARCHITECTURE.md).
+**Honorarium** · Tallinn Fiddle Atelier
+
+The Tallinn teacher wants help with a thank-you, while the shop still owns checkout. A recorded partner response lets both paths run offline without a purchase.
+
+Switch on the job before constructing a model session
+
+## [03 · MLX multi-chain bounty memo](03-mlx-bounty-local/)
+
+**Hashpurse** · Bergen Dockside Hack Night
+
+At Bergen hack night a borrowed Mac needs an offline note about the Wellington route. Use the bundled MLX adapter when installed and verify both rail names against the fixture.
+
+Choose an installed MLXLanguageModel through an asynchronous loader and generate a ChainMemo
+
+## [04 · CoreAI cross-chain split helper](04-coreai-split-helper/)
+
+**Hashpurse** · Mapo Webtoon Bench, Seoul
+
+The Mapo crew estimates the share of work spent cleaning one panel. The selected backend proposes a ratio, while the desk checks the route and computes the rest. No payout changes.
+
+Gate a structured Core AI response on guided generation support
+
+## [05 · Chit protocol swap](05-chit-protocol-swap/)
+
+**Chitbook** · Fabriano Mill Desk, Italy
+
+Chiara wants the same receipt on two desks. Type cloud to send only the signed sample balance to Private Cloud Compute. Any other choice uses the device.
+
+Inject the selected backend into one settlement function
+
+## [06 · Partner off by default](06-partner-off-default/)
+
+**Chitbook** · Haarlem Bite Bench
+
+The Haarlem bench starts with outside copy disabled. Type enable to see how the workshop flag would admit a partner, using a recorded local answer.
+
+Resolve an optional LanguageModel from an explicit feature flag
+
+## [07 · Deedmark protocol draft](07-deedmark-protocol-draft/)
+
+**Deedmark** · Lyon Marionette Coop
+
+Émile wants to compare a recorded citation with a fresh reading of the same repair thread. Try replay, then local. Neither draft enters the register.
+
+Open an existential at a generic function boundary under Swift 6
+
+## [08 · Partner evidence summarizer](08-partner-evidence-summarizer/)
+
+**Deedmark** · Georgian National Museum Works on Paper, Tbilisi
+
+The Tbilisi museum publishes a brief report but keeps the witness register in the workshop. Compare a recorded partner summary with the public facts before drafting a citation.
+
+Pass a minimal public digest between two isolated sessions
+
+## [09 · Bench backend matrix](09-bench-backend-matrix/)
+
+**Painted Bench** · Albertina Bench, Vienna
+
+The Vienna conservator reads the same plate note through four possible backends. This comparison includes one cloud request. Each row names the model or explains why it could not run.
+
+Load backends from a CaseIterable enum and report failures per row
+
+## [10 · Partner rubric fine-tune note](10-partner-rubric-finetune-note/)
+
+**Painted Bench** · Lyon Design Coop
+
+The Lyon design group wants to try a specialist critic without changing its score sheet. Replay a known response through a real model session to check the typed contract.
+
+Inject a recorded structured response into the same Generable pipeline
+
+## [11 · Honorarium model registry](11-honorarium-registry/)
+
+**Honorarium** · District Six Listening Room, Cape Town
+
+The District Six host can ask for a fresh welcome or enter “rehearsal” for the line already approved by the band. If the model declines, the choice stays with the host.
+
+Resolve an existential model inside an actor and pass it safely to the caller
+
+## [12 · Chitbook mock model](12-chitbook-mock-model/)
+
+**Chitbook** · Champagnole Spruce Yard
+
+Luc’s tally label should fit one line even on a machine with no model assets. The preview executor sends a fixed response through the framework’s real channel.
+
+Conform to LanguageModel and LanguageModelExecutor with a deterministic integer configuration
+
+## [13 · Hashpurse partner fee-tone adapter](13-hashpurse-remote-partner/)
+
+**Hashpurse** · Tallinn Open Firmware Desk
+
+Liis needs a courteous review note for the Tallinn patch. A local URLProtocol supplies the recorded reply. The partner can offer wording, while the simulator keeps the route and the release decision.
+
+Conform a URLSession adapter to LanguageModel and intercept its requests per session

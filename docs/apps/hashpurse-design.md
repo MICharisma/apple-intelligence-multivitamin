@@ -1,5 +1,7 @@
 # Hashpurse design
 
+Original product brief. See the [working simulator](../../Packages/HashpurseKit/Sources/HashpurseKit/Simulation/Purse.swift) and [chain and bounty fixtures](../../Packages/HashpurseKit/Sources/HashpurseKit/Domain/Chain.swift) for the current implementation behind the 48 lessons. Proposed interfaces below describe the wider product design.
+
 Design for the **Hashpurse** mega-app (`hashpurse`): a simulated, local-only multi-chain payout desk. This document plans the product, the `HashpurseKit` domain spine, and how all **48** catalog examples sit on that spine. See the [fixture choices](#local-fixture-choices) for the simulator defaults.
 
 Sources of truth for IDs, settings, and idioms: [APPS.md](../../APPS.md#2-hashpurse), [ARCHITECTURE.md](../../ARCHITECTURE.md#hashpurse-multi-chain-simulated), [CATALOG.md](../../CATALOG.md), `multivitamin.json`. Host distribution in the catalog is 48 Hashpurse examples across features 01–18. Peer bridges that Hashpurse consumes but does not host (`07-deedmark-to-hashpurse-seal` in Deedmark, `12-iou-bridge-agent` in Chitbook) stay in those kits.

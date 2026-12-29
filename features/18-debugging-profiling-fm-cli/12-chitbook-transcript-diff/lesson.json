@@ -1,0 +1,30 @@
+{
+  "title": "Chitbook transcript diff",
+  "source": "ChitbookTranscriptDiff.swift",
+  "steps": [
+    {
+      "label": "Compare visible answers while ignoring session identifiers and prompts",
+      "api": "Transcript",
+      "regions": [
+        {
+          "name": "transcript-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Isolate the changed quantity in a reproducible pair of transcripts",
+      "api": "CollectionDifference",
+      "regions": [
+        {
+          "name": "collectiondifference-2",
+          "role": "primary"
+        },
+        {
+          "name": "transcript-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

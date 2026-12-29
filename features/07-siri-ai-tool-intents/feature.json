@@ -4,12 +4,20 @@
   "summary": "@AppIntent(.tool), visibility, @AppEntity(.generable), TransientAppEntity.",
   "covers": [
     "@AppIntent(.tool)",
-    "visibility: .internal",
-    "@AppEntity(.generable)",
+    "IntentDescription",
+    "requestConfirmation",
+    "visibility",
     "TransientAppEntity",
-    "ToolIntent metadata"
+    "@Parameter",
+    "AppEntity",
+    "ReturnsValue",
+    "@AppEntity(.generable)",
+    "IntentModes",
+    "@Property",
+    "isDiscoverable",
+    "AppEnum"
   ],
-  "built": 0,
+  "built": 13,
   "total": 13,
   "examples": [
     {
@@ -17,91 +25,153 @@
       "id": "01-belem-tip-tool",
       "title": "Belém tip as tool",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Pastelaria Belém, Lisbon",
+      "scenario": "Inês asks Siri to thank the pastry crew. The words Christmas and Belém could also describe her order pack, so the tool explains which purchase it can make.",
+      "idiom": "Use a focused IntentDescription on a foreground Siri tool",
+      "status": "bottled",
+      "mode": "preview",
+      "field": "Whole euros",
+      "initial": "3"
     },
     {
       "slot": 2,
       "id": "02-kyoto-entitlement-internal",
       "title": "Kyoto entitlement internal tool",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Koto Workshop, Kyoto",
+      "scenario": "Before Haruto opens a lesson, Siri needs to know whether he has access. The shop can answer yes or no while keeping its internal product key out of the conversation.",
+      "idiom": "Use .internal on the lookup property of a transient tool result",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 3,
       "id": "03-turbine-release-tool",
       "title": "Turbine multi-leg release tool",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Hellisheiði Turbine Desk, Reykjavík",
+      "scenario": "The Base hold is posted. Sigríður asks for release to the Ethereum inspector and both Solana welders. The tool must reject a second copy of one welder in place of the other.",
+      "idiom": "Validate an array of chain-scoped entity parameters before a tool releases escrow",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 4,
       "id": "04-split-preview-transient",
       "title": "Cross-chain split preview transient",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Mapo Webtoon Bench, Seoul",
+      "scenario": "Ji-woo asks what the three cleanup legs would cost before committing to them. The answer should disappear with the conversation and leave the simulator untouched.",
+      "idiom": "Return a TransientAppEntity containing three split-leg entities",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 5,
       "id": "05-chit-balance-tool",
       "title": "Chit balance tool",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Fabriano Mill Desk, Italy",
+      "scenario": "Chiara’s hands are wet. She wants the current sheet count spoken to her without another shift posting to the ledger.",
+      "idiom": "A background tool returns an Int and leaves the book unchanged",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 6,
       "id": "06-iou-draft-generable-entity",
       "title": "IOU draft generable entity",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Vera District Print Room, Tbilisi",
+      "scenario": "Nino starts with one overtime hour, then remembers a second proof. Siri can revise the draft and read it back to her before a single mark enters the book.",
+      "idiom": "A generable transient entity separates draft refinement from posting",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Hours",
+      "initial": "2"
     },
     {
       "slot": 7,
       "id": "07-dawn-seal-tool",
       "title": "Dawn seal tool",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Kiyomizu Dawn Sweep Network, Kyoto",
+      "scenario": "Aiko has the photograph open. When she says “seal this”, the tool brings her checklist to the foreground and waits for her confirmation.",
+      "idiom": "A foreground tool consumes the visible EvidenceEntity and asks before sealing",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 8,
       "id": "08-draft-certificate-transient",
       "title": "Draft certificate transient",
       "megaApp": "deedmark",
-      "status": "planned"
+      "setting": "Georgian National Museum Works on Paper, Tbilisi",
+      "scenario": "Camille needs to show the puppet repair wording to Émile. Only after he reads it should the second tool place a certificate in the register.",
+      "idiom": "A transient draft passes between a nonmutating tool and a confirmed commit tool",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 9,
       "id": "09-start-bench-critique-tool",
       "title": "Start bench critique tool",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Albertina Bench, Vienna",
+      "scenario": "Greta has just found the fourth impression in Spotlight. Starting a critique should bring up line, burr and plate tone. Try a panel instead to see the rubric change.",
+      "idiom": "A richly described entity parameter connects a Spotlight result to a critique tool",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Accession",
+      "initial": "ALB-441"
     },
     {
       "slot": 10,
       "id": "10-score-partial-generable-entity",
       "title": "Score partial generable entity",
       "megaApp": "painted-bench",
-      "status": "planned"
+      "setting": "Mapo Concept Lab, Seoul",
+      "scenario": "Min-jun is still deciding the pacing mark. The other two marks and his note can stay in the conversation while he hears a provisional score.",
+      "idiom": "Nested generable entities model the marks and the observation separately",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Pacing",
+      "initial": "94"
     },
     {
       "slot": 11,
       "id": "11-restore-purchases-internal",
       "title": "Restore purchases internal",
       "megaApp": "honorarium",
-      "status": "planned"
+      "setting": "Tallinn Fiddle Atelier",
+      "scenario": "Liis asks why a fiddle tip did not reappear after a restore. The wallet can refresh and report how many seats are active without offering to purchase anything.",
+      "idiom": "Keep a restore helper out of discovery and mark its source property internal",
+      "status": "bottled",
+      "mode": "sample"
     },
     {
       "slot": 12,
       "id": "12-settle-pair-tool",
       "title": "Settle pair tool",
       "megaApp": "chitbook",
-      "status": "planned"
+      "setting": "Lucanas Shearing Nail, Peru",
+      "scenario": "Marisol points to the two cards she already has open. If a neighbor closes one during the confirmation, the desk must catch the change when it finally settles them.",
+      "idiom": "Two ChitEntity parameters are rechecked at commit time",
+      "status": "bottled",
+      "mode": "preview"
     },
     {
       "slot": 13,
       "id": "13-payout-memo-generable",
       "title": "Multi-chain payout memo generable",
       "megaApp": "hashpurse",
-      "status": "planned"
+      "setting": "Bergen Dockside Hack Night",
+      "scenario": "A Bergen tool lender needs a note for the next simulated leg. Siri supplies the reason while the purse supplies the fee and the confirmation rule.",
+      "idiom": "A generable ChainID field selects the deterministic quote used by a memo tool",
+      "status": "bottled",
+      "mode": "sample",
+      "field": "Purpose",
+      "initial": "Return the dockside torque wrench"
     }
   ]
 }

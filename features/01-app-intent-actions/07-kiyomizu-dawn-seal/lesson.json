@@ -1,0 +1,44 @@
+{
+  "title": "Kiyomizu dawn seal",
+  "source": "KiyomizuDawnSeal.swift",
+  "steps": [
+    {
+      "label": "Choose the photograph from the evidence drawer",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Promise a certificate and a sentence",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pass the seal on while speaking the witness’s name",
+      "api": ".result(value:dialog:)",
+      "regions": [
+        {
+          "name": "result-value-dialog-3",
+          "role": "primary"
+        },
+        {
+          "name": "returnsvalue-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

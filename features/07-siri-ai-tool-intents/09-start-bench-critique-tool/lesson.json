@@ -1,0 +1,30 @@
+{
+  "title": "Start bench critique tool",
+  "source": "StartBenchCritiqueTool.swift",
+  "steps": [
+    {
+      "label": "Tell Siri which saved object the curator means",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Select a rubric from the actual work",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

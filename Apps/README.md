@@ -16,5 +16,6 @@ Open the root workspace:
 open AppleIntelligenceMultivitamin.xcworkspace
 ```
 
-Each app is a thin SwiftUI shell that imports its `*Kit`, `MultivitaminCatalog`,
-and `MultivitaminSupport`. Example bottling belongs in the kits, not here.
+The SwiftUI entry point imports its own kit, registers App Shortcuts and includes the local skill bundle. The [architecture](../ARCHITECTURE.md) explains how the kit supplies its desk and numbered examples.
+
+The five app icons and light and dark accent colors ship in each asset catalog. To redraw the marks from the original shapes, use `python3 scripts/render_icons.py` with librsvg installed.

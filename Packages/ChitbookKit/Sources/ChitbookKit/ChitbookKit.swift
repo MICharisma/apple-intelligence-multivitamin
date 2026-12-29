@@ -1,8 +1,17 @@
-import Foundation
+import AppIntents
 import MultivitaminCatalog
+import MultivitaminSupport
+import SwiftUI
 
-/// Public anchor for the Chitbook kit. Feature examples land under `Examples/FNN/…`.
+public struct ChitbookIntents: AppIntentsPackage {}
+
 public enum ChitbookKit {
     public static let megaApp: MegaAppID = .chitbook
     public static let displayName = "Chitbook"
+
+    @MainActor public static func rootView() -> some View {
+        DeskReader(displayName, host: megaApp, systemImage: "book.closed", lessons: lessons) {
+            WorkshopBook()
+        }
+    }
 }

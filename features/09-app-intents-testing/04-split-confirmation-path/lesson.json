@@ -1,0 +1,44 @@
+{
+  "title": "Cross-chain split confirmation path",
+  "source": "SplitConfirmationPath.swift",
+  "steps": [
+    {
+      "label": "Select the simulated invoice in the running purse",
+      "api": "AppIntentsTesting",
+      "regions": [
+        {
+          "name": "appintentstesting-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decline once and read the purse across the process boundary",
+      "api": "XCUIApplication",
+      "regions": [
+        {
+          "name": "xcuiapplication-2",
+          "role": "primary"
+        },
+        {
+          "name": "appintentstesting-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Approve and count one funding invoice and two legs",
+      "api": "ResolvedIntentResult",
+      "regions": [
+        {
+          "name": "resolvedintentresult-3",
+          "role": "primary"
+        },
+        {
+          "name": "xcuiapplication-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

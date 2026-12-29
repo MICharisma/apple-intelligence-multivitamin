@@ -1,0 +1,30 @@
+{
+  "title": "Tip-then-entitle agent",
+  "source": "TipThenEntitleAgent.swift",
+  "steps": [
+    {
+      "label": "Remember whether this turn has already used its one lookup",
+      "api": "@SessionState",
+      "regions": [
+        {
+          "name": "sessionstate-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Remove the tool once its result enters the history",
+      "api": "onToolOutput",
+      "regions": [
+        {
+          "name": "ontooloutput-2",
+          "role": "primary"
+        },
+        {
+          "name": "sessionstate-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

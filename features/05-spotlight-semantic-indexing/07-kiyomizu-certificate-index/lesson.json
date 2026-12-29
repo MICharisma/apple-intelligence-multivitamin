@@ -1,0 +1,44 @@
+{
+  "title": "Kiyomizu certificate index",
+  "source": "KiyomizuCertificateIndex.swift",
+  "steps": [
+    {
+      "label": "Give the ceremony a searchable name and omit the witness and citation",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Hide the ceremony when its proof is withdrawn",
+      "api": "hideInSpotlight",
+      "regions": [
+        {
+          "name": "hideinspotlight-2",
+          "role": "primary"
+        },
+        {
+          "name": "indexedentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Publish only a currently valid ceremony reference",
+      "api": "indexAppEntities",
+      "regions": [
+        {
+          "name": "indexappentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "hideinspotlight-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}
