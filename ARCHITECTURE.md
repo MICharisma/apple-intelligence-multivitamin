@@ -75,6 +75,20 @@ SDK settings on every app target and package: Swift **6.4**, iOS **27.0**, macOS
 
 **Next:** bottle features starting at 01 into the declared kit `Examples/FNN/…` paths. Do not invent new workspace/package roots without updating this document.
 
+## Per-app design specs
+
+Deep product designs (UX, domain types, StoreKit / ledger / seal models, Skills, PCC routing, bottling order) live under `docs/apps/` so they can iterate without touching the empty workspace scaffold:
+
+| App | Design doc |
+| --- | --- |
+| Honorarium | [docs/apps/honorarium-design.md](docs/apps/honorarium-design.md) |
+| Hashpurse | *(pending)* |
+| Chitbook | *(pending)* |
+| Deedmark | *(pending)* |
+| Painted Bench | *(pending)* |
+
+[APPS.md](APPS.md) stays the one-page sketch per mega-app; `docs/apps/*-design.md` is what Mike reviews before that app’s examples are bottled.
+
 ## Mega-app ↔ package convention
 
 Each mega-app is an app target that depends only on:
