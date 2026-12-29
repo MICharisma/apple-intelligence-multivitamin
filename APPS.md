@@ -54,6 +54,8 @@ Shared package: `MultivitaminCatalog` indexes every example → host app → fea
 
 ## 2. Hashpurse
 
+The [Hashpurse design](docs/apps/hashpurse-design.md) follows all 48 examples through the simulated desk.
+
 **One-liner.** A **simulated, local-only** multi-chain crypto compensation purse for bounties, multi-party splits, and wallet-tracked payouts — never live RPC, never real keys.
 
 **Real-world concept.** A Reykjavík geothermal co-op escrows a blade-repair bounty on **Base** and pays one signer on **Ethereum** and two on **Solana**; a Seoul webtoon desk splits panel cleanup across **Bitcoin Lightning** invoices and a **Base** purse; a Buenos Aires print collective settles festival tip-outs with per-chain fees and confirmation depths. Everything runs in a local simulator so Multivitamin examples stay safe and deterministic.

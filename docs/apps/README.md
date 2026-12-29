@@ -4,8 +4,8 @@ One deep design doc per mega-app, reviewed before bottling that app’s Multivit
 
 | App | Doc | Status |
 | --- | --- | --- |
-| Honorarium | [honorarium-design.md](honorarium-design.md) | Design review |
-| Hashpurse | — | Pending |
+| Honorarium | [honorarium-design.md](honorarium-design.md) | Local StoreKit |
+| Hashpurse | [hashpurse-design.md](hashpurse-design.md) | Local simulator |
 | Chitbook | — | Pending |
 | Deedmark | — | Pending |
 | Painted Bench | — | Pending |

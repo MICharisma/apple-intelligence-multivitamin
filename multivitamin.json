@@ -1247,7 +1247,7 @@
       "title": "Turbine multi-leg release tool",
       "megaApp": "hashpurse",
       "setting": "Hellisheiði Turbine Desk, Reykjavík",
-      "scenario": "Siri tool releases escrow legs: one signer on Base, one on Ethereum, gathering ChainAddress via queries.",
+      "scenario": "Sigríður resolves ChainAddress records for one Ethereum and two Solana payees before releasing the simulated Base escrow.",
       "idiom": "@AppIntent(.tool) with ChainAddress entity parameters",
       "status": "planned",
       "kitPath": "Packages/HashpurseKit/Sources/HashpurseKit/Examples/F07/E03_TurbineReleaseTool/"

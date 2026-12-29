@@ -279,7 +279,7 @@ Covers: `@AppIntent(.tool)`, `visibility: .internal`, `@AppEntity(.generable)`, 
 
 - **01. Belém tip as tool** — @AppIntent(.tool) tips the jar when Siri hears a pastry-desk request.
 - **02. Kyoto entitlement internal tool** — Internal-only entitlement probe with visibility: .internal for Siri drafting.
-- **03. Turbine multi-leg release tool** — Siri tool releases escrow legs: one signer on Base, one on Ethereum, gathering ChainAddress via queries.
+- **03. Turbine multi-leg release tool** — Sigríður resolves ChainAddress records for one Ethereum and two Solana payees before releasing the simulated Base escrow.
 - **04. Cross-chain split preview transient** — TransientAppEntity preview of a SplitPlan with per-leg chains/fees before committing the simulated wallets.
 - **05. Chit balance tool** — Tool returns balance without UI; Siri narrates sheets owed.
 - **06. IOU draft generable entity** — @AppEntity(.generable) drafts an IOU shape Siri can refine.
