@@ -3,7 +3,7 @@
   "source": "FestivalTipOutSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Treat “all paid” as a question about every printer",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the report to this festival’s transfers",
+      "api": "filter",
+      "regions": [
+        {
+          "name": "festival-rows",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]

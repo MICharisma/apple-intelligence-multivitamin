@@ -4,14 +4,25 @@
     "QuinceOvertimeSkill.swift": {
       "regions": [
         {
+          "name": "signed-hours",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 53,
+            "endLine": 16,
+            "endColumn": 74
+          }
+        },
+        {
           "name": "skill-md-1",
           "startLine": 25,
           "endLine": 25,
           "focus": {
             "startLine": 25,
-            "startColumn": 26,
+            "startColumn": 34,
             "endLine": 25,
-            "endColumn": 59
+            "endColumn": 47
           }
         },
         {

@@ -3,11 +3,11 @@
   "source": "FmCliIouSchema.swift",
   "steps": [
     {
-      "label": "Use a fresh private directory for the run",
-      "api": "mktemp",
+      "label": "Stop on a failed command or unset variable before reading the slip",
+      "api": "set -eu",
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "shell-errors",
           "role": "primary"
         }
       ]
@@ -21,7 +21,7 @@
           "role": "primary"
         },
         {
-          "name": "mktemp-1",
+          "name": "shell-errors",
           "role": "setup"
         }
       ]

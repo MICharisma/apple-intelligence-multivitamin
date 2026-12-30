@@ -4,6 +4,19 @@
   "covers": [
     "SKILL.md",
     "Tool selection",
-    "Skill guidance"
+    "Skill guidance",
+    "Set.contains",
+    "Conditional operator",
+    "if expression",
+    "filter",
+    "inclusiveRange",
+    "Ledger.post",
+    "@Parameter",
+    "requestConfirmation",
+    "IntentFile",
+    "ReturnsValue<[String]>",
+    "ReturnsValue<Bool>",
+    "Ledger.settle",
+    "Purse.release"
   ]
 }

@@ -4,14 +4,25 @@
     "AccraAgentReportSkill.swift": {
       "regions": [
         {
+          "name": "public-seal",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 68,
+            "endLine": 12,
+            "endColumn": 110
+          }
+        },
+        {
           "name": "skill-md-1",
           "startLine": 23,
           "endLine": 23,
           "focus": {
             "startLine": 23,
-            "startColumn": 26,
+            "startColumn": 71,
             "endLine": 23,
-            "endColumn": 59
+            "endColumn": 88
           }
         },
         {

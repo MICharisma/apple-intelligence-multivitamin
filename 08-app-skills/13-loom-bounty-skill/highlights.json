@@ -4,14 +4,25 @@
     "LoomBountySkill.swift": {
       "regions": [
         {
+          "name": "release-shuttle",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 34,
+            "endLine": 14,
+            "endColumn": 79
+          }
+        },
+        {
           "name": "skill-md-1",
           "startLine": 23,
           "endLine": 23,
           "focus": {
             "startLine": 23,
-            "startColumn": 26,
+            "startColumn": 68,
             "endLine": 23,
-            "endColumn": 58
+            "endColumn": 98
           }
         },
         {

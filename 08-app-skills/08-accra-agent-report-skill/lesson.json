@@ -3,7 +3,7 @@
   "source": "AccraAgentReportSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Ask the reviewer for a grade on the culvert report",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Disclose the public register and the chosen grade together",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "public-seal",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]

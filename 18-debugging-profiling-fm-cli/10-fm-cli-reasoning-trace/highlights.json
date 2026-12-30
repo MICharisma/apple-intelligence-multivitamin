@@ -4,14 +4,14 @@
     "FmCliReasoningTrace.swift": {
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "report-location",
           "startLine": 6,
           "endLine": 12,
           "focus": {
-            "startLine": 10,
-            "startColumn": 15,
-            "endLine": 10,
-            "endColumn": 24
+            "startLine": 11,
+            "startColumn": 8,
+            "endLine": 11,
+            "endColumn": 43
           }
         },
         {

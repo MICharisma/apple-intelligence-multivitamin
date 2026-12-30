@@ -9,9 +9,9 @@
           "endLine": 10,
           "focus": {
             "startLine": 10,
-            "startColumn": 26,
+            "startColumn": 60,
             "endLine": 10,
-            "endColumn": 59
+            "endColumn": 79
           }
         },
         {
@@ -34,6 +34,32 @@
             "startColumn": 90,
             "endLine": 15,
             "endColumn": 106
+          }
+        }
+      ]
+    },
+    "SettlePairTool.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 10,
+          "endLine": 11,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 39,
+            "endLine": 10,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "requestconfirmation-2",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 34,
+            "endLine": 23,
+            "endColumn": 83
           }
         }
       ]

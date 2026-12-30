@@ -3,7 +3,7 @@
   "source": "NeighborIouSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Identify a two-person settlement in the Lucanas book",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,24 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Trace both original slip IDs through the confirmed match",
+      "api": "Ledger.settle",
+      "regions": [
+        {
+          "name": "SettlePairTool.swift#requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        },
+        {
+          "name": "SettlePairTool.swift#parameter-1",
           "role": "setup"
         }
       ]

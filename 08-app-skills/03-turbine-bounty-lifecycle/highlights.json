@@ -4,6 +4,17 @@
     "TurbineBountyLifecycle.swift": {
       "regions": [
         {
+          "name": "blade-state",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 23,
+            "endLine": 16,
+            "endColumn": 43
+          }
+        },
+        {
           "name": "skill-md-1",
           "startLine": 29,
           "endLine": 29,
@@ -11,7 +22,7 @@
             "startLine": 29,
             "startColumn": 26,
             "endLine": 29,
-            "endColumn": 59
+            "endColumn": 49
           }
         },
         {

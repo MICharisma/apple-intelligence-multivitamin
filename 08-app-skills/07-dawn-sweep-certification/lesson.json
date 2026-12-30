@@ -3,7 +3,7 @@
   "source": "DawnSweepCertification.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Recognize a request for a private citation from a photograph",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,24 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Follow Aiko’s reviewed draft into the sealing tool",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "DraftCertificateTransient.swift#parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        },
+        {
+          "name": "DraftCertificateTransient.swift#transientappentity-1",
           "role": "setup"
         }
       ]

@@ -3,7 +3,7 @@
   "source": "FmCliSplitRepro.swift",
   "steps": [
     {
-      "label": "Use a fresh private directory for the run",
+      "label": "Give each radio split its own directory for the prompt and transcript",
       "api": "mktemp",
       "regions": [
         {

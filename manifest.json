@@ -31,8 +31,8 @@
       "18-debugging-profiling-fm-cli"
     ]
   },
-  "commit": "907017a57b99ec5ce744160aa8b3d4e92d77dea0",
-  "builtAt": "2026-12-30T02:00:17.398Z",
+  "commit": "de6a603a682c88eae7589a33da89e6ae7465eb92",
+  "builtAt": "2026-12-30T02:18:14.476Z",
   "features": [
     {
       "folder": "01-app-intent-actions",
@@ -1625,7 +1625,20 @@
       "covers": [
         "SKILL.md",
         "Tool selection",
-        "Skill guidance"
+        "Skill guidance",
+        "Set.contains",
+        "Conditional operator",
+        "if expression",
+        "filter",
+        "inclusiveRange",
+        "Ledger.post",
+        "@Parameter",
+        "requestConfirmation",
+        "IntentFile",
+        "ReturnsValue<[String]>",
+        "ReturnsValue<Bool>",
+        "Ledger.settle",
+        "Purse.release"
       ],
       "examples": [
         {
@@ -1635,13 +1648,14 @@
           "html": "08-app-skills/01-belem-christmas-fulfillment/BelemChristmasFulfillment.swift.html",
           "highlights": "08-app-skills/01-belem-christmas-fulfillment/highlights.json",
           "lesson": "08-app-skills/01-belem-christmas-fulfillment/lesson.json",
-          "stepCount": 4,
+          "stepCount": 5,
           "story": "Inês says “thank them and open my Christmas orders.” It sounds like one errand, but the jar and the pack have different prices and different receipts.",
           "idiom": "A narrow skill description and two distinct confirmation paths",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "Set.contains"
           ]
         },
         {
@@ -1651,13 +1665,14 @@
           "html": "08-app-skills/02-kyoto-lesson-tier-skill/KyotoLessonTierSkill.swift.html",
           "highlights": "08-app-skills/02-kyoto-lesson-tier-skill/highlights.json",
           "lesson": "08-app-skills/02-kyoto-lesson-tier-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Haruto asks for advanced pieces. The school can sell one fingering pack or a month of lessons, so the skill asks which kind of access he needs.",
           "idiom": "Resolve an ambiguous upgrade before selecting a StoreKit tool",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "Conditional operator"
           ]
         },
         {
@@ -1667,13 +1682,14 @@
           "html": "08-app-skills/03-turbine-bounty-lifecycle/TurbineBountyLifecycle.swift.html",
           "highlights": "08-app-skills/03-turbine-bounty-lifecycle/highlights.json",
           "lesson": "08-app-skills/03-turbine-bounty-lifecycle/lesson.json",
-          "stepCount": 4,
+          "stepCount": 5,
           "story": "Sigríður may ask for a quote before she even has the inspection seal. The skill starts by checking the current state and only posts a hold on an explicit request.",
           "idiom": "State-aware skill guidance for a simulated hold and three destination legs",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "if expression"
           ]
         },
         {
@@ -1683,13 +1699,14 @@
           "html": "08-app-skills/04-festival-tip-out-skill/FestivalTipOutSkill.swift.html",
           "highlights": "08-app-skills/04-festival-tip-out-skill/highlights.json",
           "lesson": "08-app-skills/04-festival-tip-out-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Lucía sees five printer names but one pending hold. The skill checks the entire rail before calling the festival settled.",
           "idiom": "A completion criterion that distinguishes release from final settlement",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "filter"
           ]
         },
         {
@@ -1699,13 +1716,14 @@
           "html": "08-app-skills/05-fabriano-shift-close/FabrianoShiftClose.swift.html",
           "highlights": "08-app-skills/05-fabriano-shift-close/highlights.json",
           "lesson": "08-app-skills/05-fabriano-shift-close/lesson.json",
-          "stepCount": 4,
+          "stepCount": 5,
           "story": "Chiara reports one last rack, then asks how many sheets that makes. Repeating the total must leave the ledger exactly where it was.",
           "idiom": "Domain vocabulary separates a new posting from a balance inquiry",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "inclusiveRange"
           ]
         },
         {
@@ -1715,13 +1733,14 @@
           "html": "08-app-skills/06-quince-overtime-skill/QuinceOvertimeSkill.swift.html",
           "highlights": "08-app-skills/06-quince-overtime-skill/highlights.json",
           "lesson": "08-app-skills/06-quince-overtime-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Nino reports twelve extra impressions. They explain the late shift but do not say how many hours anybody owes. The skill asks for that agreement first.",
           "idiom": "One clarification disambiguates both the unit and the direction of an IOU",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "Ledger.post"
           ]
         },
         {
@@ -1731,13 +1750,14 @@
           "html": "08-app-skills/07-dawn-sweep-certification/DawnSweepCertification.swift.html",
           "highlights": "08-app-skills/07-dawn-sweep-certification/highlights.json",
           "lesson": "08-app-skills/07-dawn-sweep-certification/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "The last landing is just outside Aiko’s photograph. The skill checks what she can attest to before it proposes any words for the certificate.",
           "idiom": "A conversation moves an evidence entity into a draft and a separate confirmation",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "@Parameter"
           ]
         },
         {
@@ -1747,13 +1767,14 @@
           "html": "08-app-skills/08-accra-agent-report-skill/AccraAgentReportSkill.swift.html",
           "highlights": "08-app-skills/08-accra-agent-report-skill/highlights.json",
           "lesson": "08-app-skills/08-accra-agent-report-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "A task agent has filed A-12. Kwame needs to distinguish a filed report from a completed task, and a completed task from an award of distinction.",
           "idiom": "Define the grading vocabulary before giving tool selection guidance",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "requestConfirmation"
           ]
         },
         {
@@ -1763,13 +1784,14 @@
           "html": "08-app-skills/09-albertina-bench-to-seal/AlbertinaBenchToSeal.swift.html",
           "highlights": "08-app-skills/09-albertina-bench-to-seal/highlights.json",
           "lesson": "08-app-skills/09-albertina-bench-to-seal/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Greta’s review is finished. She asks whether Elif can send the print to Deedmark, a question about eligibility rather than an award.",
           "idiom": "A numerical threshold governs when a second app enters the workflow",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "IntentFile"
           ]
         },
         {
@@ -1779,13 +1801,14 @@
           "html": "08-app-skills/10-poster-series-critique-skill/PosterSeriesCritiqueSkill.swift.html",
           "highlights": "08-app-skills/10-poster-series-critique-skill/highlights.json",
           "lesson": "08-app-skills/10-poster-series-critique-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Lucía has rotated the middle print. Before anyone scores the outer sheets she wants to know what the reversal does to the series.",
           "idiom": "Choose a comparison tool before starting the single-work rubric",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "ReturnsValue<[String]>"
           ]
         },
         {
@@ -1795,13 +1818,14 @@
           "html": "08-app-skills/11-family-seat-onboarding/FamilySeatOnboarding.swift.html",
           "highlights": "08-app-skills/11-family-seat-onboarding/highlights.json",
           "lesson": "08-app-skills/11-family-seat-onboarding/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "The Lyon family has already paid for its seats. Camille is setting up a replacement phone and needs to recover access without starting a second subscription.",
           "idiom": "Check, restore by request and check again before considering a new subscription",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "ReturnsValue<Bool>"
           ]
         },
         {
@@ -1811,13 +1835,14 @@
           "html": "08-app-skills/12-neighbor-iou-skill/NeighborIouSkill.swift.html",
           "highlights": "08-app-skills/12-neighbor-iou-skill/highlights.json",
           "lesson": "08-app-skills/12-neighbor-iou-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "A neighbor offers to take over a missing card. Marisol needs to know why the desk will only settle two existing slips belonging to the same pair.",
           "idiom": "An explicit counterexample prevents a tool from silently rerouting a favor",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "Ledger.settle"
           ]
         },
         {
@@ -1827,13 +1852,14 @@
           "html": "08-app-skills/13-loom-bounty-skill/LoomBountySkill.swift.html",
           "highlights": "08-app-skills/13-loom-bounty-skill/highlights.json",
           "lesson": "08-app-skills/13-loom-bounty-skill/lesson.json",
-          "stepCount": 3,
+          "stepCount": 4,
           "story": "Siriwan wants to explain a priority fee to the weaver who repaired the shuttle. A count of simulator steps is more useful here than a guess about minutes.",
           "idiom": "Use the weaver’s vocabulary while preserving the chain’s fee and depth units",
           "apis": [
             "SKILL.md",
             "Tool selection",
-            "Skill guidance"
+            "Skill guidance",
+            "Purse.release"
           ]
         }
       ]
@@ -3836,10 +3862,13 @@
         "fm schema object",
         "fm respond",
         "Logger",
+        "set -eu",
         "JSON",
         "RecognizeTextRequest",
         "LanguageModelSession",
+        "umask",
         "Generable",
+        "print -r",
         "fm count-tokens",
         "#if DEBUG",
         "LanguageModelSession.Usage",
@@ -3933,7 +3962,7 @@
           "story": "Nino wants to check the quince proof against F11E06 without launching Chitbook. The terminal script accepts only the expected reason and one integer hour.",
           "idiom": "Generate a schema at the command line and validate the returned record locally",
           "apis": [
-            "mktemp",
+            "set -eu",
             "fm schema object",
             "fm respond",
             "JSON"
@@ -3965,7 +3994,7 @@
           "story": "Kwame needs the public report and the draft kept apart. Reproduce the draft from the saved input, then compare the nested reference with A-12 before filing anything.",
           "idiom": "Keep a local prompt, draft and transcript as separate review artifacts",
           "apis": [
-            "mktemp",
+            "umask",
             "fm schema object",
             "fm respond"
           ]
@@ -3996,7 +4025,7 @@
           "story": "Ji-woo compares the cost of a short panel prompt with a saved cloud conversation. This CLI has no reasoning-level switch in its manual. Use F14E10 for the three-level comparison.",
           "idiom": "Use a saved transcript for token counts and leave reasoning selection to Swift",
           "apis": [
-            "mktemp",
+            "print -r",
             "fm count-tokens",
             "fm respond"
           ]

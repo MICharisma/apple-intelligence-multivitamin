@@ -4,14 +4,14 @@
     "FmCliIouSchema.swift": {
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "shell-errors",
           "startLine": 6,
           "endLine": 12,
           "focus": {
-            "startLine": 10,
-            "startColumn": 15,
-            "endLine": 10,
-            "endColumn": 24
+            "startLine": 8,
+            "startColumn": 8,
+            "endLine": 8,
+            "endColumn": 15
           }
         },
         {

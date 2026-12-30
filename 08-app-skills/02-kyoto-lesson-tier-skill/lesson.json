@@ -3,7 +3,7 @@
   "source": "KyotoLessonTierSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Spot the difference between owning a pack and joining a class",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Read the billing interval in the confirmation",
+      "api": "Conditional operator",
+      "regions": [
+        {
+          "name": "billing-term",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]

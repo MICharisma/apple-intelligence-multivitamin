@@ -3,7 +3,7 @@
   "source": "TurbineBountyLifecycle.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Let Sigríður ask about a hold without creating one",
       "api": "SKILL.md",
       "regions": [
         {
@@ -50,6 +50,20 @@
         },
         {
           "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Translate the purse state into the word Sigríður hears",
+      "api": "if expression",
+      "regions": [
+        {
+          "name": "blade-state",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-4",
           "role": "setup"
         }
       ]

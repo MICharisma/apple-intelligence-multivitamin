@@ -4,14 +4,25 @@
     "FestivalTipOutSkill.swift": {
       "regions": [
         {
+          "name": "festival-rows",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 19,
+            "endLine": 12,
+            "endColumn": 74
+          }
+        },
+        {
           "name": "skill-md-1",
           "startLine": 24,
           "endLine": 24,
           "focus": {
             "startLine": 24,
-            "startColumn": 26,
+            "startColumn": 72,
             "endLine": 24,
-            "endColumn": 59
+            "endColumn": 90
           }
         },
         {

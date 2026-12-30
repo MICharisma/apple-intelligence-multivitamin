@@ -9,9 +9,9 @@
           "endLine": 10,
           "focus": {
             "startLine": 10,
-            "startColumn": 26,
+            "startColumn": 97,
             "endLine": 10,
-            "endColumn": 59
+            "endColumn": 124
           }
         },
         {
@@ -34,6 +34,32 @@
             "startColumn": 116,
             "endLine": 15,
             "endColumn": 130
+          }
+        }
+      ]
+    },
+    "DraftCertificateTransient.swift": {
+      "regions": [
+        {
+          "name": "transientappentity-1",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 55,
+            "endLine": 19,
+            "endColumn": 82
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 43,
+            "endLine": 32,
+            "endColumn": 67
           }
         }
       ]

@@ -3,7 +3,7 @@
   "source": "AlbertinaBenchToSeal.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Recognize a nomination request for a saved print",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send Deedmark a review file with the same plate number",
+      "api": "IntentFile",
+      "regions": [
+        {
+          "name": "review-file",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]
