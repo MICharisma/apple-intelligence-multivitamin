@@ -11,9 +11,12 @@ struct RecordPrintShift: AppIntent {
     @Parameter(title: "Nino owes Oliwia") var owes: Bool
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<Int> {
         guard (1...24).contains(hours) else { throw DeskError("Use a single shift of 1 to 24 hours.") }
+        // region: signed-hours
+        // focus: owes ? -hours : hours
         let direction = owes ? "Nino owes Oliwia" : "Oliwia owes Nino"
         try await requestConfirmation(actionName: .add, dialog: "\(direction) \(hours) hours. Record this?")
         return .result(value: try Ledger.shared.post(owes ? -hours : hours, at: .printRoom, note: "Quince proofs"))
+        // endregion: signed-hours
     }
 }
 
@@ -23,7 +26,7 @@ enum F08E06 {
             "---",
             "name: quince-overtime",
             // region: skill-md-1
-            // focus: Clarify who owes whom after the q
+            // focus: who owes whom
             "description: Clarify who owes whom after the quince print run at the Vera print room.",
             // endregion: skill-md-1
             "---"

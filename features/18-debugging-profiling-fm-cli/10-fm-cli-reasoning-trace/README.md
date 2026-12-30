@@ -10,7 +10,7 @@ Use a saved transcript for token counts and leave reasoning selection to Swift
 
 Read the recipe in the app. Run the linked script with zsh on a configured Mac.
 
-1. Use a fresh private directory for the run · `mktemp`
+1. Show where to find the panel transcript if the cloud step runs · `print -r`
 2. Measure the prompt before choosing a backend · `fm count-tokens`
 3. Require explicit opt-in before sending the fictional panel note to PCC · `fm respond`
 4. Compare the full conversation with the raw prompt · `fm count-tokens`

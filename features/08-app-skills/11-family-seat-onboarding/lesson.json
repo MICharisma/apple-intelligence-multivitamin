@@ -3,7 +3,7 @@
   "source": "FamilySeatOnboarding.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Treat the new phone as a request to recover family access",
       "api": "SKILL.md",
       "regions": [
         {
@@ -32,6 +32,20 @@
       "regions": [
         {
           "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return only whether the family seat is active",
+      "api": "ReturnsValue<Bool>",
+      "regions": [
+        {
+          "name": "family-lookup",
           "role": "primary"
         },
         {

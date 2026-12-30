@@ -23,9 +23,12 @@ struct UnlockChristmasOrders: AppIntent {
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<String> {
         let desk = VenueDesk.shared
         let price = try await desk.product(for: .christmas).displayPrice
+        // region: owned-pack
+        // focus: desk.entitlements.contains(Offering.christmas.id)
         await desk.refresh()
         if desk.entitlements.contains(Offering.christmas.id) { return .result(value: "Pack already owned.") }
         try await requestConfirmation(actionName: .buy, dialog: "Unlock the Christmas pack for \(price)?")
+        // endregion: owned-pack
         return .result(value: try await desk.purchase(.christmas))
     }
 }
@@ -36,7 +39,7 @@ enum F08E01 {
             "---",
             "name: belem-christmas-fulfillment",
             // region: skill-md-1
-            // focus: Help a Belém customer thank the C
+            // focus: thank the Christmas shift
             "description: Help a Belém customer thank the Christmas shift and arrange access to the seasonal order pack.",
             // endregion: skill-md-1
             "---"

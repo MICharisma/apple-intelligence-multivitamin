@@ -10,9 +10,10 @@ State-aware skill guidance for a simulated hold and three destination legs
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Let Sigríður ask about a hold without creating one · `SKILL.md`
 2. Keep the funding rail separate from payees · `Tool selection`
 3. Require evidence before invoking the release · `Skill guidance`
 4. Avoid a false settlement claim · `Skill guidance`
+5. Translate the purse state into the word Sigríður hears · `if expression`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

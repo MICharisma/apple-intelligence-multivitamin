@@ -3,7 +3,7 @@
   "source": "FabrianoShiftClose.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Listen for a new rack or a question about the open balance",
       "api": "SKILL.md",
       "regions": [
         {
@@ -50,6 +50,20 @@
         },
         {
           "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Put the mill’s sheet limit on the parameter itself",
+      "api": "inclusiveRange",
+      "regions": [
+        {
+          "name": "sheet-limit",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
           "role": "setup"
         }
       ]

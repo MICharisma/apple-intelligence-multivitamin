@@ -3,7 +3,7 @@
   "source": "LoomBountySkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Explain a simulated repair fee in the weaver’s own terms",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Release the approved plan under the named operator",
+      "api": "Purse.release",
+      "regions": [
+        {
+          "name": "release-shuttle",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]

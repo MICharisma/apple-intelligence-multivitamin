@@ -10,8 +10,9 @@ Define the grading vocabulary before giving tool selection guidance
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Ask the reviewer for a grade on the culvert report · `SKILL.md`
 2. Read the desk’s vocabulary · `Tool selection`
 3. Resolve missing grading information · `Skill guidance`
+4. Disclose the public register and the chosen grade together · `requestConfirmation`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

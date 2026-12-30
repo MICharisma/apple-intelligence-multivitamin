@@ -3,11 +3,11 @@
   "source": "FmCliReasoningTrace.swift",
   "steps": [
     {
-      "label": "Use a fresh private directory for the run",
-      "api": "mktemp",
+      "label": "Show where to find the panel transcript if the cloud step runs",
+      "api": "print -r",
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "report-location",
           "role": "primary"
         }
       ]
@@ -21,7 +21,7 @@
           "role": "primary"
         },
         {
-          "name": "mktemp-1",
+          "name": "report-location",
           "role": "setup"
         }
       ]

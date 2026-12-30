@@ -10,8 +10,9 @@ Resolve an ambiguous upgrade before selecting a StoreKit tool
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Spot the difference between owning a pack and joining a class · `SKILL.md`
 2. Start with the pupil’s existing access · `Tool selection`
 3. Ask only for the choice that changes the purchase · `Skill guidance`
+4. Read the billing interval in the confirmation · `Conditional operator`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

@@ -5,7 +5,20 @@
   "covers": [
     "SKILL.md",
     "Tool selection",
-    "Skill guidance"
+    "Skill guidance",
+    "Set.contains",
+    "Conditional operator",
+    "if expression",
+    "filter",
+    "inclusiveRange",
+    "Ledger.post",
+    "@Parameter",
+    "requestConfirmation",
+    "IntentFile",
+    "ReturnsValue<[String]>",
+    "ReturnsValue<Bool>",
+    "Ledger.settle",
+    "Purse.release"
   ],
   "built": 13,
   "total": 13,
@@ -92,7 +105,10 @@
       "idiom": "A conversation moves an evidence entity into a draft and a separate confirmation",
       "status": "bottled",
       "mode": "skill",
-      "skill": "Apps/Deedmark/Skills.skillsbundle/Skills/dawn-sweep-certification/SKILL.md"
+      "skill": "Apps/Deedmark/Skills.skillsbundle/Skills/dawn-sweep-certification/SKILL.md",
+      "sharedSources": {
+        "DraftCertificateTransient.swift": "Packages/DeedmarkKit/Sources/DeedmarkKit/Examples/F07/E08_DraftCertificateTransient/DraftCertificateTransient.swift"
+      }
     },
     {
       "slot": 8,
@@ -152,7 +168,10 @@
       "idiom": "An explicit counterexample prevents a tool from silently rerouting a favor",
       "status": "bottled",
       "mode": "skill",
-      "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/neighbor-iou/SKILL.md"
+      "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/neighbor-iou/SKILL.md",
+      "sharedSources": {
+        "SettlePairTool.swift": "Packages/ChitbookKit/Sources/ChitbookKit/Examples/F07/E12_SettlePairTool/SettlePairTool.swift"
+      }
     },
     {
       "slot": 13,

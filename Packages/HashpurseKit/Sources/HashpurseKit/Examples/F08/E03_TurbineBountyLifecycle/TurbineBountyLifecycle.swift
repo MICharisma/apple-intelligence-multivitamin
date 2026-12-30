@@ -13,10 +13,13 @@ struct InspectBladeBounty: AppIntent {
         let desk = Purse.shared
         let plan = Bounty.blade
         if post, desk.posted[plan.id] == nil { try desk.post(plan) }
+        // region: blade-state
+        // focus: desk.isSettled(plan)
         let stage = if desk.isSettled(plan) { "settled" }
                     else if desk.released.contains(plan.id) { "released" }
                     else if desk.posted[plan.id] != nil { "posted" }
                     else { "quote" }
+        // endregion: blade-state
         return .result(value: "\(stage)\n\(plan.confirmation)")
     }
 }
@@ -27,7 +30,7 @@ enum F08E03 {
             "---",
             "name: turbine-bounty-lifecycle",
             // region: skill-md-1
-            // focus: Post, review or release the simul
+            // focus: Post, review or release
             "description: Post, review or release the simulated Hellisheiði blade repair bounty.",
             // endregion: skill-md-1
             "---"

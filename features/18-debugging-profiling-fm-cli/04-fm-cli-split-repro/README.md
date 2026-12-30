@@ -10,7 +10,7 @@ Build a generation schema and save the local session transcript
 
 Read the recipe in the app. Run the linked script with zsh on a configured Mac.
 
-1. Use a fresh private directory for the run · `mktemp`
+1. Give each radio split its own directory for the prompt and transcript · `mktemp`
 2. Describe the destination list separately from the funding rail · `fm schema object`
 3. Use the same prompt file and schema on every attempt · `fm respond`
 

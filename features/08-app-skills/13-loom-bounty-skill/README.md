@@ -10,8 +10,9 @@ Use the weaver’s vocabulary while preserving the chain’s fee and depth units
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Explain a simulated repair fee in the weaver’s own terms · `SKILL.md`
 2. Start with a quote, not a release · `Tool selection`
 3. Require approval of both amount and fee · `Skill guidance`
+4. Release the approved plan under the named operator · `Purse.release`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

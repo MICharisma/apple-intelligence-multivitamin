@@ -11,8 +11,11 @@ struct NominateImpression: AppIntent {
     static let description = IntentDescription("Build a Deedmark review file for a saved ALB-441 score of 85 or above.")
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<IntentFile> {
         guard let card = CritiqueDesk.shared.cards[Work.plate.id] else { throw DeskError("Save the assay first.") }
+        // region: review-file
+        // focus: filename: "ALB-441.json"
         let nomination = try card.nomination()
         return .result(value: IntentFile(data: try nomination.data(), filename: "ALB-441.json", type: .json))
+        // endregion: review-file
     }
 }
 
@@ -22,7 +25,7 @@ enum F08E09 {
             "---",
             "name: albertina-bench-to-seal",
             // region: skill-md-1
-            // focus: Check whether a saved Albertina p
+            // focus: sent to Deedmark as a nomination
             "description: Check whether a saved Albertina print critique can be sent to Deedmark as a nomination.",
             // endregion: skill-md-1
             "---"

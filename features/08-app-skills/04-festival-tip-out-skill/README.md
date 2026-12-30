@@ -10,8 +10,9 @@ A completion criterion that distinguishes release from final settlement
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Treat “all paid” as a question about every printer · `SKILL.md`
 2. Look up the recorded state first · `Tool selection`
 3. Keep a partial release visibly pending · `Skill guidance`
+4. Keep the report to this festival’s transfers · `filter`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

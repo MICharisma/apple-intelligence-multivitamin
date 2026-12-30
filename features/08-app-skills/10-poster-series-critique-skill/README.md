@@ -10,8 +10,9 @@ Choose a comparison tool before starting the single-work rubric
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Route the whole triptych to a comparison first · `SKILL.md`
 2. Look across the whole set first · `Tool selection`
 3. Narrow the question after comparison · `Skill guidance`
+4. Keep the reversed curl in its place between the other two · `ReturnsValue<[String]>`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

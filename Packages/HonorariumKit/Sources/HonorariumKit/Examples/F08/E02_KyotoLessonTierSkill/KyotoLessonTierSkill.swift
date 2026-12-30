@@ -17,8 +17,11 @@ struct ChooseKotoLesson: AppIntent {
         let price = try await desk.product(for: item).displayPrice
         await desk.refresh()
         if desk.entitlements.contains(item.id) { return .result(value: "Already in the wallet.") }
+        // region: billing-term
+        // focus: monthly ? "every month" : "once"
         let term = monthly ? "every month" : "once"
         try await requestConfirmation(actionName: .buy, dialog: "Confirm \(item.title) for \(price) \(term)?")
+        // endregion: billing-term
         return .result(value: try await desk.purchase(item))
     }
 }
@@ -29,7 +32,7 @@ enum F08E02 {
             "---",
             "name: kyoto-lesson-tier",
             // region: skill-md-1
-            // focus: Distinguish advanced koto fingeri
+            // focus: a recurring lesson tier
             "description: Distinguish advanced koto fingering material from a recurring lesson tier or a thank-you tip.",
             // endregion: skill-md-1
             "---"

@@ -3,7 +3,7 @@
   "source": "BelemChristmasFulfillment.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Recognize the thank-you inside a request for Christmas orders",
       "api": "SKILL.md",
       "regions": [
         {
@@ -46,6 +46,20 @@
       "regions": [
         {
           "name": "skill-guidance-4",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the wallet again before showing the price",
+      "api": "Set.contains",
+      "regions": [
+        {
+          "name": "owned-pack",
           "role": "primary"
         },
         {

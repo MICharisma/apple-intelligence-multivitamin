@@ -3,11 +3,11 @@
   "source": "BenchFmBatch.swift",
   "steps": [
     {
-      "label": "Use a fresh private directory for the run",
+      "label": "Group the three poster notes under a single batch path",
       "api": "mktemp",
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "batch-directory",
           "role": "primary"
         }
       ]
@@ -21,7 +21,7 @@
           "role": "primary"
         },
         {
-          "name": "mktemp-1",
+          "name": "batch-directory",
           "role": "setup"
         }
       ]

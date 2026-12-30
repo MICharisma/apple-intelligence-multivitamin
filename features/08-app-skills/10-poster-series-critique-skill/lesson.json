@@ -3,7 +3,7 @@
   "source": "PosterSeriesCritiqueSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Route the whole triptych to a comparison first",
       "api": "SKILL.md",
       "regions": [
         {
@@ -32,6 +32,20 @@
       "regions": [
         {
           "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the reversed curl in its place between the other two",
+      "api": "ReturnsValue<[String]>",
+      "regions": [
+        {
+          "name": "three-positions",
           "role": "primary"
         },
         {

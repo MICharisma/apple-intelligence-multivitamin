@@ -10,7 +10,7 @@ Keep a local prompt, draft and transcript as separate review artifacts
 
 Read the recipe in the app. Run the linked script with zsh on a configured Mac.
 
-1. Use a fresh private directory for the run · `mktemp`
+1. Restrict access to the report, draft and transcript · `umask`
 2. Use nested properties for a citation and its public source · `fm schema object`
 3. Keep the draft and its reproducible context in different files · `fm respond`
 

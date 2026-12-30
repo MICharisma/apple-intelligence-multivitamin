@@ -8,7 +8,7 @@ enum F08E12 {
             "---",
             "name: neighbor-iou",
             // region: skill-md-1
-            // focus: Help two Lucanas neighbors settle
+            // focus: a second-card favor
             "description: Help two Lucanas neighbors settle a second-card favor in the shearing book.",
             // endregion: skill-md-1
             "---"

@@ -10,9 +10,10 @@ Domain vocabulary separates a new posting from a balance inquiry
 
 Read the skill in the app and compare it with the bundled SKILL.md. Siri AI tool examples use the 27.3 preview APIs.
 
-1. Match requests by the description, not the file name · `SKILL.md`
+1. Listen for a new rack or a question about the open balance · `SKILL.md`
 2. Name the unit before writing · `Tool selection`
 3. Keep a repeated request read-only · `Skill guidance`
 4. Match only an existing pair · `Skill guidance`
+5. Put the mill’s sheet limit on the parameter itself · `inclusiveRange`
 
 [All thirteen examples in this chapter](../) · [Run and verify](../../../Tests/README.md)

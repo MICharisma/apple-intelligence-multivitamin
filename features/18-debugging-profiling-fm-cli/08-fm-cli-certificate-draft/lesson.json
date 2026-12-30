@@ -3,11 +3,11 @@
   "source": "FmCliCertificateDraft.swift",
   "steps": [
     {
-      "label": "Use a fresh private directory for the run",
-      "api": "mktemp",
+      "label": "Restrict access to the report, draft and transcript",
+      "api": "umask",
       "regions": [
         {
-          "name": "mktemp-1",
+          "name": "private-files",
           "role": "primary"
         }
       ]
@@ -21,7 +21,7 @@
           "role": "primary"
         },
         {
-          "name": "mktemp-1",
+          "name": "private-files",
           "role": "setup"
         }
       ]

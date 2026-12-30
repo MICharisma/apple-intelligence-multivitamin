@@ -211,7 +211,20 @@
       "covers": [
         "SKILL.md",
         "Tool selection",
-        "Skill guidance"
+        "Skill guidance",
+        "Set.contains",
+        "Conditional operator",
+        "if expression",
+        "filter",
+        "inclusiveRange",
+        "Ledger.post",
+        "@Parameter",
+        "requestConfirmation",
+        "IntentFile",
+        "ReturnsValue<[String]>",
+        "ReturnsValue<Bool>",
+        "Ledger.settle",
+        "Purse.release"
       ],
       "built": 13,
       "total": 13
@@ -436,10 +449,13 @@
         "fm schema object",
         "fm respond",
         "Logger",
+        "set -eu",
         "JSON",
         "RecognizeTextRequest",
         "LanguageModelSession",
+        "umask",
         "Generable",
+        "print -r",
         "fm count-tokens",
         "#if DEBUG",
         "LanguageModelSession.Usage",
@@ -1821,6 +1837,9 @@
       "status": "bottled",
       "mode": "skill",
       "skill": "Apps/Deedmark/Skills.skillsbundle/Skills/dawn-sweep-certification/SKILL.md",
+      "sharedSources": {
+        "DraftCertificateTransient.swift": "Packages/DeedmarkKit/Sources/DeedmarkKit/Examples/F07/E08_DraftCertificateTransient/DraftCertificateTransient.swift"
+      },
       "kitPath": "Packages/DeedmarkKit/Sources/DeedmarkKit/Examples/F08/E07_DawnSweepCertification/"
     },
     {
@@ -1891,6 +1910,9 @@
       "status": "bottled",
       "mode": "skill",
       "skill": "Apps/Chitbook/Skills.skillsbundle/Skills/neighbor-iou/SKILL.md",
+      "sharedSources": {
+        "SettlePairTool.swift": "Packages/ChitbookKit/Sources/ChitbookKit/Examples/F07/E12_SettlePairTool/SettlePairTool.swift"
+      },
       "kitPath": "Packages/ChitbookKit/Sources/ChitbookKit/Examples/F08/E12_NeighborIouSkill/"
     },
     {

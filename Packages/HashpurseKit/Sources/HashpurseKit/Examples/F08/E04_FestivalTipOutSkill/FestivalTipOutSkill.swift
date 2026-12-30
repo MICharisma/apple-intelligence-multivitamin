@@ -9,9 +9,12 @@ struct FestivalProgress: AppIntent {
     static let description = IntentDescription("Read the current hold and all festival legs without posting or releasing.")
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<String> {
         let desk = Purse.shared
+        // region: festival-rows
+        // focus: desk.entries.filter { $0.bounty == Bounty.festival.id }
         let rows = desk.entries.filter { $0.bounty == Bounty.festival.id }
         let status = rows.isEmpty ? "No transfers" : (desk.isSettled(.festival) ? "Settled" : "Pending")
         let report = rows.map { "\($0.leg.line) · \($0.state.rawValue)" }
+        // endregion: festival-rows
         return .result(value: ([status] + report).joined(separator: "\n"))
     }
 }
@@ -22,7 +25,7 @@ enum F08E04 {
             "---",
             "name: festival-tip-out",
             // region: skill-md-1
-            // focus: Explain whether the Palermo festi
+            // focus: have all been paid
             "description: Explain whether the Palermo festival printers have all been paid in the local simulator.",
             // endregion: skill-md-1
             "---"

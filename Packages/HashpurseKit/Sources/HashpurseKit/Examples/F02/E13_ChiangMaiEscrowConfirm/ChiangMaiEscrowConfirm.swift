@@ -8,7 +8,7 @@ public struct ConfirmLoomRelease: AppIntent {
     @Parameter(title: "Simulated chain", default: .solana) var chain: ChainID
 
     // region: parametersummary-1
-    // focus: Summary
+    // focus: Summary("Review loom release on \(\.$chain)")
     public static var parameterSummary: some ParameterSummary {
         Summary("Review loom release on \(\.$chain)")
     }

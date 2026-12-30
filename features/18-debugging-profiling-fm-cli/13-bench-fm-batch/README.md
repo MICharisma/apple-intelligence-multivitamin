@@ -10,7 +10,7 @@ Collect independent CLI generations into an Evaluations JSONLoader dataset
 
 Read the recipe in the app. Run the linked script with zsh on a configured Mac.
 
-1. Use a fresh private directory for the run · `mktemp`
+1. Group the three poster notes under a single batch path · `mktemp`
 2. Generate a separate response for each member of the triptych · `fm respond`
 3. Write the array expected by the Painted Bench evaluation loader · `JSONLoader`
 

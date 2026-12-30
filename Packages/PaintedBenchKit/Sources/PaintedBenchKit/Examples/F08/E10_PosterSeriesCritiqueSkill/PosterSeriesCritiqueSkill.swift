@@ -7,8 +7,11 @@ import MultivitaminSupport
 struct ComparePosterRun: AppIntent {
     static let title: LocalizedStringResource = "Compare the Palermo triptych"
     static let description = IntentDescription("Read the three positions in order without assigning a score.")
+    // region: three-positions
+    // focus: Centre · orange curl in reverse
     func perform() async throws -> some IntentResult & ReturnsValue<[String]> {
         .result(value: ["Left · indigo curl", "Centre · orange curl in reverse", "Right · indigo curl"])
+    // endregion: three-positions
     }
 }
 
@@ -18,7 +21,7 @@ enum F08E10 {
             "---",
             "name: poster-series-critique",
             // region: skill-md-1
-            // focus: Guide a comparative critique of t
+            // focus: comparative critique
             "description: Guide a comparative critique of the Palermo festival poster triptych.",
             // endregion: skill-md-1
             "---"

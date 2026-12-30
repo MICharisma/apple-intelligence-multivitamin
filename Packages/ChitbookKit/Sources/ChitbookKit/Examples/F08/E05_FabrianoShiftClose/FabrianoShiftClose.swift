@@ -7,7 +7,10 @@ import MultivitaminSupport
 struct AddMillRack: AppIntent {
     static let title: LocalizedStringResource = "Add a completed mill rack"
     static let description = IntentDescription("Record a single rack at Fabriano Mill in sheets, only on explicit request.")
+    // region: sheet-limit
+    // focus: inclusiveRange: (1, 500)
     @Parameter(title: "Finished sheets", inclusiveRange: (1, 500)) var sheets: Int
+    // endregion: sheet-limit
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<Int> {
         guard (1...500).contains(sheets) else { throw DeskError("Count 1 to 500 sheets.") }
         try await requestConfirmation(actionName: .add, dialog: "Add \(sheets) sheets to Chiara’s rack?")
@@ -21,7 +24,7 @@ enum F08E05 {
             "---",
             "name: fabriano-shift-close",
             // region: skill-md-1
-            // focus: Close a Fabriano damp-pack shift,
+            // focus: credit sheets and check what remains open
             "description: Close a Fabriano damp-pack shift, credit sheets and check what remains open.",
             // endregion: skill-md-1
             "---"

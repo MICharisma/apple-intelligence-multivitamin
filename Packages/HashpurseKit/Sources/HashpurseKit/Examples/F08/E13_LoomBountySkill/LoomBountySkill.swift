@@ -9,9 +9,12 @@ struct ReleaseShuttle: AppIntent {
     static let description = IntentDescription("Review the loom repair’s fixed Solana fee and release the simulated leg.")
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<String> {
         let plan = Bounty.loom
+        // region: release-shuttle
+        // focus: Purse.shared.release(plan, by: plan.releaser)
         try await requestConfirmation(actionName: .pay, dialog: "\(plan.confirmation)\nRelease the simulated repair?")
         try Purse.shared.post(plan)
         return .result(value: try Purse.shared.release(plan, by: plan.releaser))
+        // endregion: release-shuttle
     }
 }
 
@@ -21,7 +24,7 @@ enum F08E13 {
             "---",
             "name: loom-bounty",
             // region: skill-md-1
-            // focus: Explain a Chiang Mai loom repair
+            // focus: simulated Solana priority fees
             "description: Explain a Chiang Mai loom repair hold and simulated Solana priority fees to a weaver.",
             // endregion: skill-md-1
             "---"

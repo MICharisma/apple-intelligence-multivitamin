@@ -9,8 +9,11 @@ struct GradeDrainageWork: AppIntent {
     static let description = IntentDescription("Apply a reviewer-selected grade to the public A-12 report.")
     @Parameter(title: "Reviewer’s grade") var grade: SealGrade
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<String> {
+        // region: public-seal
+        // focus: Public register · A-12 · \(grade.rawValue)
         try await requestConfirmation(actionName: .create, dialog: "Public register · A-12 · \(grade.rawValue)?")
         let certificate = try SealDesk.shared.issue(.silt, grade: grade, citation: "Culverts A-12", publish: true)
+        // endregion: public-seal
         return .result(value: certificate.id)
     }
 }
@@ -21,7 +24,7 @@ enum F08E08 {
             "---",
             "name: accra-agent-report",
             // region: skill-md-1
-            // focus: Interpret an Accra drainage agent
+            // focus: confirm the grade
             "description: Interpret an Accra drainage agent report and confirm the grade of a culvert certificate.",
             // endregion: skill-md-1
             "---"

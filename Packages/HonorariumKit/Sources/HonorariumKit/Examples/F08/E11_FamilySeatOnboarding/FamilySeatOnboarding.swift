@@ -7,9 +7,12 @@ import MultivitaminSupport
 struct FamilySeatStatus: AppIntent {
     static let title: LocalizedStringResource = "Check the Lyon family seat"
     static let description = IntentDescription("Report current family access with no purchase or restore prompt.")
+    // region: family-lookup
+    // focus: ReturnsValue<Bool>
     @MainActor func perform() async throws -> some IntentResult & ReturnsValue<Bool> {
         await VenueDesk.shared.refresh()
         return .result(value: VenueDesk.shared.entitlements.contains(Offering.family.id))
+    // endregion: family-lookup
     }
 }
 
@@ -19,7 +22,7 @@ enum F08E11 {
             "---",
             "name: family-seat-onboarding",
             // region: skill-md-1
-            // focus: Help a Lyon family recover its sh
+            // focus: recover its shared marionette seats
             "description: Help a Lyon family recover its shared marionette seats without buying a second subscription.",
             // endregion: skill-md-1
             "---"

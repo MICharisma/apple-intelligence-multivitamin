@@ -3,7 +3,7 @@
   "source": "QuinceOvertimeSkill.swift",
   "steps": [
     {
-      "label": "Match requests by the description, not the file name",
+      "label": "Find the direction missing from the overtime request",
       "api": "SKILL.md",
       "regions": [
         {
@@ -36,6 +36,20 @@
         },
         {
           "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Give the hours the sign Nino approved",
+      "api": "Ledger.post",
+      "regions": [
+        {
+          "name": "signed-hours",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
           "role": "setup"
         }
       ]

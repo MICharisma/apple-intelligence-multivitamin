@@ -8,7 +8,7 @@ enum F08E07 {
             "---",
             "name: dawn-sweep-certification",
             // region: skill-md-1
-            // focus: Help a volunteer review the Kiyom
+            // focus: private dawn-sweep citation
             "description: Help a volunteer review the Kiyomizu stone path photograph and issue a private dawn-sweep citation.",
             // endregion: skill-md-1
             "---"

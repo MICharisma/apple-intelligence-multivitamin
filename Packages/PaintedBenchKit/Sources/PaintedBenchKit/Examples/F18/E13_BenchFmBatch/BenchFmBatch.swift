@@ -3,8 +3,8 @@ import MultivitaminSupport
 
 enum F18E13 {
     @MainActor static func run(_ input: LessonInput) async throws -> String {
-        // region: mktemp-1
-        // focus: mktemp -d
+        // region: batch-directory
+        // focus: work=$(mktemp -d)
         let part0 = #"""
         #!/bin/zsh
         set -eu
@@ -12,7 +12,7 @@ enum F18E13 {
         work=$(mktemp -d)
         print -r -- "Lesson files in $work"
         """#
-        // endregion: mktemp-1
+        // endregion: batch-directory
         // region: fm-respond-2
         // focus: for panel in
         let part1 = #"""
