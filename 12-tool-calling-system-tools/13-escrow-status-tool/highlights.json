@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "EscrowStatusTool.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 26,
+            "endLine": 17,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 22,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 19,
+            "endLine": 26,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "languagemodelerror-3",
+          "startLine": 40,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 32,
+            "endLine": 40,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

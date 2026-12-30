@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TbilisiQuinceIou.swift": {
+      "regions": [
+        {
+          "name": "appentity-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 33,
+            "endLine": 7,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 37,
+            "endLine": 8,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "providesdialog-3",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 68,
+            "endLine": 12,
+            "endColumn": 78
+          }
+        }
+      ]
+    }
+  }
+}

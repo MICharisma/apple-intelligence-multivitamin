@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "PartnerEvidenceSummarizer.swift": {
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 21,
+            "endLine": 17,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "languagemodelsession-2",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 41,
+            "endLine": 22,
+            "endColumn": 70
+          }
+        }
+      ]
+    }
+  }
+}

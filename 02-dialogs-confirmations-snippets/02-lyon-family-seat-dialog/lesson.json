@@ -1,0 +1,44 @@
+{
+  "title": "Lyon family seat dialog",
+  "source": "LyonFamilySeatDialog.swift",
+  "steps": [
+    {
+      "label": "Interpolate the contact into a localized success dialog",
+      "api": "IntentDialog",
+      "regions": [
+        {
+          "name": "intentdialog-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Request a restore from the local store only after an explicit action",
+      "api": "AppStore.sync()",
+      "regions": [
+        {
+          "name": "appstore-sync-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdialog-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the family product itself before promising a seat",
+      "api": "ProvidesDialog",
+      "regions": [
+        {
+          "name": "providesdialog-3",
+          "role": "primary"
+        },
+        {
+          "name": "appstore-sync-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Belém Christmas fulfillment skill",
+  "source": "BelemChristmasFulfillment.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Separate the two purchases",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check ownership before offering the pack",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Respect an unfinished checkout",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-4",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "RubricQueryMiss.swift": {
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 45,
+            "endLine": 13,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "entities-matching-2",
+          "startLine": 15,
+          "endLine": 16,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 47,
+            "endLine": 15,
+            "endColumn": 66
+          }
+        }
+      ]
+    }
+  }
+}

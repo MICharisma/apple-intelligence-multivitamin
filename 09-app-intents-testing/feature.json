@@ -1,0 +1,22 @@
+{
+  "feature": "app-intents-testing",
+  "title": "AppIntentsTesting for intents and queries",
+  "covers": [
+    "IntentDefinitions",
+    "makeIntent",
+    "run()",
+    "makeReference",
+    "AnyAppIntent",
+    "ResolvedIntentResult",
+    "EntityStringQuery",
+    "AnyAppEntity",
+    "AppIntentsTesting",
+    "XCUIApplication",
+    "allEntities()",
+    "AnyTransientAppEntity",
+    "suggestedEntities()",
+    "entities(matching:)",
+    "EntityQuery",
+    "entities(identifiers:)"
+  ]
+}

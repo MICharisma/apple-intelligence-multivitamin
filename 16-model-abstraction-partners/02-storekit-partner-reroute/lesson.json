@@ -1,0 +1,30 @@
+{
+  "title": "StoreKit partner reroute",
+  "source": "StorekitPartnerReroute.swift",
+  "steps": [
+    {
+      "label": "Allow the creative adapter to see just the fictional writing brief",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the purchase route behind the app’s local StoreKit review",
+      "api": "StoreKit",
+      "regions": [
+        {
+          "name": "storekit-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BelemPackSchema.swift": {
+      "regions": [
+        {
+          "name": "appentity-schema-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 19,
+            "endLine": 7,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "fileentityidentifier-2",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 13,
+            "endLine": 17,
+            "endColumn": 54
+          }
+        },
+        {
+          "name": "transferable-3",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 76,
+            "endLine": 35,
+            "endColumn": 93
+          }
+        }
+      ]
+    }
+  }
+}

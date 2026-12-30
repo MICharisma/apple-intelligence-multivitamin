@@ -1,0 +1,30 @@
+{
+  "title": "Seoul multi-chain bounty index",
+  "source": "SeoulBountySemantic.swift",
+  "steps": [
+    {
+      "label": "Gather the destination chains in the order of the split",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "State which rail holds funds and which rails receive legs",
+      "api": "contentDescription",
+      "regions": [
+        {
+          "name": "contentdescription-2",
+          "role": "primary"
+        },
+        {
+          "name": "indexedentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

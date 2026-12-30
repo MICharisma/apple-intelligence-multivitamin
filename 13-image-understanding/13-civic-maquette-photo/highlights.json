@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "CivicMaquettePhoto.swift": {
+      "regions": [
+        {
+          "name": "instructionsbuilder-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 56,
+            "endLine": 7,
+            "endColumn": 76
+          }
+        },
+        {
+          "name": "promptbuilder-2",
+          "startLine": 16,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 12,
+            "endLine": 17,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

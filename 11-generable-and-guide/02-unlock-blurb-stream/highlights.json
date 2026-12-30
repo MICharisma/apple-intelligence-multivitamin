@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "UnlockBlurbStream.swift": {
+      "regions": [
+        {
+          "name": "streamresponse-1",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 89,
+            "endLine": 14,
+            "endColumn": 117
+          }
+        },
+        {
+          "name": "partiallygenerated-2",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 23,
+            "endLine": 17,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

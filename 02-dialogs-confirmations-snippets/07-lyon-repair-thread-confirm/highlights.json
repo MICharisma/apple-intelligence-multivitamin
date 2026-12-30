@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "LyonRepairThreadConfirm.swift": {
+      "regions": [
+        {
+          "name": "requestconfirmation-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 70,
+            "endLine": 12,
+            "endColumn": 83
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 30,
+            "endLine": 14,
+            "endColumn": 59
+          }
+        }
+      ]
+    }
+  }
+}

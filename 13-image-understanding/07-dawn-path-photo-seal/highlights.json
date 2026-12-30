@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "DawnPathPhotoSeal.swift": {
+      "regions": [
+        {
+          "name": "generating-1",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 58,
+            "endLine": 16,
+            "endColumn": 83
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 103,
+            "endLine": 21,
+            "endColumn": 117
+          }
+        }
+      ]
+    }
+  }
+}

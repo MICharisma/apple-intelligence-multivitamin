@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "UnlockBlurbMetric.swift": {
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 23,
+            "endLine": 23,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "metric-2",
+          "startLine": 27,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 12,
+            "endLine": 28,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

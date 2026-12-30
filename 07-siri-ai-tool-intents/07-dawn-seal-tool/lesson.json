@@ -1,0 +1,30 @@
+{
+  "title": "Dawn seal tool",
+  "source": "DawnSealTool.swift",
+  "steps": [
+    {
+      "label": "Bring the evidence back into view before asking to seal",
+      "api": "IntentModes",
+      "regions": [
+        {
+          "name": "intentmodes-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Name the witness and require a human decision",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentmodes-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChiangMaiContextBudget.swift": {
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 31,
+            "endLine": 11,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "contextsize-2",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 14,
+            "endLine": 12,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

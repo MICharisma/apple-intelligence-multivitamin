@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "EntitlementGateTest.swift": {
+      "regions": [
+        {
+          "name": "entityquery-1",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 48,
+            "endLine": 13,
+            "endColumn": 99
+          }
+        },
+        {
+          "name": "run-2",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 38,
+            "endLine": 16,
+            "endColumn": 66
+          }
+        }
+      ]
+    }
+  }
+}

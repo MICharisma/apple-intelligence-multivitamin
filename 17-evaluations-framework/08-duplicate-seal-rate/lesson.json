@@ -1,0 +1,30 @@
+{
+  "title": "Duplicate seal rate",
+  "source": "DuplicateSealRate.swift",
+  "steps": [
+    {
+      "label": "Count issuing events on each recorded request for A-12",
+      "api": "ModelSubject",
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Retain the worst trace as well as the average",
+      "api": "MetricsAggregator",
+      "regions": [
+        {
+          "name": "metricsaggregator-2",
+          "role": "primary"
+        },
+        {
+          "name": "modelsubject-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

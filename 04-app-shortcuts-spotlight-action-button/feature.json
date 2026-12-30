@@ -1,0 +1,19 @@
+{
+  "feature": "app-shortcuts-spotlight-action-button",
+  "title": "AppShortcutsProvider, phrases, Spotlight, and Action Button",
+  "covers": [
+    "AppShortcutsProvider",
+    "AppShortcut",
+    "IntentCurrencyAmount",
+    "systemImageName",
+    "AppEnum",
+    "@Parameter",
+    "AppShortcutPhrase",
+    "AppEntity",
+    "suggestedEntities()",
+    "IntentDescription",
+    "ReturnsValue",
+    "ParameterSummary",
+    "requestConfirmation"
+  ]
+}

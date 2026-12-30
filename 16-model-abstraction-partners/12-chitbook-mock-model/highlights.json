@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitbookMockModel.swift": {
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "startLine": 5,
+          "endLine": 8,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 0,
+            "endLine": 5,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "languagemodelexecutor-2",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 18,
+            "endLine": 20,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

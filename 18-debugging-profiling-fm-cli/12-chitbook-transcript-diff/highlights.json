@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitbookTranscriptDiff.swift": {
+      "regions": [
+        {
+          "name": "transcript-1",
+          "startLine": 6,
+          "endLine": 11,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 14,
+            "endLine": 7,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "collectiondifference-2",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 57,
+            "endLine": 21,
+            "endColumn": 73
+          }
+        }
+      ]
+    }
+  }
+}

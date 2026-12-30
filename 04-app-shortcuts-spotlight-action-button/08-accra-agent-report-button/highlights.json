@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "AccraAgentReportButton.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 38,
+            "endLine": 8,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "suggestedentities-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 49,
+            "endLine": 11,
+            "endColumn": 68
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-08",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 20,
+            "endLine": 22,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoChitIndex.swift": {
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "startLine": 9,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 8,
+            "endLine": 10,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "hideinspotlight-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 32,
+            "endLine": 14,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "indexappentities-3",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 22,
+            "endLine": 25,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

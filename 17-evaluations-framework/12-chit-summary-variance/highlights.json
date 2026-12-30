@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitSummaryVariance.swift": {
+      "regions": [
+        {
+          "name": "arrayloader-1",
+          "startLine": 11,
+          "endLine": 14,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 39,
+            "endLine": 11,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "metricsaggregator-2",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 19,
+            "endLine": 24,
+            "endColumn": 34
+          }
+        }
+      ]
+    }
+  }
+}

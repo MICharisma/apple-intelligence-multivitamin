@@ -1,0 +1,30 @@
+{
+  "title": "Civic maquette photo",
+  "source": "CivicMaquettePhoto.swift",
+  "steps": [
+    {
+      "label": "Start from the same rubric the gallery uses in person",
+      "api": "InstructionsBuilder",
+      "regions": [
+        {
+          "name": "instructionsbuilder-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the installation view and its caption together",
+      "api": "PromptBuilder",
+      "regions": [
+        {
+          "name": "promptbuilder-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructionsbuilder-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

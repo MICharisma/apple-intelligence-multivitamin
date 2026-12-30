@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoChitEntity.swift": {
+      "regions": [
+        {
+          "name": "displayrepresentation-1",
+          "startLine": 10,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 39,
+            "endLine": 12,
+            "endColumn": 50
+          }
+        },
+        {
+          "name": "entityquery-2",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 8,
+            "endLine": 18,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "suggestedentities-3",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 21,
+            "endLine": 22,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

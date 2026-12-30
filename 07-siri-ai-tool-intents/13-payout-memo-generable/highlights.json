@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "PayoutMemoGenerable.swift": {
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 42,
+            "endLine": 9,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "appenum-2",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 44,
+            "endLine": 22,
+            "endColumn": 74
+          }
+        }
+      ]
+    }
+  }
+}

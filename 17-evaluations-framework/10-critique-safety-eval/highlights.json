@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "CritiqueSafetyEval.swift": {
+      "regions": [
+        {
+          "name": "evaluator-1",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 29,
+            "endLine": 20,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "evaluator-2",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 12,
+            "endLine": 24,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

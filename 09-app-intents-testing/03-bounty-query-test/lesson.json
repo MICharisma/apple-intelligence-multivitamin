@@ -1,0 +1,30 @@
+{
+  "title": "Bounty query by chain test",
+  "source": "BountyQueryTest.swift",
+  "steps": [
+    {
+      "label": "Search by the source rail and a word from the repair",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Assert the actual bounty identifier, not a localized title",
+      "api": "AnyAppEntity",
+      "regions": [
+        {
+          "name": "anyappentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

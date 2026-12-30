@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "HaarlemBiteTallyDialog.swift": {
+      "regions": [
+        {
+          "name": "mainactor-1",
+          "startLine": 10,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 34,
+            "endLine": 10,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "providesdialog-2",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 73,
+            "endLine": 14,
+            "endColumn": 87
+          }
+        }
+      ]
+    }
+  }
+}

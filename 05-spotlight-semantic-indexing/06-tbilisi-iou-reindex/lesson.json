@@ -1,0 +1,44 @@
+{
+  "title": "Tbilisi IOU reindex",
+  "source": "TbilisiIouReindex.swift",
+  "steps": [
+    {
+      "label": "Divide withdrawn slips from open IOUs in a single pass",
+      "api": "CSSearchableIndex",
+      "regions": [
+        {
+          "name": "cssearchableindex-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Drop the matching Tbilisi IDs without touching mill entries",
+      "api": "deleteAppEntities",
+      "regions": [
+        {
+          "name": "deleteappentities-2",
+          "role": "primary"
+        },
+        {
+          "name": "cssearchableindex-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Refresh the remaining print-room slips in one batch",
+      "api": "indexAppEntities",
+      "regions": [
+        {
+          "name": "indexappentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "deleteappentities-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

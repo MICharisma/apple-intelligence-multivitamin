@@ -1,0 +1,30 @@
+{
+  "title": "Vision evidence tool",
+  "source": "VisionEvidenceTool.swift",
+  "steps": [
+    {
+      "label": "Allow Vision to read a checklist tucked beside the path",
+      "api": "OCRTool",
+      "regions": [
+        {
+          "name": "ocrtool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Attach the selected evidence to this single question",
+      "api": "Attachment",
+      "regions": [
+        {
+          "name": "attachment-2",
+          "role": "primary"
+        },
+        {
+          "name": "ocrtool-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

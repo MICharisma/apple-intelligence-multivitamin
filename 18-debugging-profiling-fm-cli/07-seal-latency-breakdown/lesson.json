@@ -1,0 +1,30 @@
+{
+  "title": "Seal latency breakdown",
+  "source": "SealLatencyBreakdown.swift",
+  "steps": [
+    {
+      "label": "Time only the Vision pass on the chosen photo",
+      "api": "RecognizeTextRequest",
+      "regions": [
+        {
+          "name": "recognizetextrequest-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Begin the second measurement after text recognition",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "recognizetextrequest-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

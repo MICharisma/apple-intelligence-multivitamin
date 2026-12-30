@@ -1,0 +1,30 @@
+{
+  "title": "Comparison agent",
+  "source": "ComparisonAgent.swift",
+  "steps": [
+    {
+      "label": "Retain only the preceding prompt and answer between comparisons",
+      "api": "historyTransform",
+      "regions": [
+        {
+          "name": "historytransform-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reuse one bounded conversation for three successive submissions",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "historytransform-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Accra evidence index",
+  "source": "AccraEvidenceIndex.swift",
+  "steps": [
+    {
+      "label": "Give only the public drainage report a street description",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Refuse the other witness records even if the caller passes them",
+      "api": "hideInSpotlight",
+      "regions": [
+        {
+          "name": "hideinspotlight-2",
+          "role": "primary"
+        },
+        {
+          "name": "indexedentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

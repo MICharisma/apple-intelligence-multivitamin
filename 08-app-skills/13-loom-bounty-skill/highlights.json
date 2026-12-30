@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "LoomBountySkill.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 26,
+            "endLine": 23,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 17,
+            "endLine": 27,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 56,
+            "endLine": 28,
+            "endColumn": 70
+          }
+        }
+      ]
+    }
+  }
+}

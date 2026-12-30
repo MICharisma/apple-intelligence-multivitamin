@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SpotlightBountySearch.swift": {
+      "regions": [
+        {
+          "name": "corespotlightsource-1",
+          "startLine": 8,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 15,
+            "endLine": 9,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "spotlightsearchtool-2",
+          "startLine": 10,
+          "endLine": 12,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 22,
+            "endLine": 11,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

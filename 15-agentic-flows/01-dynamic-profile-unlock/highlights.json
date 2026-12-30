@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "DynamicProfileUnlock.swift": {
+      "regions": [
+        {
+          "name": "sessionpropertyentry-1",
+          "startLine": 6,
+          "endLine": 6,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 26,
+            "endLine": 6,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "dynamicprofile-2",
+          "startLine": 15,
+          "endLine": 21,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 8,
+            "endLine": 15,
+            "endColumn": 15
+          }
+        },
+        {
+          "name": "sessionproperty-3",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 8,
+            "endLine": 30,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

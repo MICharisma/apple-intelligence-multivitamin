@@ -1,0 +1,44 @@
+{
+  "title": "Accra silt-report certificate",
+  "source": "AccraSiltReportCert.swift",
+  "steps": [
+    {
+      "label": "Offer a fixed scale rather than a free-form verdict",
+      "api": "AppEnum",
+      "regions": [
+        {
+          "name": "appenum-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read back the grade before writing the register",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "appenum-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep a reference for a later correction",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-3",
+          "role": "primary"
+        },
+        {
+          "name": "requestconfirmation-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

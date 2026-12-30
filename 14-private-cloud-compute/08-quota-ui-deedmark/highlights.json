@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "QuotaUiDeedmark.swift": {
+      "regions": [
+        {
+          "name": "quotausage-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 8,
+            "endLine": 9,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "resetdate-2",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 26,
+            "endLine": 15,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

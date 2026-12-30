@@ -1,0 +1,30 @@
+{
+  "title": "La Paz tally enumerable",
+  "source": "LaPazTallyEnumerable.swift",
+  "steps": [
+    {
+      "label": "Reuse the same finite list for saved identifiers",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Name the three outstanding favors in the language of the stall",
+      "api": "EnumerableEntityQuery",
+      "regions": [
+        {
+          "name": "enumerableentityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

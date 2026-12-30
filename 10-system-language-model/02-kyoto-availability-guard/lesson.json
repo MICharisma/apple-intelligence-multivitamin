@@ -1,0 +1,44 @@
+{
+  "title": "Kyoto availability guard",
+  "source": "KyotoAvailabilityGuard.swift",
+  "steps": [
+    {
+      "label": "Ask the system before creating the generation session",
+      "api": "SystemLanguageModel",
+      "regions": [
+        {
+          "name": "systemlanguagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Rewrite the shelf label only on a ready device",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "systemlanguagemodel-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish a download in progress from a disabled feature",
+      "api": "Availability",
+      "regions": [
+        {
+          "name": "availability-3",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

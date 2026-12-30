@@ -1,0 +1,30 @@
+{
+  "title": "Deep critique on PCC",
+  "source": "DeepCritiquePcc.swift",
+  "steps": [
+    {
+      "label": "Keep the stable rubric in the instructions and the proof book in the prompt",
+      "api": "Instructions",
+      "regions": [
+        {
+          "name": "instructions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask for a close reading of the exceptional fourth trial",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "TallyRewriteGenerable.swift": {
+      "regions": [
+        {
+          "name": "guide-1",
+          "startLine": 7,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 4,
+            "endLine": 8,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 14,
+            "endLine": 17,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

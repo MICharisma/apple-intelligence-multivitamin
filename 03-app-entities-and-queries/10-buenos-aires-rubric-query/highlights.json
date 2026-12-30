@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BuenosAiresRubricQuery.swift": {
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "startLine": 23,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 41,
+            "endLine": 24,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "sorted-2",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 10,
+            "endLine": 27,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

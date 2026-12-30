@@ -1,0 +1,30 @@
+{
+  "title": "Deedmark→Hashpurse multi-chain seal",
+  "source": "DeedmarkToHashpurseSeal.swift",
+  "steps": [
+    {
+      "label": "Bind the handoff to the unrevoked blade inspection",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Preserve the two separate Solana destinations",
+      "api": "Codable",
+      "regions": [
+        {
+          "name": "codable-2",
+          "role": "primary"
+        },
+        {
+          "name": "transferable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

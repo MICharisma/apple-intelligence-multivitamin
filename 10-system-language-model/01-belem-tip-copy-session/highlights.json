@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BelemTipCopySession.swift": {
+      "regions": [
+        {
+          "name": "instructions-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 20,
+            "endLine": 8,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "languagemodelsession-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 57,
+            "endLine": 11,
+            "endColumn": 76
+          }
+        },
+        {
+          "name": "respond-to-3",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 49,
+            "endLine": 15,
+            "endColumn": 59
+          }
+        }
+      ]
+    }
+  }
+}

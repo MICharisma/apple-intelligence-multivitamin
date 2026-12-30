@@ -1,0 +1,30 @@
+{
+  "title": "Evidence bundle schema",
+  "source": "EvidenceBundleSchema.swift",
+  "steps": [
+    {
+      "label": "Reduce the private thread to an agreed fact and witness count",
+      "api": "Codable",
+      "regions": [
+        {
+          "name": "codable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Send a review copy to another volunteer without the original messages",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "codable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

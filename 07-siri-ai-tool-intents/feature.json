@@ -1,0 +1,19 @@
+{
+  "feature": "siri-ai-tool-intents",
+  "title": "Siri AI tool intents and generable / transient entities",
+  "covers": [
+    "@AppIntent(.tool)",
+    "IntentDescription",
+    "requestConfirmation",
+    "visibility",
+    "TransientAppEntity",
+    "@Parameter",
+    "AppEntity",
+    "ReturnsValue",
+    "@AppEntity(.generable)",
+    "IntentModes",
+    "@Property",
+    "isDiscoverable",
+    "AppEnum"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "PosterSeriesTriptych.swift": {
+      "regions": [
+        {
+          "name": "guide-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 11,
+            "endLine": 7,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "attachment-label-2",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 33,
+            "endLine": 17,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "generable-3",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 14,
+            "endLine": 21,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Haarlem tally phrases",
+  "source": "HaarlemTallyPhrases.swift",
+  "steps": [
+    {
+      "label": "Collect English and Dutch requests in a single provider",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-12",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the spoken action’s full title behind the tile",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "appshortcutsprovider-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-12",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Follow the Dutch phrase back to the current balance",
+      "api": "AppShortcutPhrase",
+      "regions": [
+        {
+          "name": "appshortcutphrase-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcutsprovider-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

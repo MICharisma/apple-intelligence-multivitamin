@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "AccraRevokeSealDialog.swift": {
+      "regions": [
+        {
+          "name": "isdiscoverable-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 15,
+            "endLine": 7,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "confirmationactionname-2",
+          "startLine": 12,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 66,
+            "endLine": 14,
+            "endColumn": 83
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 96,
+            "endLine": 16,
+            "endColumn": 106
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Palermo poster onscreen",
+  "source": "PalermoPosterOnscreen.swift",
+  "steps": [
+    {
+      "label": "Make the visible PDF page resolve to the Palermo work",
+      "api": "appEntityUIElements",
+      "regions": [
+        {
+          "name": "appentityuielements-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Draw the proof into a single in-memory PDF page",
+      "api": "ImageRenderer",
+      "regions": [
+        {
+          "name": "imagerenderer-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentityuielements-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Continue the critique with the visible poster already selected",
+      "api": "AppIntent",
+      "regions": [
+        {
+          "name": "appintent-3",
+          "role": "primary"
+        },
+        {
+          "name": "imagerenderer-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

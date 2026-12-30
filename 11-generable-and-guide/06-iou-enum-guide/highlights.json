@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "IouEnumGuide.swift": {
+      "regions": [
+        {
+          "name": "generable-1",
+          "startLine": 5,
+          "endLine": 9,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 11,
+            "endLine": 5,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "guide-2",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 29,
+            "endLine": 13,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SealCeremonyAgent.swift": {
+      "regions": [
+        {
+          "name": "lessoninput-confirm-1",
+          "startLine": 28,
+          "endLine": 30,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 14,
+            "endLine": 28,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "tool-2",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 19,
+            "endLine": 31,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

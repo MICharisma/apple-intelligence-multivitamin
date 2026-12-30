@@ -1,0 +1,44 @@
+{
+  "title": "DynamicProfile unlock agent",
+  "source": "DynamicProfileUnlock.swift",
+  "steps": [
+    {
+      "label": "Give this session its own editorial phase",
+      "api": "@SessionPropertyEntry",
+      "regions": [
+        {
+          "name": "sessionpropertyentry-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Choose the model and instructions together",
+      "api": "DynamicProfile",
+      "regions": [
+        {
+          "name": "dynamicprofile-2",
+          "role": "primary"
+        },
+        {
+          "name": "sessionpropertyentry-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Retain the chosen topic while changing the active profile",
+      "api": "SessionProperty",
+      "regions": [
+        {
+          "name": "sessionproperty-3",
+          "role": "primary"
+        },
+        {
+          "name": "dynamicprofile-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

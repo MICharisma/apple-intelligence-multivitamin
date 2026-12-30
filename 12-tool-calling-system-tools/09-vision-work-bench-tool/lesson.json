@@ -1,0 +1,30 @@
+{
+  "title": "Vision work bench tool",
+  "source": "VisionWorkBenchTool.swift",
+  "steps": [
+    {
+      "label": "Reject inventory numbers that the bench does not recognize",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Offer the system text reader alongside the gallery’s own catalog",
+      "api": "OCRTool",
+      "regions": [
+        {
+          "name": "ocrtool-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

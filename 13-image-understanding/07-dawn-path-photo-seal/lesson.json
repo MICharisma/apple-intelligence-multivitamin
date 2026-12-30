@@ -1,0 +1,30 @@
+{
+  "title": "Dawn path photo seal",
+  "source": "DawnPathPhotoSeal.swift",
+  "steps": [
+    {
+      "label": "Reserve a place for uncertainty in the certificate",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the unverified part in the draft shown to the witness",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "generating-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

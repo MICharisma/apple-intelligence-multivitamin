@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "CapeTownPatronStringQuery.swift": {
+      "regions": [
+        {
+          "name": "displayrepresentation-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 80,
+            "endLine": 11,
+            "endColumn": 89
+          }
+        },
+        {
+          "name": "entitystringquery-2",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 9,
+            "endLine": 22,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "localizedstandardcontains-3",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 37,
+            "endLine": 26,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

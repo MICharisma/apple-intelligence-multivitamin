@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ArequipaKiloCreditSnippet.swift": {
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "startLine": 14,
+          "endLine": 17,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 53,
+            "endLine": 15,
+            "endColumn": 71
+          }
+        },
+        {
+          "name": "result-value-snippetintent-2",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 23,
+            "endLine": 25,
+            "endColumn": 67
+          }
+        }
+      ]
+    }
+  }
+}

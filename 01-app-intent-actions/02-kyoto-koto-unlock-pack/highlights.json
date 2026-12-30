@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "KyotoKotoUnlockPack.swift": {
+      "regions": [
+        {
+          "name": "product-purchaseerror-1",
+          "startLine": 12,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 8,
+            "endLine": 13,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "perform-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 37,
+            "endLine": 19,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "catch-3",
+          "startLine": 24,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 26,
+            "endLine": 24,
+            "endColumn": 50
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "LanguageModel protocol tip desk",
+  "source": "LanguageModelProtocolTip.swift",
+  "steps": [
+    {
+      "label": "Bind the backend once and reuse the same copy rules",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put the counter’s house style in the factory",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

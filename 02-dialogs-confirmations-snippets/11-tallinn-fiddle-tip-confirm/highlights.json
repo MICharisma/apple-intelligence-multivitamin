@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TallinnFiddleTipConfirm.swift": {
+      "regions": [
+        {
+          "name": "localizedstringresource-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 49,
+            "endLine": 9,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "confirmationactionname-2",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 38,
+            "endLine": 14,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 38,
+            "endLine": 16,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

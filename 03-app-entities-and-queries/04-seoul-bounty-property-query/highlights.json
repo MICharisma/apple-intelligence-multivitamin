@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "SeoulBountyPropertyQuery.swift": {
+      "regions": [
+        {
+          "name": "entitypropertyquery-1",
+          "startLine": 37,
+          "endLine": 37,
+          "focus": {
+            "startLine": 37,
+            "startColumn": 44,
+            "endLine": 37,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "greaterthancomparator-2",
+          "startLine": 38,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 45,
+            "endLine": 38,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "comparatormode-3",
+          "startLine": 57,
+          "endLine": 57,
+          "focus": {
+            "startLine": 57,
+            "startColumn": 37,
+            "endLine": 57,
+            "endColumn": 49
+          }
+        }
+      ]
+    }
+  }
+}

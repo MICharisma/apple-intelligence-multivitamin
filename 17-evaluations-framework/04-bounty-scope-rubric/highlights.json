@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BountyScopeRubric.swift": {
+      "regions": [
+        {
+          "name": "evaluator-1",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 58,
+            "endLine": 20,
+            "endColumn": 68
+          }
+        },
+        {
+          "name": "metric-2",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 23,
+            "endLine": 24,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

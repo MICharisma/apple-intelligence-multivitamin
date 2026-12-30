@@ -1,0 +1,30 @@
+{
+  "title": "Still-house chalk tally",
+  "source": "StillHouseChalk.swift",
+  "steps": [
+    {
+      "label": "Keep each readable line as its own draft",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Drop erased or unnamed shifts without posting the others",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "generating-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

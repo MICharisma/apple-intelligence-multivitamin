@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "FiddleAtelierReceipt.swift": {
+      "regions": [
+        {
+          "name": "attachment-label-1",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 48,
+            "endLine": 13,
+            "endColumn": 70
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 20,
+            "endLine": 18,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

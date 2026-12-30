@@ -1,0 +1,30 @@
+{
+  "title": "Bench on-device vs PCC",
+  "source": "BenchOnddeviceVsPcc.swift",
+  "steps": [
+    {
+      "label": "Use one prompt and one schema in independent sessions",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Include differences of exactly five points in the agreed range",
+      "api": "Metric",
+      "regions": [
+        {
+          "name": "metric-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

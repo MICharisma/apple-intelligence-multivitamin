@@ -1,0 +1,44 @@
+{
+  "title": "Reykjavík Action Button Base bounty",
+  "source": "ReykjavikActionButtonBounty.swift",
+  "steps": [
+    {
+      "label": "Point the Action Button shortcut at the posting intent",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-03",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the turbine shortcut independent of the last open composer",
+      "api": "AppEnum",
+      "regions": [
+        {
+          "name": "appenum-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-03",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Verify the default against the escrow fixture",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-2",
+          "role": "primary"
+        },
+        {
+          "name": "appenum-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BergenEntitlementProperty.swift": {
+      "regions": [
+        {
+          "name": "equaltocomparator-1",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 50,
+            "endLine": 18,
+            "endColumn": 74
+          }
+        },
+        {
+          "name": "entitypropertyquery-2",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 8,
+            "endLine": 24,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "comparatormode-3",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 43,
+            "endLine": 34,
+            "endColumn": 57
+          }
+        }
+      ]
+    }
+  }
+}

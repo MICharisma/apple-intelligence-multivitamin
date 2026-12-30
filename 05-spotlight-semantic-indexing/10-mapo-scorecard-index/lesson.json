@@ -1,0 +1,30 @@
+{
+  "title": "Mapo scorecard index",
+  "source": "MapoScorecardIndex.swift",
+  "steps": [
+    {
+      "label": "Pair the rubric and marks without including a private note",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the latest critique by work ID",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "indexedentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Festival cross-chain tip-out skill",
+  "source": "FestivalTipOutSkill.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Look up the recorded state first",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep a partial release visibly pending",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

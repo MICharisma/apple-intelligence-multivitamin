@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "EntitlementLookupTool.swift": {
+      "regions": [
+        {
+          "name": "tool-1",
+          "startLine": 5,
+          "endLine": 5,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 7,
+            "endLine": 5,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "tool-call-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 8,
+            "endLine": 14,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "languagemodelsession-3",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 74,
+            "endLine": 23,
+            "endColumn": 102
+          }
+        }
+      ]
+    }
+  }
+}

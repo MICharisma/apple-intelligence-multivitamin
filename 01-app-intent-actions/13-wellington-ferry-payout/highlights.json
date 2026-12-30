@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "WellingtonFerryPayout.swift": {
+      "regions": [
+        {
+          "name": "mainactor-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 4,
+            "endLine": 8,
+            "endColumn": 14
+          }
+        },
+        {
+          "name": "requestconfirmation-2",
+          "startLine": 10,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 68,
+            "endLine": 10,
+            "endColumn": 85
+          }
+        },
+        {
+          "name": "providesdialog-3",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 38,
+            "endLine": 13,
+            "endColumn": 76
+          }
+        }
+      ]
+    }
+  }
+}

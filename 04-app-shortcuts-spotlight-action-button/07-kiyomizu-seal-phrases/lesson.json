@@ -1,0 +1,44 @@
+{
+  "title": "Kiyomizu seal phrases",
+  "source": "KiyomizuSealPhrases.swift",
+  "steps": [
+    {
+      "label": "Let the app name fall naturally in the middle of the request",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-07",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reuse the guarded seal action",
+      "api": "AppShortcutPhrase",
+      "regions": [
+        {
+          "name": "appshortcutphrase-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-07",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show which checklist the spoken shortcut expects",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcutphrase-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

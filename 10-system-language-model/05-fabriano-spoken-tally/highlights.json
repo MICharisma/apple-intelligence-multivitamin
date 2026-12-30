@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoSpokenTally.swift": {
+      "regions": [
+        {
+          "name": "languagemodelsession-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 50,
+            "endLine": 7,
+            "endColumn": 72
+          }
+        },
+        {
+          "name": "respond-to-2",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 35,
+            "endLine": 9,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

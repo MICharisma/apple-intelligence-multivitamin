@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "KiyomizuDawnSeal.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 40,
+            "endLine": 8,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 31,
+            "endLine": 11,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "result-value-dialog-3",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 30,
+            "endLine": 15,
+            "endColumn": 59
+          }
+        }
+      ]
+    }
+  }
+}

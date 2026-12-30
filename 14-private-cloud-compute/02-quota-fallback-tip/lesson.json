@@ -1,0 +1,30 @@
+{
+  "title": "Quota fallback tip copy",
+  "source": "QuotaFallbackTip.swift",
+  "steps": [
+    {
+      "label": "Route only a quota failure to the smaller copy desk",
+      "api": "quotaLimitReached",
+      "regions": [
+        {
+          "name": "quotalimitreached-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Start a fresh local session with the original short request",
+      "api": "SystemLanguageModel",
+      "regions": [
+        {
+          "name": "systemlanguagemodel-2",
+          "role": "primary"
+        },
+        {
+          "name": "quotalimitreached-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

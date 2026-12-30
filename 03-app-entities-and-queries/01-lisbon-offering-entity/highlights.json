@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "LisbonOfferingEntity.swift": {
+      "regions": [
+        {
+          "name": "appentity-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 15,
+            "endLine": 7,
+            "endColumn": 45
+          }
+        },
+        {
+          "name": "entityquery-2",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 8,
+            "endLine": 22,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "suggestedentities-3",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 9,
+            "endLine": 28,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

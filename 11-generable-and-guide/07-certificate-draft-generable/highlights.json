@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "CertificateDraftGenerable.swift": {
+      "regions": [
+        {
+          "name": "generable-1",
+          "startLine": 7,
+          "endLine": 11,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 15,
+            "endLine": 7,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "generating-2",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 74,
+            "endLine": 18,
+            "endColumn": 110
+          }
+        }
+      ]
+    }
+  }
+}

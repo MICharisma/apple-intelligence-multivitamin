@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "GuildShelfPhotoUnlock.swift": {
+      "regions": [
+        {
+          "name": "languagemodelcapabilities-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 24,
+            "endLine": 7,
+            "endColumn": 43
+          }
+        },
+        {
+          "name": "attachment-2",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 12,
+            "endLine": 13,
+            "endColumn": 29
+          }
+        }
+      ]
+    }
+  }
+}

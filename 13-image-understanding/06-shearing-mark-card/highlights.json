@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ShearingMarkCard.swift": {
+      "regions": [
+        {
+          "name": "attachment-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 52,
+            "endLine": 12,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 19,
+          "endLine": 21,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 76,
+            "endLine": 19,
+            "endColumn": 99
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Tbilisi quince IOU",
+  "source": "TbilisiQuinceIou.swift",
+  "steps": [
+    {
+      "label": "Resolve the printer by identity, even with a folded name",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Make the slip’s margin note optional",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Record one hour and speak the resulting balance",
+      "api": "ProvidesDialog",
+      "regions": [
+        {
+          "name": "providesdialog-3",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

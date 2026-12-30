@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TipCopyDataset.swift": {
+      "regions": [
+        {
+          "name": "arrayloader-1",
+          "startLine": 11,
+          "endLine": 15,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 17,
+            "endLine": 11,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "evaluator-2",
+          "startLine": 24,
+          "endLine": 29,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 8,
+            "endLine": 24,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "evaluates-3",
+          "startLine": 38,
+          "endLine": 42,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 6,
+            "endLine": 38,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

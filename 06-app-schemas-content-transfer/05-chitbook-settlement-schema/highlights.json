@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitbookSettlementSchema.swift": {
+      "regions": [
+        {
+          "name": "proxyrepresentation-1",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 8,
+            "endLine": 13,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "draggable-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 80,
+            "endLine": 19,
+            "endColumn": 95
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "HonorariumToDeedmarkEntitlement.swift": {
+      "regions": [
+        {
+          "name": "storekit-1",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 14,
+            "endLine": 13,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "intentfile-2",
+          "startLine": 22,
+          "endLine": 23,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 84,
+            "endLine": 22,
+            "endColumn": 95
+          }
+        }
+      ]
+    }
+  }
+}

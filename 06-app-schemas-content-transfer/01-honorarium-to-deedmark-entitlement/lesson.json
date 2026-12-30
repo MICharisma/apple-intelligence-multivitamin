@@ -1,0 +1,30 @@
+{
+  "title": "Honorarium→Deedmark entitlement proof",
+  "source": "HonorariumToDeedmarkEntitlement.swift",
+  "steps": [
+    {
+      "label": "Require the current mold right, excluding the kiln tip",
+      "api": "StoreKit",
+      "regions": [
+        {
+          "name": "storekit-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Pass the reference to Shortcuts without exposing a transaction",
+      "api": "IntentFile",
+      "regions": [
+        {
+          "name": "intentfile-2",
+          "role": "primary"
+        },
+        {
+          "name": "storekit-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

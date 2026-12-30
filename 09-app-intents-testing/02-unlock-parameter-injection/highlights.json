@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "UnlockParameterInjection.swift": {
+      "regions": [
+        {
+          "name": "makereference-1",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 51,
+            "endLine": 13,
+            "endColumn": 82
+          }
+        },
+        {
+          "name": "anyappintent-2",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 8,
+            "endLine": 15,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "resolvedintentresult-3",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 27,
+            "endLine": 17,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

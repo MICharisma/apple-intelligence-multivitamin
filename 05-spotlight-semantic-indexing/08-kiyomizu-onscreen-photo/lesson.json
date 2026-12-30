@@ -1,0 +1,30 @@
+{
+  "title": "Kiyomizu onscreen photo awareness",
+  "source": "KiyomizuOnscreenPhoto.swift",
+  "steps": [
+    {
+      "label": "Connect the visible image to the checklist, never to its bytes",
+      "api": "appEntityIdentifier",
+      "regions": [
+        {
+          "name": "appentityidentifier-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read only the chosen photograph into the review",
+      "api": "loadTransferable",
+      "regions": [
+        {
+          "name": "loadtransferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentityidentifier-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

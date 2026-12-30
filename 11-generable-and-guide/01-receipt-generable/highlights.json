@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ReceiptGenerable.swift": {
+      "regions": [
+        {
+          "name": "generable-1",
+          "startLine": 5,
+          "endLine": 5,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 0,
+            "endLine": 5,
+            "endColumn": 10
+          }
+        },
+        {
+          "name": "guide-2",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 60,
+            "endLine": 7,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "generating-3",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 91,
+            "endLine": 17,
+            "endColumn": 118
+          }
+        }
+      ]
+    }
+  }
+}

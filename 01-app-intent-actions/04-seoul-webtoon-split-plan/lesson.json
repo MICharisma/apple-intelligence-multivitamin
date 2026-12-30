@@ -1,0 +1,44 @@
+{
+  "title": "Seoul cross-chain split plan",
+  "source": "SeoulWebtoonSplitPlan.swift",
+  "steps": [
+    {
+      "label": "Keep the address, units and fee visible together",
+      "api": "DisplayRepresentation",
+      "regions": [
+        {
+          "name": "displayrepresentation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Accept three destinations in one request",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "displayrepresentation-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Reject a repeated destination before drafting the split",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-3",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

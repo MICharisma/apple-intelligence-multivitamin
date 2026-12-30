@@ -1,0 +1,44 @@
+{
+  "title": "Kyoto unlock Spotlight",
+  "source": "KyotoUnlockSpotlight.swift",
+  "steps": [
+    {
+      "label": "Keep the searchable title short enough for a tile",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-02",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the longer action name available to the person reviewing the unlock",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-02",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check the destination before showing the local purchase dialog",
+      "api": "systemImageName",
+      "regions": [
+        {
+          "name": "systemimagename-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcut-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

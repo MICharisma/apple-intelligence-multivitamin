@@ -1,0 +1,30 @@
+{
+  "title": "Accra availability unavailable UI",
+  "source": "AccraAvailabilityUnavailableUi.swift",
+  "steps": [
+    {
+      "label": "Preserve the original record when the device cannot run the model",
+      "api": "Availability",
+      "regions": [
+        {
+          "name": "availability-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the original alongside the generated checklist",
+      "api": "respond(to:)",
+      "regions": [
+        {
+          "name": "respond-to-2",
+          "role": "primary"
+        },
+        {
+          "name": "availability-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

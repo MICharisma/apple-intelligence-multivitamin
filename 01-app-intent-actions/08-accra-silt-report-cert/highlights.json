@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "AccraSiltReportCert.swift": {
+      "regions": [
+        {
+          "name": "appenum-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 55,
+            "endLine": 8,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "requestconfirmation-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 90,
+            "endLine": 11,
+            "endColumn": 104
+          }
+        },
+        {
+          "name": "returnsvalue-3",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 15,
+            "endLine": 13,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

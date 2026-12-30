@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BountyRiskPartial.swift": {
+      "regions": [
+        {
+          "name": "streamresponse-1",
+          "startLine": 15,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 57,
+            "endLine": 16,
+            "endColumn": 71
+          }
+        },
+        {
+          "name": "partiallygenerated-2",
+          "startLine": 20,
+          "endLine": 22,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 27,
+            "endLine": 20,
+            "endColumn": 50
+          }
+        }
+      ]
+    }
+  }
+}

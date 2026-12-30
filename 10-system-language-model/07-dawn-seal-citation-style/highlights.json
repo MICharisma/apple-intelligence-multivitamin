@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "DawnSealCitationStyle.swift": {
+      "regions": [
+        {
+          "name": "instructions-1",
+          "startLine": 7,
+          "endLine": 12,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 8,
+            "endLine": 7,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "prompt-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 50,
+            "endLine": 14,
+            "endColumn": 80
+          }
+        }
+      ]
+    }
+  }
+}

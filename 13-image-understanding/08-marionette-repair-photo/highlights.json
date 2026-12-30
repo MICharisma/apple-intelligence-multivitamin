@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "MarionetteRepairPhoto.swift": {
+      "regions": [
+        {
+          "name": "attachment-label-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 50,
+            "endLine": 8,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "attachment-label-2",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 53,
+            "endLine": 9,
+            "endColumn": 69
+          }
+        }
+      ]
+    }
+  }
+}

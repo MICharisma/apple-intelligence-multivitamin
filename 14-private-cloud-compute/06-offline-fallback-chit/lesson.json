@@ -1,0 +1,30 @@
+{
+  "title": "Offline fallback chit",
+  "source": "OfflineFallbackChit.swift",
+  "steps": [
+    {
+      "label": "Avoid a cloud request when the system already knows it is unavailable",
+      "api": "isAvailable",
+      "regions": [
+        {
+          "name": "isavailable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Recover if the connection goes away after the availability check",
+      "api": "networkFailure",
+      "regions": [
+        {
+          "name": "networkfailure-2",
+          "role": "primary"
+        },
+        {
+          "name": "isavailable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "DraftCertificateTransient.swift": {
+      "regions": [
+        {
+          "name": "transientappentity-1",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 55,
+            "endLine": 19,
+            "endColumn": 82
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 32,
+          "endLine": 32,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 43,
+            "endLine": 32,
+            "endColumn": 67
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 35,
+          "endLine": 36,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 89,
+            "endLine": 35,
+            "endColumn": 102
+          }
+        }
+      ]
+    }
+  }
+}

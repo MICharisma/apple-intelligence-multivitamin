@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "IouDraftGenerableEntity.swift": {
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "startLine": 6,
+          "endLine": 6,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 11,
+            "endLine": 6,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 39,
+            "endLine": 19,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "transientappentity-3",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 14,
+            "endLine": 22,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

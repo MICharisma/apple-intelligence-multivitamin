@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "CapeTownEntitlementIndex.swift": {
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 8,
+            "endLine": 11,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "deleteappentities-2",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 46,
+            "endLine": 22,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "indexappentities-3",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 42,
+            "endLine": 25,
+            "endColumn": 68
+          }
+        }
+      ]
+    }
+  }
+}

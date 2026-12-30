@@ -1,0 +1,30 @@
+{
+  "title": "Wellington evidence enumerable",
+  "source": "WellingtonEvidenceEnumerable.swift",
+  "steps": [
+    {
+      "label": "Translate each evidence source into a spoken category",
+      "api": "AppEnum",
+      "regions": [
+        {
+          "name": "appenum-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Expose the small evidence drawer to the picker",
+      "api": "EnumerableEntityQuery",
+      "regions": [
+        {
+          "name": "enumerableentityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "appenum-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

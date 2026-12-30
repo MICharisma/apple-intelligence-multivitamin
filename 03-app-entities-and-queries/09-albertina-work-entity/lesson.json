@@ -1,0 +1,44 @@
+{
+  "title": "Albertina work entity",
+  "source": "AlbertinaWorkEntity.swift",
+  "steps": [
+    {
+      "label": "Use the museum’s accession number across launches",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Build the lookup once for the entire request",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Skip retired works and preserve the curator’s order",
+      "api": "compactMap",
+      "regions": [
+        {
+          "name": "compactmap-3",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

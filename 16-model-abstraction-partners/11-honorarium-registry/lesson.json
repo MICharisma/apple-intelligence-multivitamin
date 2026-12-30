@@ -1,0 +1,44 @@
+{
+  "title": "Honorarium model registry",
+  "source": "HonorariumRegistry.swift",
+  "steps": [
+    {
+      "label": "Serialize changes to the listening room’s model preference",
+      "api": "actor",
+      "regions": [
+        {
+          "name": "actor-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve a preview first and check local availability only when needed",
+      "api": "any LanguageModel",
+      "regions": [
+        {
+          "name": "any-languagemodel-2",
+          "role": "primary"
+        },
+        {
+          "name": "actor-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Offer the prepared line when a live welcome is declined",
+      "api": "LanguageModelError.refusal",
+      "regions": [
+        {
+          "name": "decline",
+          "role": "primary"
+        },
+        {
+          "name": "any-languagemodel-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

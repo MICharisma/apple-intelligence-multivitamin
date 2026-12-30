@@ -1,0 +1,30 @@
+{
+  "title": "Cross-chain bounty risk partial",
+  "source": "BountyRiskPartial.swift",
+  "steps": [
+    {
+      "label": "Start a structured stream for the firmware review",
+      "api": "streamResponse",
+      "regions": [
+        {
+          "name": "streamresponse-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep a missing rail visibly unresolved while the stream is still open",
+      "api": "PartiallyGenerated",
+      "regions": [
+        {
+          "name": "partiallygenerated-2",
+          "role": "primary"
+        },
+        {
+          "name": "streamresponse-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

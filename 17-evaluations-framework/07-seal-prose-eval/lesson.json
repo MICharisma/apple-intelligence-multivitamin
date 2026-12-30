@@ -1,0 +1,30 @@
+{
+  "title": "Seal prose eval",
+  "source": "SealProseEval.swift",
+  "steps": [
+    {
+      "label": "Preserve a blank witness slot when loading the three recorded drafts",
+      "api": "ModelSample",
+      "regions": [
+        {
+          "name": "modelsample-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Require a named witness in addition to the photo and deed",
+      "api": "Metric",
+      "regions": [
+        {
+          "name": "metric-2",
+          "role": "primary"
+        },
+        {
+          "name": "modelsample-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

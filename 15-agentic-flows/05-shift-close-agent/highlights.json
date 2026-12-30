@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ShiftCloseAgent.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 72,
+            "endLine": 21,
+            "endColumn": 94
+          }
+        },
+        {
+          "name": "languagemodelsession-2",
+          "startLine": 38,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 73,
+            "endLine": 38,
+            "endColumn": 91
+          }
+        },
+        {
+          "name": "tool-call-3",
+          "startLine": 40,
+          "endLine": 41,
+          "focus": {
+            "startLine": 41,
+            "startColumn": 25,
+            "endLine": 41,
+            "endColumn": 64
+          }
+        }
+      ]
+    }
+  }
+}

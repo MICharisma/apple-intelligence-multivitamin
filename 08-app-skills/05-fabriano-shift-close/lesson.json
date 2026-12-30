@@ -1,0 +1,58 @@
+{
+  "title": "Fabriano shift-close skill",
+  "source": "FabrianoShiftClose.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Name the unit before writing",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep a repeated request read-only",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Match only an existing pair",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-4",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

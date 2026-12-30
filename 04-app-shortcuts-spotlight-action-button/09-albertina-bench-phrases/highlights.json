@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "AlbertinaBenchPhrases.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 37,
+            "endLine": 9,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "appentity-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 38,
+            "endLine": 12,
+            "endColumn": 47
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-09",
+          "startLine": 23,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 27,
+            "endLine": 25,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "KiyomizuOnscreenPhoto.swift": {
+      "regions": [
+        {
+          "name": "appentityidentifier-1",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 41,
+            "endLine": 19,
+            "endColumn": 72
+          }
+        },
+        {
+          "name": "loadtransferable-2",
+          "startLine": 29,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 53,
+            "endLine": 29,
+            "endColumn": 86
+          }
+        }
+      ]
+    }
+  }
+}

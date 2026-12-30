@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FestivalTipOutSkill.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 26,
+            "endLine": 24,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 17,
+            "endLine": 28,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 100,
+            "endLine": 29,
+            "endColumn": 114
+          }
+        }
+      ]
+    }
+  }
+}

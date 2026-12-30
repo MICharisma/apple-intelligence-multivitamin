@@ -1,0 +1,15 @@
+{
+  "feature": "generable-and-guide",
+  "title": "@Generable and @Guide structured output and streaming partials",
+  "covers": [
+    "@Generable",
+    "@Guide",
+    "generating:",
+    "streamResponse",
+    "PartiallyGenerated",
+    "Generable",
+    "ResponseStream",
+    "Set",
+    "sorted"
+  ]
+}

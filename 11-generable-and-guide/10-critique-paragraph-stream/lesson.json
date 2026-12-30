@@ -1,0 +1,30 @@
+{
+  "title": "Critique paragraph stream",
+  "source": "CritiqueParagraphStream.swift",
+  "steps": [
+    {
+      "label": "Start a plain-text critique rather than opening a score form",
+      "api": "streamResponse",
+      "regions": [
+        {
+          "name": "streamresponse-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Replace the previous cumulative string instead of appending repeated prefixes",
+      "api": "ResponseStream",
+      "regions": [
+        {
+          "name": "responsestream-2",
+          "role": "primary"
+        },
+        {
+          "name": "streamresponse-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

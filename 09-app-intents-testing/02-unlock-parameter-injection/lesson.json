@@ -1,0 +1,44 @@
+{
+  "title": "Unlock parameter injection",
+  "source": "UnlockParameterInjection.swift",
+  "steps": [
+    {
+      "label": "Make a reference with the real local product identifier",
+      "api": "makeReference",
+      "regions": [
+        {
+          "name": "makereference-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Inject the entity after constructing the type-erased intent",
+      "api": "AnyAppIntent",
+      "regions": [
+        {
+          "name": "anyappintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "makereference-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Confirm the target resolved the pack into its own domain",
+      "api": "ResolvedIntentResult",
+      "regions": [
+        {
+          "name": "resolvedintentresult-3",
+          "role": "primary"
+        },
+        {
+          "name": "anyappintent-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

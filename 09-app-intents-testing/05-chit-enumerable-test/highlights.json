@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ChitEnumerableTest.swift": {
+      "regions": [
+        {
+          "name": "intentdefinitions-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 31,
+            "endLine": 12,
+            "endColumn": 56
+          }
+        },
+        {
+          "name": "allentities-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 64,
+            "endLine": 14,
+            "endColumn": 77
+          }
+        },
+        {
+          "name": "anyappentity-3",
+          "startLine": 16,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 25,
+            "endLine": 17,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

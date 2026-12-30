@@ -1,0 +1,30 @@
+{
+  "title": "Arequipa kilo-credit snippet",
+  "source": "ArequipaKiloCreditSnippet.swift",
+  "steps": [
+    {
+      "label": "Keep the balance legible as its digits change",
+      "api": "ShowsSnippetView",
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use the same snapshot for the chip and the next action",
+      "api": ".result(value:snippetIntent:)",
+      "regions": [
+        {
+          "name": "result-value-snippetintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "showssnippetview-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Fabriano chit index",
+  "source": "FabrianoChitIndex.swift",
+  "steps": [
+    {
+      "label": "Index a workshop total without the free-form margin note",
+      "api": "IndexedEntity",
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Exclude settled entries from Spotlight results",
+      "api": "hideInSpotlight",
+      "regions": [
+        {
+          "name": "hideinspotlight-2",
+          "role": "primary"
+        },
+        {
+          "name": "indexedentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the very marks created in the damp-pack lesson",
+      "api": "indexAppEntities",
+      "regions": [
+        {
+          "name": "indexappentities-3",
+          "role": "primary"
+        },
+        {
+          "name": "hideinspotlight-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

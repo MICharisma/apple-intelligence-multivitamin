@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ReykjavikTurbineBountyPost.swift": {
+      "regions": [
+        {
+          "name": "appenum-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 38,
+            "endLine": 9,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "opensintent-2",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 23,
+            "endLine": 16,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "intentmodes-3",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 45,
+            "endLine": 22,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

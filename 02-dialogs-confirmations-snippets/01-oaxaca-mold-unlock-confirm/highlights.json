@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "OaxacaMoldUnlockConfirm.swift": {
+      "regions": [
+        {
+          "name": "product-displayprice-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 66,
+            "endLine": 11,
+            "endColumn": 79
+          }
+        },
+        {
+          "name": "requestconfirmation-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 38,
+            "endLine": 12,
+            "endColumn": 54
+          }
+        },
+        {
+          "name": "providesdialog-3",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 48,
+            "endLine": 13,
+            "endColumn": 63
+          }
+        }
+      ]
+    }
+  }
+}

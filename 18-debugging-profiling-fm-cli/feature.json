@@ -1,0 +1,24 @@
+{
+  "feature": "debugging-profiling-fm-cli",
+  "title": "Debugging, token/latency profiling, and the fm CLI",
+  "covers": [
+    "tokenCount(for:)",
+    "OSSignposter",
+    "ContinuousClock",
+    "Transcript",
+    "Transcript.ToolCalls",
+    "mktemp",
+    "fm schema object",
+    "fm respond",
+    "Logger",
+    "JSON",
+    "RecognizeTextRequest",
+    "LanguageModelSession",
+    "Generable",
+    "fm count-tokens",
+    "#if DEBUG",
+    "LanguageModelSession.Usage",
+    "CollectionDifference",
+    "JSONLoader"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "ChiangMaiEscrowSpotlight.swift": {
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 19,
+            "endLine": 7,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "parametersummary-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 41,
+            "endLine": 8,
+            "endColumn": 59
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-13",
+          "startLine": 36,
+          "endLine": 40,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 12,
+            "endLine": 39,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

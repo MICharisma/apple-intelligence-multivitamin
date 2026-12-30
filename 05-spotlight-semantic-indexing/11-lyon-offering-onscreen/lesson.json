@@ -1,0 +1,30 @@
+{
+  "title": "Lyon offering onscreen",
+  "source": "LyonOfferingOnscreen.swift",
+  "steps": [
+    {
+      "label": "Show the family offering without claiming membership",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Attach the product, not a patron receipt, to the visible card",
+      "api": "appEntityIdentifier",
+      "regions": [
+        {
+          "name": "appentityidentifier-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

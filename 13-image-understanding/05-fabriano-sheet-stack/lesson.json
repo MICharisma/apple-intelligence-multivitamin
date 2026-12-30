@@ -1,0 +1,30 @@
+{
+  "title": "Fabriano sheet stack",
+  "source": "FabrianoSheetStack.swift",
+  "steps": [
+    {
+      "label": "Bound the number of distinct stacks a cart can hold",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Apply the mill’s pack size in Swift, leaving the ledger untouched",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

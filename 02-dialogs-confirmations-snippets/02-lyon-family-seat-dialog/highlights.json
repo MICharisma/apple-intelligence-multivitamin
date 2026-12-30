@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "LyonFamilySeatDialog.swift": {
+      "regions": [
+        {
+          "name": "intentdialog-1",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 17,
+            "endLine": 12,
+            "endColumn": 46
+          }
+        },
+        {
+          "name": "appstore-sync-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 18,
+            "endLine": 19,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "providesdialog-3",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 31,
+            "endLine": 21,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

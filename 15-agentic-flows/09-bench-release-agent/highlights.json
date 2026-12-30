@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BenchReleaseAgent.swift": {
+      "regions": [
+        {
+          "name": "dynamicprofile-1",
+          "startLine": 35,
+          "endLine": 39,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 8,
+            "endLine": 35,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "transferable-2",
+          "startLine": 42,
+          "endLine": 43,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 8,
+            "endLine": 42,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "HashpurseWatchNote.swift": {
+      "regions": [
+        {
+          "name": "privatecloudcomputelanguagemodel-1",
+          "startLine": 5,
+          "endLine": 5,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 0,
+            "endLine": 5,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "generationoptions-2",
+          "startLine": 8,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 57,
+            "endLine": 9,
+            "endColumn": 82
+          }
+        }
+      ]
+    }
+  }
+}

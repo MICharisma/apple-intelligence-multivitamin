@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BenchTokenVsQuality.swift": {
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 35,
+            "endLine": 17,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 24,
+            "endLine": 21,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

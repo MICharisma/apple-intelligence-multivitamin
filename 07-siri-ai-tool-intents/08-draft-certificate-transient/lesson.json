@@ -1,0 +1,44 @@
+{
+  "title": "Draft certificate transient",
+  "source": "DraftCertificateTransient.swift",
+  "steps": [
+    {
+      "label": "Return a draft without touching the register",
+      "api": "TransientAppEntity",
+      "regions": [
+        {
+          "name": "transientappentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Take the draft as a distinct second tool’s input",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "transientappentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Show the actual wording before changing the register",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

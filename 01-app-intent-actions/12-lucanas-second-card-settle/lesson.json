@@ -1,0 +1,44 @@
+{
+  "title": "Lucanas second-card settle",
+  "source": "LucanasSecondCardSettle.swift",
+  "steps": [
+    {
+      "label": "Identify the pair by both marks",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Build pairs from opposite open marks only",
+      "api": "EnumerableEntityQuery",
+      "regions": [
+        {
+          "name": "enumerableentityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Recheck the pair at settlement time",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-3",
+          "role": "primary"
+        },
+        {
+          "name": "enumerableentityquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

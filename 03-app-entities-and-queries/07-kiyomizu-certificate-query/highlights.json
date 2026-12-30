@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "KiyomizuCertificateQuery.swift": {
+      "regions": [
+        {
+          "name": "entityquery-1",
+          "startLine": 16,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 39,
+            "endLine": 16,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "suggestedentities-2",
+          "startLine": 20,
+          "endLine": 23,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 27,
+            "endLine": 20,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

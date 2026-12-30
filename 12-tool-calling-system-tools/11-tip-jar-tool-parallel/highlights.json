@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "TipJarToolParallel.swift": {
+      "regions": [
+        {
+          "name": "tool-1",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 33,
+            "endLine": 21,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "transcript-toolcalls-2",
+          "startLine": 24,
+          "endLine": 27,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 18,
+            "endLine": 25,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

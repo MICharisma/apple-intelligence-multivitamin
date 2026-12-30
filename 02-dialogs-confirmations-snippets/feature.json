@@ -1,0 +1,24 @@
+{
+  "feature": "dialogs-confirmations-snippets",
+  "title": "Dialogs, confirmations, and SwiftUI result snippets",
+  "covers": [
+    "Product.displayPrice",
+    "requestConfirmation",
+    "ProvidesDialog",
+    "IntentDialog",
+    "AppStore.sync()",
+    "ReturnsValue",
+    "SnippetIntent",
+    "ForEach",
+    "ShowsSnippetIntent",
+    "@MainActor",
+    "ShowsSnippetView",
+    ".result(value:snippetIntent:)",
+    "isDiscoverable",
+    "ConfirmationActionName",
+    "OpensIntent",
+    ".result(opensIntent:dialog:)",
+    "LocalizedStringResource",
+    "ParameterSummary"
+  ]
+}

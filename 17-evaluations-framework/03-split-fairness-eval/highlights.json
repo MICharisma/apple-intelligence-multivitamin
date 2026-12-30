@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SplitFairnessEval.swift": {
+      "regions": [
+        {
+          "name": "sampleprotocol-1",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 8,
+            "endLine": 24,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "evaluator-2",
+          "startLine": 33,
+          "endLine": 35,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 12,
+            "endLine": 34,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "DeedmarkProtocolDraft.swift": {
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "startLine": 5,
+          "endLine": 5,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 21,
+            "endLine": 5,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "any-languagemodel-2",
+          "startLine": 12,
+          "endLine": 17,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 8,
+            "endLine": 12,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Revoke dialog test",
+  "source": "RevokeDialogTest.swift",
+  "steps": [
+    {
+      "label": "Pass the exact correction to the installed preview action",
+      "api": "makeIntent",
+      "regions": [
+        {
+          "name": "makeintent-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the same string used by the destructive confirmation",
+      "api": "ResolvedIntentResult",
+      "regions": [
+        {
+          "name": "resolvedintentresult-2",
+          "role": "primary"
+        },
+        {
+          "name": "makeintent-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

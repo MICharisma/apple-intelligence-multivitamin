@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BuenosAiresFestivalSplitConfirm.swift": {
+      "regions": [
+        {
+          "name": "requestconfirmation-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 67,
+            "endLine": 11,
+            "endColumn": 84
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 54,
+            "endLine": 14,
+            "endColumn": 68
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "feature": "system-language-model",
+  "title": "SystemLanguageModel sessions, instructions, and availability",
+  "covers": [
+    "Instructions",
+    "LanguageModelSession",
+    "respond(to:)",
+    "SystemLanguageModel",
+    "Availability",
+    "InstructionsBuilder",
+    "Transcript",
+    "LanguageModelError",
+    "Prompt",
+    "prewarm",
+    "tokenCount(for:)",
+    "contextSize"
+  ]
+}

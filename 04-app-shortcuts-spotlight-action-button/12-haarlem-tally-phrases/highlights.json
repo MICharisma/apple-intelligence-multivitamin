@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "HaarlemTallyPhrases.swift": {
+      "regions": [
+        {
+          "name": "appshortcutsprovider-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 37,
+            "endLine": 7,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "appshortcutphrase-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 58,
+            "endLine": 8,
+            "endColumn": 77
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-12",
+          "startLine": 27,
+          "endLine": 32,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 31,
+            "endLine": 30,
+            "endColumn": 70
+          }
+        }
+      ]
+    }
+  }
+}

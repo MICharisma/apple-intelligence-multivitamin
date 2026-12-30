@@ -1,0 +1,30 @@
+{
+  "title": "Deep unlock copy on PCC",
+  "source": "DeepUnlockCopy.swift",
+  "steps": [
+    {
+      "label": "Ask for the server model only after the reader chooses the cloud action",
+      "api": "PrivateCloudComputeLanguageModel",
+      "regions": [
+        {
+          "name": "privatecloudcomputelanguagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reserve deeper reasoning for a long comparison between two exercises",
+      "api": "ContextOptions",
+      "regions": [
+        {
+          "name": "contextoptions-2",
+          "role": "primary"
+        },
+        {
+          "name": "privatecloudcomputelanguagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Entitlement lookup tool",
+  "source": "EntitlementLookupTool.swift",
+  "steps": [
+    {
+      "label": "Give the model a read-only view of the local listening room",
+      "api": "Tool",
+      "regions": [
+        {
+          "name": "tool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Refresh verified Xcode transactions when the model asks",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Expose the lookup without exposing a checkout",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

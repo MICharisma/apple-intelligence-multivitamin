@@ -1,0 +1,30 @@
+{
+  "title": "Unlock latency span",
+  "source": "UnlockLatencySpan.swift",
+  "steps": [
+    {
+      "label": "Mark the start of one generation in Instruments",
+      "api": "OSSignposter",
+      "regions": [
+        {
+          "name": "ossignposter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use a monotonic clock for the elapsed time shown to the reader",
+      "api": "ContinuousClock",
+      "regions": [
+        {
+          "name": "continuousclock-2",
+          "role": "primary"
+        },
+        {
+          "name": "ossignposter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

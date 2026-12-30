@@ -1,0 +1,44 @@
+{
+  "title": "Belém tip as tool",
+  "source": "BelemTipTool.swift",
+  "steps": [
+    {
+      "label": "Offer a specific pastry-counter action to Siri",
+      "api": "@AppIntent(.tool)",
+      "regions": [
+        {
+          "name": "appintent-tool-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish gratitude from buying the Christmas pack",
+      "api": "IntentDescription",
+      "regions": [
+        {
+          "name": "intentdescription-2",
+          "role": "primary"
+        },
+        {
+          "name": "appintent-tool-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Ask about the exact selected jar before checkout",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "intentdescription-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

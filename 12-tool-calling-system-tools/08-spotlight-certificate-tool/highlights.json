@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SpotlightCertificateTool.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 11,
+          "endLine": 13,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 31,
+            "endLine": 11,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "spotlightsearchtool-2",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 74,
+            "endLine": 21,
+            "endColumn": 106
+          }
+        }
+      ]
+    }
+  }
+}

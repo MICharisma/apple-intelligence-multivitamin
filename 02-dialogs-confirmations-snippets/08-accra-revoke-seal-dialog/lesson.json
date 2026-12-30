@@ -1,0 +1,44 @@
+{
+  "title": "Accra revoke-seal dialog",
+  "source": "AccraRevokeSealDialog.swift",
+  "steps": [
+    {
+      "label": "Make the correction available as a deliberate shortcut action",
+      "api": "isDiscoverable",
+      "regions": [
+        {
+          "name": "isdiscoverable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give withdrawal a destructive action and a safe alternative",
+      "api": "ConfirmationActionName",
+      "regions": [
+        {
+          "name": "confirmationactionname-2",
+          "role": "primary"
+        },
+        {
+          "name": "isdiscoverable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Bind consent to the reviewed seal and the given reason",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-3",
+          "role": "primary"
+        },
+        {
+          "name": "confirmationactionname-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

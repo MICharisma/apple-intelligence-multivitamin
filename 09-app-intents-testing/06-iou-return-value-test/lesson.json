@@ -1,0 +1,44 @@
+{
+  "title": "IOU return value test",
+  "source": "IouReturnValueTest.swift",
+  "steps": [
+    {
+      "label": "Reference the printer without importing the app’s kit",
+      "api": "makeReference",
+      "regions": [
+        {
+          "name": "makereference-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Bind the neighbor and the note in one call",
+      "api": "makeIntent",
+      "regions": [
+        {
+          "name": "makeintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "makereference-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require an integer returned across the process boundary",
+      "api": "ResolvedIntentResult",
+      "regions": [
+        {
+          "name": "resolvedintentresult-3",
+          "role": "primary"
+        },
+        {
+          "name": "makeintent-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Cross-chain split preview transient",
+  "source": "SplitPreviewTransient.swift",
+  "steps": [
+    {
+      "label": "Keep the split in the conversation, out of the rail",
+      "api": "TransientAppEntity",
+      "regions": [
+        {
+          "name": "transientappentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve projections of the three legs without creating new transfers",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "transientappentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

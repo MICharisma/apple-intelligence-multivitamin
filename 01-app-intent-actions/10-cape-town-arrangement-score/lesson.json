@@ -1,0 +1,44 @@
+{
+  "title": "Cape Town arrangement score",
+  "source": "CapeTownArrangementScore.swift",
+  "steps": [
+    {
+      "label": "Explain what the listener should count",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Require a specific listening note",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Hold pulse and timbre constant as the listener scores space",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-3",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

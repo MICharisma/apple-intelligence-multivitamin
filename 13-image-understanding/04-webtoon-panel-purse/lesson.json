@@ -1,0 +1,44 @@
+{
+  "title": "Webtoon panel multi-chain purse",
+  "source": "WebtoonPanelPurse.swift",
+  "steps": [
+    {
+      "label": "Quote the two allowances in their original denominations",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "First ask what work the image suggests, without any payout tools",
+      "api": "Attachment",
+      "regions": [
+        {
+          "name": "attachment-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pass just the short description to a second session with the local tool",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-3",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

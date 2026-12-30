@@ -1,0 +1,30 @@
+{
+  "title": "Mapo session prewarm",
+  "source": "MapoPrewarm.swift",
+  "steps": [
+    {
+      "label": "Prepare the recurring part of the request",
+      "api": "prewarm",
+      "regions": [
+        {
+          "name": "prewarm-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the same prefix when adding the specific observation",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-2",
+          "role": "primary"
+        },
+        {
+          "name": "prewarm-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

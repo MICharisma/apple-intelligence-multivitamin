@@ -1,0 +1,30 @@
+{
+  "title": "Product catalog tool",
+  "source": "ProductCatalogTool.swift",
+  "steps": [
+    {
+      "label": "Teach the model the difference between a venue and a product",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Filter out kiln tips even when they share the same venue",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

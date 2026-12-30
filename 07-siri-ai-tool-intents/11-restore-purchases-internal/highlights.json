@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "RestorePurchasesInternal.swift": {
+      "regions": [
+        {
+          "name": "visibility-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 39,
+            "endLine": 9,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "isdiscoverable-2",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 15,
+            "endLine": 18,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "returnsvalue-3",
+          "startLine": 25,
+          "endLine": 27,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 12,
+            "endLine": 26,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

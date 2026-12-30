@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SealGradeStream.swift": {
+      "regions": [
+        {
+          "name": "partiallygenerated-1",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 66,
+            "endLine": 17,
+            "endColumn": 92
+          }
+        },
+        {
+          "name": "streamresponse-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 12,
+            "endLine": 19,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

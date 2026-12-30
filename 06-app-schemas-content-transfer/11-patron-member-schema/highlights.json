@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "PatronMemberSchema.swift": {
+      "regions": [
+        {
+          "name": "urlcomponents-1",
+          "startLine": 7,
+          "endLine": 11,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 84,
+            "endLine": 8,
+            "endColumn": 104
+          }
+        },
+        {
+          "name": "entityquery-2",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 37,
+            "endLine": 18,
+            "endColumn": 71
+          }
+        }
+      ]
+    }
+  }
+}

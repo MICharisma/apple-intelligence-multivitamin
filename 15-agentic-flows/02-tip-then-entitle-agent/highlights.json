@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "TipThenEntitleAgent.swift": {
+      "regions": [
+        {
+          "name": "sessionstate-1",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 18,
+            "endLine": 20,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "ontooloutput-2",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 24,
+            "endLine": 26,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

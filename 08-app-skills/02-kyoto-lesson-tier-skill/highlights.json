@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "KyotoLessonTierSkill.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 26,
+            "endLine": 31,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 35,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 48,
+            "endLine": 35,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 36,
+          "endLine": 36,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 74,
+            "endLine": 36,
+            "endColumn": 87
+          }
+        }
+      ]
+    }
+  }
+}

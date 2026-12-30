@@ -1,0 +1,30 @@
+{
+  "title": "Tbilisi guardrail note",
+  "source": "TbilisiGuardrailNote.swift",
+  "steps": [
+    {
+      "label": "Offer manual entry without repeating sensitive input",
+      "api": "LanguageModelError",
+      "regions": [
+        {
+          "name": "languagemodelerror-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give a different recovery when the model declines",
+      "api": "LanguageModelError",
+      "regions": [
+        {
+          "name": "languagemodelerror-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelerror-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "feature": "evaluations-framework",
+  "title": "Evaluations framework",
+  "covers": [
+    "ArrayLoader",
+    "Evaluator",
+    ".evaluates",
+    "ModelSubject",
+    "Metric",
+    "SampleProtocol",
+    "@Generable",
+    "ScoringScale",
+    "ModelJudgeEvaluator",
+    "ModelSample",
+    "MetricsAggregator",
+    "ContextOptions",
+    "LanguageModelSession"
+  ]
+}

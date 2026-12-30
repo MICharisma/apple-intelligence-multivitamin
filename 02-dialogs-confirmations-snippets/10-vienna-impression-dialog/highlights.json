@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ViennaImpressionDialog.swift": {
+      "regions": [
+        {
+          "name": "opensintent-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 55,
+            "endLine": 8,
+            "endColumn": 83
+          }
+        },
+        {
+          "name": "result-opensintent-dialog-2",
+          "startLine": 9,
+          "endLine": 10,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 29,
+            "endLine": 9,
+            "endColumn": 49
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Shift-close agent",
+  "source": "ShiftCloseAgent.swift",
+  "steps": [
+    {
+      "label": "Reject a mismatched proposal before reading the approved ledger",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Give the first phase read access only",
+      "api": "LanguageModelSession",
+      "regions": [
+        {
+          "name": "languagemodelsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pass only the typed proposal to the write step, leaving the history behind",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-3",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodelsession-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

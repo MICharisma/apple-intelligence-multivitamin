@@ -1,0 +1,20 @@
+{
+  "feature": "model-abstraction-partners",
+  "title": "Model abstraction layer and partner model integrations",
+  "covers": [
+    "LanguageModel",
+    "LanguageModelSession",
+    "StoreKit",
+    "Generable",
+    "LanguageModelCapabilities",
+    "PrivateCloudComputeLanguageModel",
+    "@Property",
+    "any LanguageModel",
+    "generating:",
+    "actor",
+    "LanguageModelExecutor",
+    "URLProtocol",
+    "URLSession",
+    "LanguageModelError.refusal"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Turbine multi-chain bounty skill",
+  "source": "TurbineBountyLifecycle.swift",
+  "steps": [
+    {
+      "label": "Match requests by the description, not the file name",
+      "api": "SKILL.md",
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the funding rail separate from payees",
+      "api": "Tool selection",
+      "regions": [
+        {
+          "name": "tool-selection-2",
+          "role": "primary"
+        },
+        {
+          "name": "skill-md-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require evidence before invoking the release",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-3",
+          "role": "primary"
+        },
+        {
+          "name": "tool-selection-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Avoid a false settlement claim",
+      "api": "Skill guidance",
+      "regions": [
+        {
+          "name": "skill-guidance-4",
+          "role": "primary"
+        },
+        {
+          "name": "skill-guidance-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

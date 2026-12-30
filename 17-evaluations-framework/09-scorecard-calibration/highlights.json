@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ScorecardCalibration.swift": {
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "startLine": 30,
+          "endLine": 34,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 19,
+            "endLine": 30,
+            "endColumn": 48
+          }
+        },
+        {
+          "name": "metric-2",
+          "startLine": 44,
+          "endLine": 44,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 40,
+            "endLine": 44,
+            "endColumn": 63
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "AlbertinaImpressionAssay.swift": {
+      "regions": [
+        {
+          "name": "intentdescription-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 78,
+            "endLine": 8,
+            "endColumn": 94
+          }
+        },
+        {
+          "name": "mainactor-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 8,
+            "endLine": 11,
+            "endColumn": 44
+          }
+        },
+        {
+          "name": "result-value-3",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 23,
+            "endLine": 13,
+            "endColumn": 35
+          }
+        }
+      ]
+    }
+  }
+}

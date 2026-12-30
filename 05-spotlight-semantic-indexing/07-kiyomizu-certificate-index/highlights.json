@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "KiyomizuCertificateIndex.swift": {
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "startLine": 9,
+          "endLine": 11,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 8,
+            "endLine": 10,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "hideinspotlight-2",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 39,
+            "endLine": 15,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "indexappentities-3",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 42,
+            "endLine": 25,
+            "endColumn": 74
+          }
+        }
+      ]
+    }
+  }
+}

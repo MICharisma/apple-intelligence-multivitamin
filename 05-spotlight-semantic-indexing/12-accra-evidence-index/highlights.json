@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "AccraEvidenceIndex.swift": {
+      "regions": [
+        {
+          "name": "indexedentity-1",
+          "startLine": 10,
+          "endLine": 13,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 11,
+            "endLine": 10,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "hideinspotlight-2",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 32,
+            "endLine": 16,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

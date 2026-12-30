@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "SettlementProposal.swift": {
+      "regions": [
+        {
+          "name": "guide-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 11,
+            "endLine": 7,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "guide-2",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 11,
+            "endLine": 9,
+            "endColumn": 26
+          }
+        },
+        {
+          "name": "generable-3",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 14,
+            "endLine": 17,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

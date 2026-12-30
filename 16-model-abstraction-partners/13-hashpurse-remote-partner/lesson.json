@@ -1,0 +1,44 @@
+{
+  "title": "Hashpurse partner fee-tone adapter",
+  "source": "HashpurseRemotePartner.swift",
+  "steps": [
+    {
+      "label": "Keep this lesson’s transport local to one URLSession",
+      "api": "URLProtocol",
+      "regions": [
+        {
+          "name": "urlprotocol-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Decode only a successful response from the recorded partner",
+      "api": "URLSession",
+      "regions": [
+        {
+          "name": "urlsession-2",
+          "role": "primary"
+        },
+        {
+          "name": "urlprotocol-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Verify both rail names before showing the returned prose",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-3",
+          "role": "primary"
+        },
+        {
+          "name": "urlsession-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

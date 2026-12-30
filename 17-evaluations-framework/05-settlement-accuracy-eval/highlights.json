@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "SettlementAccuracyEval.swift": {
+      "regions": [
+        {
+          "name": "generable-1",
+          "startLine": 7,
+          "endLine": 11,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 11,
+            "endLine": 7,
+            "endColumn": 22
+          }
+        },
+        {
+          "name": "evaluator-2",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 12,
+            "endLine": 34,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

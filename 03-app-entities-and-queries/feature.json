@@ -1,0 +1,21 @@
+{
+  "feature": "app-entities-and-queries",
+  "title": "AppEntity modeling and EntityQuery variants",
+  "covers": [
+    "AppEntity",
+    "EntityQuery",
+    "suggestedEntities()",
+    "DisplayRepresentation",
+    "EntityStringQuery",
+    "localizedStandardContains",
+    "EnumerableEntityQuery",
+    "EntityPropertyQuery",
+    "GreaterThanComparator",
+    "ComparatorMode",
+    "applyingTransform",
+    "compactMap",
+    "AppEnum",
+    "sorted",
+    "EqualToComparator"
+  ]
+}

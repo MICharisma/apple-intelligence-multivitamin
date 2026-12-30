@@ -1,0 +1,17 @@
+{
+  "feature": "image-understanding",
+  "title": "Image understanding with the on-device model",
+  "covers": [
+    "LanguageModelCapabilities",
+    "Attachment",
+    "Attachment.label",
+    "Generable",
+    "@Guide",
+    "Tool.call",
+    "LanguageModelSession",
+    "generating:",
+    "Prompt",
+    "InstructionsBuilder",
+    "PromptBuilder"
+  ]
+}

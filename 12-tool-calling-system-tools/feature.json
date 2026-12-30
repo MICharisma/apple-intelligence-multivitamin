@@ -1,0 +1,19 @@
+{
+  "feature": "tool-calling-system-tools",
+  "title": "Tool calling and system tools (Vision and Spotlight)",
+  "covers": [
+    "Tool",
+    "Tool.call",
+    "LanguageModelSession",
+    "@Generable",
+    "Generable",
+    "Tool.Output",
+    "CoreSpotlightSource",
+    "SpotlightSearchTool",
+    "OCRTool",
+    "Attachment",
+    "Tool.name",
+    "Transcript.ToolCalls",
+    "LanguageModelError"
+  ]
+}

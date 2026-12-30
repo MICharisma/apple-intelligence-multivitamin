@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoSheetStack.swift": {
+      "regions": [
+        {
+          "name": "guide-1",
+          "startLine": 5,
+          "endLine": 8,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 11,
+            "endLine": 6,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 54,
+            "endLine": 19,
+            "endColumn": 71
+          }
+        }
+      ]
+    }
+  }
+}

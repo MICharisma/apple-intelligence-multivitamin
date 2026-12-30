@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "WebtoonPanelPurse.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 14,
+          "endLine": 19,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 12,
+            "endLine": 16,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "attachment-2",
+          "startLine": 27,
+          "endLine": 30,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 12,
+            "endLine": 29,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "languagemodelsession-3",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 54,
+            "endLine": 31,
+            "endColumn": 79
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "IouReturnValueTest.swift": {
+      "regions": [
+        {
+          "name": "makereference-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 65,
+            "endLine": 12,
+            "endColumn": 101
+          }
+        },
+        {
+          "name": "makeintent-2",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 37,
+            "endLine": 14,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "resolvedintentresult-3",
+          "startLine": 15,
+          "endLine": 18,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 21,
+            "endLine": 15,
+            "endColumn": 36
+          }
+        }
+      ]
+    }
+  }
+}

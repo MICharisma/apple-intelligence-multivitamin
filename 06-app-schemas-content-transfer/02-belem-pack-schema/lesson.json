@@ -1,0 +1,44 @@
+{
+  "title": "Belém pack schema",
+  "source": "BelemPackSchema.swift",
+  "steps": [
+    {
+      "label": "Describe the offering document using the system file schema",
+      "api": "@AppEntity(schema:)",
+      "regions": [
+        {
+          "name": "appentity-schema-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Use a stable draft identifier before a file has a location",
+      "api": "FileEntityIdentifier",
+      "regions": [
+        {
+          "name": "fileentityidentifier-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-schema-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Send the listing without a price or an invented receipt",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-3",
+          "role": "primary"
+        },
+        {
+          "name": "fileentityidentifier-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

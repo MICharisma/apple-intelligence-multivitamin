@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "StartBenchCritiqueTool.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 10,
+          "endLine": 11,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 39,
+            "endLine": 10,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 30,
+            "endLine": 15,
+            "endColumn": 58
+          }
+        }
+      ]
+    }
+  }
+}

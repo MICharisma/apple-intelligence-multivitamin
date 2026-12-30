@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "DeedmarkToHashpurseSeal.swift": {
+      "regions": [
+        {
+          "name": "transferable-1",
+          "startLine": 10,
+          "endLine": 12,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 46,
+            "endLine": 10,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "codable-2",
+          "startLine": 13,
+          "endLine": 16,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 23,
+            "endLine": 15,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

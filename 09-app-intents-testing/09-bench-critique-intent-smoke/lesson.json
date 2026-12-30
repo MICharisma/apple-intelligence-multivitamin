@@ -1,0 +1,30 @@
+{
+  "title": "Bench critique intent smoke",
+  "source": "BenchCritiqueIntentSmoke.swift",
+  "steps": [
+    {
+      "label": "Locate the foreground action in the installed bundle",
+      "api": "IntentDefinitions",
+      "regions": [
+        {
+          "name": "intentdefinitions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the draft ID without relying on screen coordinates",
+      "api": "ResolvedIntentResult",
+      "regions": [
+        {
+          "name": "resolvedintentresult-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdefinitions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

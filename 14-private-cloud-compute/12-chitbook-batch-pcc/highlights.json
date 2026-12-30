@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitbookBatchPcc.swift": {
+      "regions": [
+        {
+          "name": "prompt-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 19,
+            "endLine": 8,
+            "endColumn": 38
+          }
+        },
+        {
+          "name": "respond-to-2",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 31,
+            "endLine": 12,
+            "endColumn": 46
+          }
+        }
+      ]
+    }
+  }
+}

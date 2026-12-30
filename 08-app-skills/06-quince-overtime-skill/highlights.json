@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "QuinceOvertimeSkill.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 26,
+            "endLine": 25,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 128,
+            "endLine": 29,
+            "endColumn": 150
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 40,
+            "endLine": 30,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

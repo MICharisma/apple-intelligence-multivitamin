@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "BelemChristmasFulfillment.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 38,
+          "endLine": 38,
+          "focus": {
+            "startLine": 38,
+            "startColumn": 26,
+            "endLine": 38,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 42,
+          "endLine": 42,
+          "focus": {
+            "startLine": 42,
+            "startColumn": 58,
+            "endLine": 42,
+            "endColumn": 74
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 43,
+          "endLine": 43,
+          "focus": {
+            "startLine": 43,
+            "startColumn": 39,
+            "endLine": 43,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "skill-guidance-4",
+          "startLine": 44,
+          "endLine": 44,
+          "focus": {
+            "startLine": 44,
+            "startColumn": 88,
+            "endLine": 44,
+            "endColumn": 99
+          }
+        }
+      ]
+    }
+  }
+}

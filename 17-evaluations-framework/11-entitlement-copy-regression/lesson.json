@@ -1,0 +1,30 @@
+{
+  "title": "Entitlement copy regression",
+  "source": "EntitlementCopyRegression.swift",
+  "steps": [
+    {
+      "label": "Look for a link between a tip and promised access",
+      "api": "ModelSubject",
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Make one missed entitlement promise fail the regression check",
+      "api": "MetricsAggregator",
+      "regions": [
+        {
+          "name": "metricsaggregator-2",
+          "role": "primary"
+        },
+        {
+          "name": "modelsubject-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

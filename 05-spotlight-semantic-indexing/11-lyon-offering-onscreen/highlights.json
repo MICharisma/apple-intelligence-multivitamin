@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "LyonOfferingOnscreen.swift": {
+      "regions": [
+        {
+          "name": "appentity-1",
+          "startLine": 9,
+          "endLine": 12,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 17,
+            "endLine": 9,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "appentityidentifier-2",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 29,
+            "endLine": 13,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

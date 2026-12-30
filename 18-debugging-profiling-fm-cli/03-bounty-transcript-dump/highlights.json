@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BountyTranscriptDump.swift": {
+      "regions": [
+        {
+          "name": "transcript-1",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 8,
+            "endLine": 26,
+            "endColumn": 39
+          }
+        },
+        {
+          "name": "transcript-toolcalls-2",
+          "startLine": 28,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 48,
+            "endLine": 28,
+            "endColumn": 57
+          }
+        }
+      ]
+    }
+  }
+}

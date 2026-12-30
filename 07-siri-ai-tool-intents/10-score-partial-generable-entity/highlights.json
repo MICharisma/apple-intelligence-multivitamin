@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "ScorePartialGenerableEntity.swift": {
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 11,
+            "endLine": 16,
+            "endColumn": 21
+          }
+        },
+        {
+          "name": "property-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 36,
+            "endLine": 19,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "transientappentity-3",
+          "startLine": 33,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 23,
+            "endLine": 33,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

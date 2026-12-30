@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "FamilySeatAgent.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 44,
+            "endLine": 11,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "tool-2",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 8,
+            "endLine": 22,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

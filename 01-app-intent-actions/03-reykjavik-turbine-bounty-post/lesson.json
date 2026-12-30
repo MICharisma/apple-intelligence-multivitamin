@@ -1,0 +1,44 @@
+{
+  "title": "Reykjavík Base bounty post",
+  "source": "ReykjavikTurbineBountyPost.swift",
+  "steps": [
+    {
+      "label": "Start on the turbine desk’s funding chain",
+      "api": "AppEnum",
+      "regions": [
+        {
+          "name": "appenum-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Open the selected hold without releasing a leg",
+      "api": "OpensIntent",
+      "regions": [
+        {
+          "name": "opensintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "appenum-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Bring the simulator to the front",
+      "api": "IntentModes",
+      "regions": [
+        {
+          "name": "intentmodes-3",
+          "role": "primary"
+        },
+        {
+          "name": "opensintent-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

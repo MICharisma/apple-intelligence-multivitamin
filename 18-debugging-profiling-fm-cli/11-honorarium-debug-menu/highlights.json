@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "HonorariumDebugMenu.swift": {
+      "regions": [
+        {
+          "name": "if-debug-1",
+          "startLine": 6,
+          "endLine": 6,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 0,
+            "endLine": 6,
+            "endColumn": 9
+          }
+        },
+        {
+          "name": "languagemodelsession-usage-2",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 60,
+            "endLine": 12,
+            "endColumn": 88
+          }
+        }
+      ]
+    }
+  }
+}

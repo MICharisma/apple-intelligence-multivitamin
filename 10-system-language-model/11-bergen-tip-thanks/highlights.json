@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BergenTipThanks.swift": {
+      "regions": [
+        {
+          "name": "prompt-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 8,
+            "endLine": 8,
+            "endColumn": 28
+          }
+        },
+        {
+          "name": "respond-to-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 53,
+            "endLine": 11,
+            "endColumn": 61
+          }
+        }
+      ]
+    }
+  }
+}

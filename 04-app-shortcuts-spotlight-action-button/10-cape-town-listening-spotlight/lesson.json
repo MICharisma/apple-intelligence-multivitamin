@@ -1,0 +1,44 @@
+{
+  "title": "Cape Town listening Spotlight",
+  "source": "CapeTownListeningSpotlight.swift",
+  "steps": [
+    {
+      "label": "Pair a listening symbol with a short search title",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-10",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Add the terms the musicians actually search for",
+      "api": "IntentDescription",
+      "regions": [
+        {
+          "name": "intentdescription-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-10",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Fall back to the original note before the first assay",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "intentdescription-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

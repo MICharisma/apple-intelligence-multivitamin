@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "AlbertinaWorkIndex.swift": {
+      "regions": [
+        {
+          "name": "cssearchableitemattributeset-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 55,
+            "endLine": 9,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "indexappentities-2",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 24,
+            "endLine": 23,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

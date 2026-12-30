@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "TbilisiGuardrailNote.swift": {
+      "regions": [
+        {
+          "name": "languagemodelerror-1",
+          "startLine": 11,
+          "endLine": 12,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 10,
+            "endLine": 11,
+            "endColumn": 53
+          }
+        },
+        {
+          "name": "languagemodelerror-2",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 10,
+            "endLine": 13,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

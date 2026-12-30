@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "LightSettleProse.swift": {
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 51,
+            "endLine": 8,
+            "endColumn": 57
+          }
+        },
+        {
+          "name": "generationoptions-2",
+          "startLine": 10,
+          "endLine": 12,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 59,
+            "endLine": 11,
+            "endColumn": 84
+          }
+        }
+      ]
+    }
+  }
+}

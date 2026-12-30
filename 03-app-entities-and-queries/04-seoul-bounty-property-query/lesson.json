@@ -1,0 +1,44 @@
+{
+  "title": "Seoul bounty-by-chain property query",
+  "source": "SeoulBountyPropertyQuery.swift",
+  "steps": [
+    {
+      "label": "Compare the chain before interpreting minor units",
+      "api": "EntityPropertyQuery",
+      "regions": [
+        {
+          "name": "entitypropertyquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the amount comparison integral",
+      "api": "GreaterThanComparator",
+      "regions": [
+        {
+          "name": "greaterthancomparator-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitypropertyquery-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Combine the chain, amount and release checks",
+      "api": "ComparatorMode",
+      "regions": [
+        {
+          "name": "comparatormode-3",
+          "role": "primary"
+        },
+        {
+          "name": "greaterthancomparator-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "feature": "private-cloud-compute",
+  "title": "PrivateCloudComputeLanguageModel",
+  "covers": [
+    "PrivateCloudComputeLanguageModel",
+    "ContextOptions",
+    "quotaLimitReached",
+    "SystemLanguageModel",
+    "Prompt",
+    "contextSize",
+    "GenerationOptions",
+    "isAvailable",
+    "networkFailure",
+    "@Generable",
+    "generating:",
+    "quotaUsage",
+    "resetDate",
+    "Instructions",
+    "ReasoningLevel",
+    "LanguageModelSession",
+    "limitIncreaseSuggestion",
+    "show()",
+    "respond(to:)"
+  ]
+}

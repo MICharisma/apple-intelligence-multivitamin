@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "VisionEvidenceTool.swift": {
+      "regions": [
+        {
+          "name": "ocrtool-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 21,
+            "endLine": 12,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "attachment-2",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 29,
+            "endLine": 17,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

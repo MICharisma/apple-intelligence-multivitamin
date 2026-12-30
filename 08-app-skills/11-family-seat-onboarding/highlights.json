@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FamilySeatOnboarding.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 26,
+            "endLine": 21,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 17,
+            "endLine": 25,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 190,
+            "endLine": 26,
+            "endColumn": 218
+          }
+        }
+      ]
+    }
+  }
+}

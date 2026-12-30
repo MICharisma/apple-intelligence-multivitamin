@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "CapeTownArrangementScore.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 7,
+          "endLine": 9,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 15,
+            "endLine": 8,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 10,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 4,
+            "endLine": 11,
+            "endColumn": 27
+          }
+        },
+        {
+          "name": "returnsvalue-3",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 61,
+            "endLine": 14,
+            "endColumn": 83
+          }
+        }
+      ]
+    }
+  }
+}

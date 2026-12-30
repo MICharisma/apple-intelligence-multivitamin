@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "LisbonTipPhrases.swift": {
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 21,
+            "endLine": 7,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "intentcurrencyamount-2",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 59,
+            "endLine": 9,
+            "endColumn": 71
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-01",
+          "startLine": 14,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 31,
+            "endLine": 17,
+            "endColumn": 75
+          }
+        }
+      ]
+    }
+  }
+}

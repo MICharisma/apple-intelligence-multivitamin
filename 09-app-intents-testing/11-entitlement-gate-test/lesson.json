@@ -1,0 +1,30 @@
+{
+  "title": "Entitlement gate test",
+  "source": "EntitlementGateTest.swift",
+  "steps": [
+    {
+      "label": "Establish that the fresh local wallet has no seat",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Inspect the real gated action, not a simulated return value",
+      "api": "run()",
+      "regions": [
+        {
+          "name": "run-2",
+          "role": "primary"
+        },
+        {
+          "name": "entityquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

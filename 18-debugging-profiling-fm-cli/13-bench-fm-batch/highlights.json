@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BenchFmBatch.swift": {
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "startLine": 6,
+          "endLine": 12,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 15,
+            "endLine": 10,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "fm-respond-2",
+          "startLine": 13,
+          "endLine": 19,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 8,
+            "endLine": 14,
+            "endColumn": 20
+          }
+        },
+        {
+          "name": "jsonloader-3",
+          "startLine": 20,
+          "endLine": 32,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 12,
+            "endLine": 29,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

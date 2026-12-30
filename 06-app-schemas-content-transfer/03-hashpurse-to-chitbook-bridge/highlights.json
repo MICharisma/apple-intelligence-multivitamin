@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "HashpurseToChitbookBridge.swift": {
+      "regions": [
+        {
+          "name": "codable-1",
+          "startLine": 10,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 72,
+            "endLine": 11,
+            "endColumn": 84
+          }
+        },
+        {
+          "name": "transferable-2",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 58,
+            "endLine": 19,
+            "endColumn": 84
+          }
+        }
+      ]
+    }
+  }
+}

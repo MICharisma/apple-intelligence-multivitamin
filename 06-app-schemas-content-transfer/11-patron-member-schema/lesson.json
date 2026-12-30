@@ -1,0 +1,30 @@
+{
+  "title": "Patron member schema",
+  "source": "PatronMemberSchema.swift",
+  "steps": [
+    {
+      "label": "Accept only a local membership link with a known route",
+      "api": "URLComponents",
+      "regions": [
+        {
+          "name": "urlcomponents-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the scanned identifier instead of trusting a name in the URL",
+      "api": "EntityQuery",
+      "regions": [
+        {
+          "name": "entityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "urlcomponents-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

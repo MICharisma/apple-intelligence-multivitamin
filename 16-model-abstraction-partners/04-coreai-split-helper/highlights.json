@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "CoreaiSplitHelper.swift": {
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 20,
+            "endLine": 15,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "languagemodelcapabilities-2",
+          "startLine": 21,
+          "endLine": 23,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 42,
+            "endLine": 21,
+            "endColumn": 59
+          }
+        }
+      ]
+    }
+  }
+}

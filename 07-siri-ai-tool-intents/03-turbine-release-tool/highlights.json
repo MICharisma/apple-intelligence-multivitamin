@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TurbineReleaseTool.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 54,
+            "endLine": 27,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "appentity-2",
+          "startLine": 31,
+          "endLine": 34,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 14,
+            "endLine": 32,
+            "endColumn": 40
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 40,
+          "endLine": 40,
+          "focus": {
+            "startLine": 40,
+            "startColumn": 67,
+            "endLine": 40,
+            "endColumn": 84
+          }
+        }
+      ]
+    }
+  }
+}

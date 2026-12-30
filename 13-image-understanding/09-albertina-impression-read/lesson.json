@@ -1,0 +1,30 @@
+{
+  "title": "Albertina impression read",
+  "source": "AlbertinaImpressionRead.swift",
+  "steps": [
+    {
+      "label": "Request separate estimates for each visible quality",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Apply the same domain check as the manual critique desk",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "generating-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

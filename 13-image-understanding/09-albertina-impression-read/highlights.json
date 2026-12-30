@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "AlbertinaImpressionRead.swift": {
+      "regions": [
+        {
+          "name": "generating-1",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 59,
+            "endLine": 17,
+            "endColumn": 75
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 22,
+          "endLine": 22,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 23,
+            "endLine": 22,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

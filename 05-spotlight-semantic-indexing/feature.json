@@ -1,0 +1,20 @@
+{
+  "feature": "spotlight-semantic-indexing",
+  "title": "Spotlight semantic indexing and onscreen awareness",
+  "covers": [
+    "IndexedEntity",
+    "CSSearchableItemAttributeSet",
+    "indexAppEntities",
+    "deleteAppEntities",
+    "contentDescription",
+    "hideInSpotlight",
+    "CSSearchableIndex",
+    "appEntityIdentifier",
+    "loadTransferable",
+    "EntityQuery",
+    "AppEntity",
+    "appEntityUIElements",
+    "ImageRenderer",
+    "AppIntent"
+  ]
+}

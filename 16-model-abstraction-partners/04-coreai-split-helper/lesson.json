@@ -1,0 +1,30 @@
+{
+  "title": "CoreAI cross-chain split helper",
+  "source": "CoreaiSplitHelper.swift",
+  "steps": [
+    {
+      "label": "Open an exported Core AI resource directory through the optional adapter",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check schema support before requesting a split plan",
+      "api": "LanguageModelCapabilities",
+      "regions": [
+        {
+          "name": "languagemodelcapabilities-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

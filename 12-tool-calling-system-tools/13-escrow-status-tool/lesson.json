@@ -1,0 +1,44 @@
+{
+  "title": "Per-chain escrow status tool",
+  "source": "EscrowStatusTool.swift",
+  "steps": [
+    {
+      "label": "Check the requested chain against the actual funding rail",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read a consistent status before returning a typed result",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "On refusal, read the simulator directly without resubmitting the prompt",
+      "api": "LanguageModelError",
+      "regions": [
+        {
+          "name": "languagemodelerror-3",
+          "role": "primary"
+        },
+        {
+          "name": "generable-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "RubricFetchTool.swift": {
+      "regions": [
+        {
+          "name": "tool-name-1",
+          "startLine": 6,
+          "endLine": 7,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 16,
+            "endLine": 6,
+            "endColumn": 30
+          }
+        },
+        {
+          "name": "tool-output-2",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 8,
+            "endLine": 13,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

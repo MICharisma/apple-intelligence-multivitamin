@@ -1,0 +1,58 @@
+{
+  "title": "fm CLI reasoning trace",
+  "source": "FmCliReasoningTrace.swift",
+  "steps": [
+    {
+      "label": "Use a fresh private directory for the run",
+      "api": "mktemp",
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Measure the prompt before choosing a backend",
+      "api": "fm count-tokens",
+      "regions": [
+        {
+          "name": "fm-count-tokens-2",
+          "role": "primary"
+        },
+        {
+          "name": "mktemp-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require explicit opt-in before sending the fictional panel note to PCC",
+      "api": "fm respond",
+      "regions": [
+        {
+          "name": "fm-respond-3",
+          "role": "primary"
+        },
+        {
+          "name": "fm-count-tokens-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Compare the full conversation with the raw prompt",
+      "api": "fm count-tokens",
+      "regions": [
+        {
+          "name": "fm-count-tokens-4",
+          "role": "primary"
+        },
+        {
+          "name": "fm-respond-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

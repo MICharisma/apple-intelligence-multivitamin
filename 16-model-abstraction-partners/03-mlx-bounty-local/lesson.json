@@ -1,0 +1,30 @@
+{
+  "title": "MLX multi-chain bounty memo",
+  "source": "MlxBountyLocal.swift",
+  "steps": [
+    {
+      "label": "Load an optional on-disk MLX model or name the actual substitute",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Ask either backend for the same two-rail memo",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

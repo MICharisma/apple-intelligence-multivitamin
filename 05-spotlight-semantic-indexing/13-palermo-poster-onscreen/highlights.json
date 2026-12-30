@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "PalermoPosterOnscreen.swift": {
+      "regions": [
+        {
+          "name": "appentityuielements-1",
+          "startLine": 15,
+          "endLine": 17,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 25,
+            "endLine": 16,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "imagerenderer-2",
+          "startLine": 39,
+          "endLine": 39,
+          "focus": {
+            "startLine": 39,
+            "startColumn": 8,
+            "endLine": 39,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "appintent-3",
+          "startLine": 58,
+          "endLine": 58,
+          "focus": {
+            "startLine": 58,
+            "startColumn": 22,
+            "endLine": 58,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

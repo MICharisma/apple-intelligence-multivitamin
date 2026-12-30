@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "PartnerOffDefault.swift": {
+      "regions": [
+        {
+          "name": "property-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 45,
+            "endLine": 8,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "languagemodel-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 8,
+            "endLine": 12,
+            "endColumn": 21
+          }
+        }
+      ]
+    }
+  }
+}

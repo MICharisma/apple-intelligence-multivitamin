@@ -1,0 +1,30 @@
+{
+  "title": "IOU note schema",
+  "source": "IouNoteSchema.swift",
+  "steps": [
+    {
+      "label": "Accept the text output of a Dictate Text step",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the whole favor after its leading count",
+      "api": "split",
+      "regions": [
+        {
+          "name": "split-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

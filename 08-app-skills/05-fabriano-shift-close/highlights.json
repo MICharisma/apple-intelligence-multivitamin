@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoShiftClose.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 26,
+            "endLine": 23,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 27,
+          "endLine": 27,
+          "focus": {
+            "startLine": 27,
+            "startColumn": 129,
+            "endLine": 27,
+            "endColumn": 140
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 74,
+            "endLine": 28,
+            "endColumn": 89
+          }
+        },
+        {
+          "name": "skill-guidance-4",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 34,
+            "endLine": 29,
+            "endColumn": 50
+          }
+        }
+      ]
+    }
+  }
+}

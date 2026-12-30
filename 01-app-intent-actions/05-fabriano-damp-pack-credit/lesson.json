@@ -1,0 +1,44 @@
+{
+  "title": "Fabriano damp-pack credit",
+  "source": "FabrianoDampPackCredit.swift",
+  "steps": [
+    {
+      "label": "Count sheets in the mill’s own units",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Offer the new balance to the next shortcut action",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Return the running balance instead of the last shift",
+      "api": ".result(value:)",
+      "regions": [
+        {
+          "name": "result-value-3",
+          "role": "primary"
+        },
+        {
+          "name": "returnsvalue-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

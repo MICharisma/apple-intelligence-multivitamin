@@ -1,0 +1,30 @@
+{
+  "title": "Listening room setlist photo",
+  "source": "ListeningRoomSetlist.swift",
+  "steps": [
+    {
+      "label": "Read only the heading directly from the photograph",
+      "api": "Attachment",
+      "regions": [
+        {
+          "name": "attachment-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Link a recognizable venue to a real offer without inventing access",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-2",
+          "role": "primary"
+        },
+        {
+          "name": "attachment-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "PaintedBenchToDeedmarkScore.swift": {
+      "regions": [
+        {
+          "name": "transferable-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 8,
+            "endLine": 8,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "codable-2",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 12,
+            "endLine": 19,
+            "endColumn": 47
+          }
+        }
+      ]
+    }
+  }
+}

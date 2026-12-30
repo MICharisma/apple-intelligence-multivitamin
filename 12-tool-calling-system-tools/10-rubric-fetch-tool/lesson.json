@@ -1,0 +1,30 @@
+{
+  "title": "Rubric fetch tool",
+  "source": "RubricFetchTool.swift",
+  "steps": [
+    {
+      "label": "Give the operation a name that distinguishes it from scoring",
+      "api": "Tool.name",
+      "regions": [
+        {
+          "name": "tool-name-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the vocabulary against the same axes used at the bench",
+      "api": "Tool.Output",
+      "regions": [
+        {
+          "name": "tool-output-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-name-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

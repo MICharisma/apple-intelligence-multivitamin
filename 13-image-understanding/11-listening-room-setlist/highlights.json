@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ListeningRoomSetlist.swift": {
+      "regions": [
+        {
+          "name": "attachment-1",
+          "startLine": 10,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 12,
+            "endLine": 12,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "prompt-2",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 19,
+            "endLine": 14,
+            "endColumn": 60
+          }
+        }
+      ]
+    }
+  }
+}

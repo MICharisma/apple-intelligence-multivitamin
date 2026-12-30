@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoCreditTransfer.swift": {
+      "regions": [
+        {
+          "name": "codable-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 14,
+            "endLine": 12,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "jsondecoder-2",
+          "startLine": 21,
+          "endLine": 22,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 41,
+            "endLine": 21,
+            "endColumn": 66
+          }
+        }
+      ]
+    }
+  }
+}

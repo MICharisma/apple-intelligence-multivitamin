@@ -1,0 +1,30 @@
+{
+  "title": "Reykjavík multi-chain wallet enumerable",
+  "source": "ReykjavikWalletEnumerable.swift",
+  "steps": [
+    {
+      "label": "Keep the funding and payout addresses chain-scoped",
+      "api": "AppEntity",
+      "regions": [
+        {
+          "name": "appentity-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "List the two purses without making a network request",
+      "api": "EnumerableEntityQuery",
+      "regions": [
+        {
+          "name": "enumerableentityquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

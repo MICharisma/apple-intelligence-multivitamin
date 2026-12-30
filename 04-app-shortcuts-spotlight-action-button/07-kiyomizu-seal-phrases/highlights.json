@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "KiyomizuSealPhrases.swift": {
+      "regions": [
+        {
+          "name": "appshortcutphrase-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 21,
+            "endLine": 7,
+            "endColumn": 36
+          }
+        },
+        {
+          "name": "appentity-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 23,
+            "endLine": 8,
+            "endColumn": 54
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-07",
+          "startLine": 14,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 31,
+            "endLine": 17,
+            "endColumn": 65
+          }
+        }
+      ]
+    }
+  }
+}

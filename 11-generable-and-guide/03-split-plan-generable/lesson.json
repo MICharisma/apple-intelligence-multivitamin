@@ -1,0 +1,44 @@
+{
+  "title": "Cross-chain SplitPlan @Generable",
+  "source": "SplitPlanGenerable.swift",
+  "steps": [
+    {
+      "label": "Limit every destination to one of the panel’s three rails",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put a structural bound on the proposed team",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check every nickname and rail against the authoritative split",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-3",
+          "role": "primary"
+        },
+        {
+          "name": "guide-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

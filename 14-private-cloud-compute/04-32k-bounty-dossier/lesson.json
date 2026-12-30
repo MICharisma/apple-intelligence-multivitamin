@@ -1,0 +1,30 @@
+{
+  "title": "32K multi-chain bounty dossier",
+  "source": "32kBountyDossier.swift",
+  "steps": [
+    {
+      "label": "Append both fee schedules after the evidence, with distinct policies",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the actual window before choosing how many surveys to include",
+      "api": "contextSize",
+      "regions": [
+        {
+          "name": "contextsize-2",
+          "role": "primary"
+        },
+        {
+          "name": "prompt-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

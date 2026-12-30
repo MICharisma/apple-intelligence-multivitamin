@@ -1,0 +1,30 @@
+{
+  "title": "Buenos Aires rubric query",
+  "source": "BuenosAiresRubricQuery.swift",
+  "steps": [
+    {
+      "label": "Find the first occurrence even without an accent",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Put a title that starts with the word ahead of a later match",
+      "api": "sorted",
+      "regions": [
+        {
+          "name": "sorted-2",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

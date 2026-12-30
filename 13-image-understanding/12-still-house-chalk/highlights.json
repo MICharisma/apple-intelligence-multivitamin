@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "StillHouseChalk.swift": {
+      "regions": [
+        {
+          "name": "generating-1",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 59,
+            "endLine": 17,
+            "endColumn": 73
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 34,
+            "endLine": 21,
+            "endColumn": 44
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Vienna impression dialog",
+  "source": "ViennaImpressionDialog.swift",
+  "steps": [
+    {
+      "label": "Pair an observation with a follow-up action",
+      "api": "OpensIntent",
+      "regions": [
+        {
+          "name": "opensintent-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Reuse the original assay intent to open ALB-441",
+      "api": ".result(opensIntent:dialog:)",
+      "regions": [
+        {
+          "name": "result-opensintent-dialog-2",
+          "role": "primary"
+        },
+        {
+          "name": "opensintent-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

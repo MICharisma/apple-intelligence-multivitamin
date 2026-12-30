@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "KyotoEntitlementInternal.swift": {
+      "regions": [
+        {
+          "name": "visibility-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 41,
+            "endLine": 9,
+            "endColumn": 62
+          }
+        },
+        {
+          "name": "transientappentity-2",
+          "startLine": 23,
+          "endLine": 23,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 43,
+            "endLine": 23,
+            "endColumn": 79
+          }
+        }
+      ]
+    }
+  }
+}

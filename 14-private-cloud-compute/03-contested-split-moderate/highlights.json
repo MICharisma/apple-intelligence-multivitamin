@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ContestedSplitModerate.swift": {
+      "regions": [
+        {
+          "name": "contextoptions-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 52,
+            "endLine": 8,
+            "endColumn": 61
+          }
+        },
+        {
+          "name": "contextoptions-2",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 24,
+            "endLine": 18,
+            "endColumn": 38
+          }
+        }
+      ]
+    }
+  }
+}

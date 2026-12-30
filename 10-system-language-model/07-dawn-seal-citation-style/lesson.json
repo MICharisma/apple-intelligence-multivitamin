@@ -1,0 +1,30 @@
+{
+  "title": "Dawn seal citation style",
+  "source": "DawnSealCitationStyle.swift",
+  "steps": [
+    {
+      "label": "Separate the voice of the register from the supplied evidence",
+      "api": "Instructions",
+      "regions": [
+        {
+          "name": "instructions-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Supply the same checklist used by the sealing desk",
+      "api": "Prompt",
+      "regions": [
+        {
+          "name": "prompt-2",
+          "role": "primary"
+        },
+        {
+          "name": "instructions-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

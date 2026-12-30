@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "MapoPanelScoreSnippet.swift": {
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "startLine": 13,
+          "endLine": 17,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 20,
+            "endLine": 15,
+            "endColumn": 32
+          }
+        },
+        {
+          "name": "showssnippetintent-2",
+          "startLine": 26,
+          "endLine": 26,
+          "focus": {
+            "startLine": 26,
+            "startColumn": 38,
+            "endLine": 26,
+            "endColumn": 51
+          }
+        }
+      ]
+    }
+  }
+}

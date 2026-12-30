@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "IouBridgeAgent.swift": {
+      "regions": [
+        {
+          "name": "generable-1",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 8,
+            "endLine": 16,
+            "endColumn": 25
+          }
+        },
+        {
+          "name": "deskhandoff-2",
+          "startLine": 17,
+          "endLine": 19,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 21,
+            "endLine": 17,
+            "endColumn": 40
+          }
+        }
+      ]
+    }
+  }
+}

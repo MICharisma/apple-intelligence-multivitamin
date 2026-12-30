@@ -1,0 +1,24 @@
+{
+  "feature": "agentic-flows",
+  "title": "Agentic flows, DynamicProfile, and context management",
+  "covers": [
+    "@SessionPropertyEntry",
+    "DynamicProfile",
+    "SessionProperty",
+    "@SessionState",
+    "onToolOutput",
+    "OCRTool",
+    "LessonInput.confirm",
+    "LanguageModelSession",
+    "onResponse",
+    "Tool.call",
+    "tokenCount(for:)",
+    "contextSize",
+    "Tool",
+    "SpotlightSearchTool",
+    "Transferable",
+    "historyTransform",
+    "Generable",
+    "DeskHandoff"
+  ]
+}

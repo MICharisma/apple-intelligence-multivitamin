@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BountyQueryTest.swift": {
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 71,
+            "endLine": 12,
+            "endColumn": 103
+          }
+        },
+        {
+          "name": "anyappentity-2",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 28,
+            "endLine": 15,
+            "endColumn": 57
+          }
+        }
+      ]
+    }
+  }
+}

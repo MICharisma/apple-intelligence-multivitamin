@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "KyotoAvailabilityGuard.swift": {
+      "regions": [
+        {
+          "name": "systemlanguagemodel-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 8,
+            "endLine": 9,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "languagemodelsession-2",
+          "startLine": 11,
+          "endLine": 16,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 47,
+            "endLine": 11,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "availability-3",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 13,
+            "endLine": 17,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

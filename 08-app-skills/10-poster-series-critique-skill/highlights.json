@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "PosterSeriesCritiqueSkill.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 26,
+            "endLine": 20,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 17,
+            "endLine": 24,
+            "endColumn": 33
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 25,
+          "endLine": 25,
+          "focus": {
+            "startLine": 25,
+            "startColumn": 13,
+            "endLine": 25,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Lyon repair-thread confirm",
+  "source": "LyonRepairThreadConfirm.swift",
+  "steps": [
+    {
+      "label": "Name the participants before using their messages as evidence",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Return a workshop-only certificate and leave the messages private",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "requestconfirmation-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

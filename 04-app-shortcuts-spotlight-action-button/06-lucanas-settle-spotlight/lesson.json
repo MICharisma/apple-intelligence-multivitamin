@@ -1,0 +1,44 @@
+{
+  "title": "Lucanas settle Spotlight",
+  "source": "LucanasSettleSpotlight.swift",
+  "steps": [
+    {
+      "label": "Recognize the Spanish name for the same settlement",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-06",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the open pairs the phrase can resolve",
+      "api": "AppShortcutPhrase",
+      "regions": [
+        {
+          "name": "appshortcutphrase-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-06",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Distinguish an empty book from an unrecognized command",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcutphrase-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

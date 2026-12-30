@@ -1,0 +1,30 @@
+{
+  "title": "Mapo panel score snippet",
+  "source": "MapoPanelScoreSnippet.swift",
+  "steps": [
+    {
+      "label": "Pair every mark with its own labeled meter",
+      "api": "ShowsSnippetView",
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Present the saved panel rather than a second sample",
+      "api": "ShowsSnippetIntent",
+      "regions": [
+        {
+          "name": "showssnippetintent-2",
+          "role": "primary"
+        },
+        {
+          "name": "showssnippetview-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

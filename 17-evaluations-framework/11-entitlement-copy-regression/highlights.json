@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "EntitlementCopyRegression.swift": {
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 21,
+            "endLine": 20,
+            "endColumn": 41
+          }
+        },
+        {
+          "name": "metricsaggregator-2",
+          "startLine": 28,
+          "endLine": 28,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 82,
+            "endLine": 28,
+            "endColumn": 96
+          }
+        }
+      ]
+    }
+  }
+}

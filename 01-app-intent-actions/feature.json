@@ -1,0 +1,25 @@
+{
+  "feature": "app-intent-actions",
+  "title": "App Intent actions, parameters, and return values",
+  "covers": [
+    "@Parameter",
+    "Decimal",
+    "ProvidesDialog",
+    "Product.PurchaseError",
+    "perform()",
+    "catch",
+    "AppEnum",
+    "OpensIntent",
+    "IntentModes",
+    "DisplayRepresentation",
+    "ReturnsValue",
+    ".result(value:)",
+    "AppEntity",
+    ".result(value:dialog:)",
+    "requestConfirmation",
+    "IntentDescription",
+    "@MainActor",
+    "Measurement",
+    "EnumerableEntityQuery"
+  ]
+}

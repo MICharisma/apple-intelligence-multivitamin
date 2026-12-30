@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "files": {
+    "TurbineBountyLifecycle.swift": {
+      "regions": [
+        {
+          "name": "skill-md-1",
+          "startLine": 29,
+          "endLine": 29,
+          "focus": {
+            "startLine": 29,
+            "startColumn": 26,
+            "endLine": 29,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "tool-selection-2",
+          "startLine": 33,
+          "endLine": 33,
+          "focus": {
+            "startLine": 33,
+            "startColumn": 120,
+            "endLine": 33,
+            "endColumn": 148
+          }
+        },
+        {
+          "name": "skill-guidance-3",
+          "startLine": 34,
+          "endLine": 34,
+          "focus": {
+            "startLine": 34,
+            "startColumn": 143,
+            "endLine": 34,
+            "endColumn": 159
+          }
+        },
+        {
+          "name": "skill-guidance-4",
+          "startLine": 35,
+          "endLine": 35,
+          "focus": {
+            "startLine": 35,
+            "startColumn": 52,
+            "endLine": 35,
+            "endColumn": 80
+          }
+        }
+      ]
+    }
+  }
+}

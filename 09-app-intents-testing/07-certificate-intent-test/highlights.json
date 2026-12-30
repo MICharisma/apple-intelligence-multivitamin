@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "CertificateIntentTest.swift": {
+      "regions": [
+        {
+          "name": "makereference-1",
+          "startLine": 13,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 73,
+            "endLine": 13,
+            "endColumn": 95
+          }
+        },
+        {
+          "name": "anytransientappentity-2",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 43,
+            "endLine": 15,
+            "endColumn": 59
+          }
+        },
+        {
+          "name": "suggestedentities-3",
+          "startLine": 18,
+          "endLine": 19,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 73,
+            "endLine": 18,
+            "endColumn": 92
+          }
+        }
+      ]
+    }
+  }
+}

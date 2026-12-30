@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitBalanceTool.swift": {
+      "regions": [
+        {
+          "name": "appintent-tool-1",
+          "startLine": 6,
+          "endLine": 6,
+          "focus": {
+            "startLine": 6,
+            "startColumn": 0,
+            "endLine": 6,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 12,
+          "endLine": 14,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 66,
+            "endLine": 12,
+            "endColumn": 83
+          }
+        }
+      ]
+    }
+  }
+}

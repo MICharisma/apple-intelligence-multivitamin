@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ComparisonAgent.swift": {
+      "regions": [
+        {
+          "name": "historytransform-1",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 49,
+            "endLine": 8,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "languagemodelsession-2",
+          "startLine": 19,
+          "endLine": 22,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 8,
+            "endLine": 19,
+            "endColumn": 26
+          }
+        }
+      ]
+    }
+  }
+}

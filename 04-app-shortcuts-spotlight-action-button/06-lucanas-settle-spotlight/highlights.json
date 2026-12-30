@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "LucanasSettleSpotlight.swift": {
+      "regions": [
+        {
+          "name": "appshortcutphrase-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 30,
+            "endLine": 7,
+            "endColumn": 55
+          }
+        },
+        {
+          "name": "appshortcut-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 46,
+            "endLine": 8,
+            "endColumn": 57
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-06",
+          "startLine": 20,
+          "endLine": 25,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 31,
+            "endLine": 23,
+            "endColumn": 68
+          }
+        }
+      ]
+    }
+  }
+}

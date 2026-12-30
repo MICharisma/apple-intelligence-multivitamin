@@ -1,0 +1,30 @@
+{
+  "title": "Loom Solana escrow agent",
+  "source": "LoomEscrowAgent.swift",
+  "steps": [
+    {
+      "label": "Remove the local status tool when switching to a cloud reviewer",
+      "api": "DynamicProfile",
+      "regions": [
+        {
+          "name": "dynamicprofile-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Escalate only the pending state of this specific simulated chain",
+      "api": "SessionProperty",
+      "regions": [
+        {
+          "name": "sessionproperty-2",
+          "role": "primary"
+        },
+        {
+          "name": "dynamicprofile-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

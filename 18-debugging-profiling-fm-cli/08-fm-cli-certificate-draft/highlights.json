@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FmCliCertificateDraft.swift": {
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "startLine": 6,
+          "endLine": 12,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 15,
+            "endLine": 10,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "fm-schema-object-2",
+          "startLine": 13,
+          "endLine": 28,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 19,
+            "endLine": 16,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "fm-respond-3",
+          "startLine": 29,
+          "endLine": 34,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 10,
+            "endLine": 31,
+            "endColumn": 27
+          }
+        }
+      ]
+    }
+  }
+}

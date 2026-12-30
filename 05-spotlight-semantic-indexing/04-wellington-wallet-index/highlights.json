@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "WellingtonWalletIndex.swift": {
+      "regions": [
+        {
+          "name": "cssearchableitemattributeset-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 21,
+            "endLine": 9,
+            "endColumn": 69
+          }
+        },
+        {
+          "name": "indexedentity-2",
+          "startLine": 11,
+          "endLine": 11,
+          "focus": {
+            "startLine": 11,
+            "startColumn": 26,
+            "endLine": 11,
+            "endColumn": 43
+          }
+        }
+      ]
+    }
+  }
+}

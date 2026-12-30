@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "WalletBalanceTool.swift": {
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "startLine": 15,
+          "endLine": 15,
+          "focus": {
+            "startLine": 15,
+            "startColumn": 49,
+            "endLine": 15,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "generable-2",
+          "startLine": 22,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 71,
+            "endLine": 23,
+            "endColumn": 87
+          }
+        },
+        {
+          "name": "tool-output-3",
+          "startLine": 36,
+          "endLine": 38,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 19,
+            "endLine": 36,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Comparison set @Generable",
+  "source": "ComparisonSetGenerable.swift",
+  "steps": [
+    {
+      "label": "Require exactly three placements in the response",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check uniqueness independently for ranks and accession numbers",
+      "api": "Set",
+      "regions": [
+        {
+          "name": "set-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Display the ranking independently of generation order",
+      "api": "sorted",
+      "regions": [
+        {
+          "name": "sorted-3",
+          "role": "primary"
+        },
+        {
+          "name": "set-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

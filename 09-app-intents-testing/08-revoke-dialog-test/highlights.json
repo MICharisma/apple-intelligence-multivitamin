@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "RevokeDialogTest.swift": {
+      "regions": [
+        {
+          "name": "makeintent-1",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 71,
+            "endLine": 13,
+            "endColumn": 94
+          }
+        },
+        {
+          "name": "resolvedintentresult-2",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 30,
+            "endLine": 14,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

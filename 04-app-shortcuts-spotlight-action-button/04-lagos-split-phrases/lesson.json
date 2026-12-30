@@ -1,0 +1,44 @@
+{
+  "title": "Lagos multi-chain split phrases",
+  "source": "LagosSplitPhrases.swift",
+  "steps": [
+    {
+      "label": "Offer a host phrase and a separate chain phrase",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-04",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Resolve the presenter independently of the destination",
+      "api": "@Parameter",
+      "regions": [
+        {
+          "name": "parameter-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-04",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Require both the requested rail and shift",
+      "api": "AppShortcutPhrase",
+      "regions": [
+        {
+          "name": "appshortcutphrase-2",
+          "role": "primary"
+        },
+        {
+          "name": "parameter-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

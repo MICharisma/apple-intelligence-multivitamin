@@ -1,0 +1,30 @@
+{
+  "title": "Bench release agent",
+  "source": "BenchReleaseAgent.swift",
+  "steps": [
+    {
+      "label": "Request a second opinion only when the local review flags a gap",
+      "api": "DynamicProfile",
+      "regions": [
+        {
+          "name": "dynamicprofile-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Apply both confidence and eligibility before enabling a handoff",
+      "api": "Transferable",
+      "regions": [
+        {
+          "name": "transferable-2",
+          "role": "primary"
+        },
+        {
+          "name": "dynamicprofile-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

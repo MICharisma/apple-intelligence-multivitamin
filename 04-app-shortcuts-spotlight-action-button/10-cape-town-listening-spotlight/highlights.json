@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "CapeTownListeningSpotlight.swift": {
+      "regions": [
+        {
+          "name": "intentdescription-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 34,
+            "endLine": 10,
+            "endColumn": 49
+          }
+        },
+        {
+          "name": "returnsvalue-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 79,
+            "endLine": 12,
+            "endColumn": 104
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-10",
+          "startLine": 29,
+          "endLine": 33,
+          "focus": {
+            "startLine": 32,
+            "startColumn": 43,
+            "endLine": 32,
+            "endColumn": 65
+          }
+        }
+      ]
+    }
+  }
+}

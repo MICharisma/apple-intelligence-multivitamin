@@ -1,0 +1,44 @@
+{
+  "title": "Lagos Lightning tip snippet",
+  "source": "LagosRadioTipSnippet.swift",
+  "steps": [
+    {
+      "label": "Give the snippet its own rendering intent",
+      "api": "SnippetIntent",
+      "regions": [
+        {
+          "name": "snippetintent-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the two hosts’ Base legs separate",
+      "api": "ForEach",
+      "regions": [
+        {
+          "name": "foreach-2",
+          "role": "primary"
+        },
+        {
+          "name": "snippetintent-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Present the invoice without triggering a transfer",
+      "api": "ShowsSnippetIntent",
+      "regions": [
+        {
+          "name": "showssnippetintent-3",
+          "role": "primary"
+        },
+        {
+          "name": "foreach-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

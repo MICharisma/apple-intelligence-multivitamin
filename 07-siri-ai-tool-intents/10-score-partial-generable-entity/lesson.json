@@ -1,0 +1,44 @@
+{
+  "title": "Score partial generable entity",
+  "source": "ScorePartialGenerableEntity.swift",
+  "steps": [
+    {
+      "label": "Let Siri refine the explanation independently of the marks",
+      "api": "@AppEntity(.generable)",
+      "regions": [
+        {
+          "name": "appentity-generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Nest a generable set of marks in the wider sketch",
+      "api": "@Property",
+      "regions": [
+        {
+          "name": "property-2",
+          "role": "primary"
+        },
+        {
+          "name": "appentity-generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Pass all three marks through the bench’s range checks",
+      "api": "TransientAppEntity",
+      "regions": [
+        {
+          "name": "transientappentity-3",
+          "role": "primary"
+        },
+        {
+          "name": "property-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Patron tier suggest",
+  "source": "PatronTierSuggest.swift",
+  "steps": [
+    {
+      "label": "Leave room for a question when the audience is unknown",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Classify a request without changing anyone’s subscription",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

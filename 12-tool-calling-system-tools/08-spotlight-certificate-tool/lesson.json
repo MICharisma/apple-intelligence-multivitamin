@@ -1,0 +1,30 @@
+{
+  "title": "Spotlight certificate tool",
+  "source": "SpotlightCertificateTool.swift",
+  "steps": [
+    {
+      "label": "Require a second match against the workshop register",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep the index and the power to suggest a revocation separate",
+      "api": "SpotlightSearchTool",
+      "regions": [
+        {
+          "name": "spotlightsearchtool-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

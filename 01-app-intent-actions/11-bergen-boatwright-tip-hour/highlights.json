@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BergenBoatwrightTipHour.swift": {
+      "regions": [
+        {
+          "name": "parameter-1",
+          "startLine": 10,
+          "endLine": 10,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 58,
+            "endLine": 10,
+            "endColumn": 81
+          }
+        },
+        {
+          "name": "measurement-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 15,
+            "endLine": 14,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 38,
+            "endLine": 20,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "WellingtonEvidenceEnumerable.swift": {
+      "regions": [
+        {
+          "name": "appenum-1",
+          "startLine": 20,
+          "endLine": 27,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 4,
+            "endLine": 20,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "enumerableentityquery-2",
+          "startLine": 35,
+          "endLine": 37,
+          "focus": {
+            "startLine": 36,
+            "startColumn": 8,
+            "endLine": 36,
+            "endColumn": 24
+          }
+        }
+      ]
+    }
+  }
+}

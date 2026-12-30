@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ContextBudgetAgent.swift": {
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 31,
+            "endLine": 12,
+            "endColumn": 64
+          }
+        },
+        {
+          "name": "contextsize-2",
+          "startLine": 14,
+          "endLine": 14,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 32,
+            "endLine": 14,
+            "endColumn": 55
+          }
+        }
+      ]
+    }
+  }
+}

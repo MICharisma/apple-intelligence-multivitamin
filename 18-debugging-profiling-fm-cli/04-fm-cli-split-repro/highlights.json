@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "FmCliSplitRepro.swift": {
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "startLine": 6,
+          "endLine": 12,
+          "focus": {
+            "startLine": 10,
+            "startColumn": 15,
+            "endLine": 10,
+            "endColumn": 24
+          }
+        },
+        {
+          "name": "fm-schema-object-2",
+          "startLine": 13,
+          "endLine": 16,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 82,
+            "endLine": 14,
+            "endColumn": 89
+          }
+        },
+        {
+          "name": "fm-respond-3",
+          "startLine": 17,
+          "endLine": 20,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 55,
+            "endLine": 18,
+            "endColumn": 63
+          }
+        }
+      ]
+    }
+  }
+}

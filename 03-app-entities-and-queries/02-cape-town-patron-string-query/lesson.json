@@ -1,0 +1,44 @@
+{
+  "title": "Cape Town patron string query",
+  "source": "CapeTownPatronStringQuery.swift",
+  "steps": [
+    {
+      "label": "Disambiguate stage names with the registered name",
+      "api": "DisplayRepresentation",
+      "regions": [
+        {
+          "name": "displayrepresentation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Accept a name spoken at the door",
+      "api": "EntityStringQuery",
+      "regions": [
+        {
+          "name": "entitystringquery-2",
+          "role": "primary"
+        },
+        {
+          "name": "displayrepresentation-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Match every word across the two names",
+      "api": "localizedStandardContains",
+      "regions": [
+        {
+          "name": "localizedstandardcontains-3",
+          "role": "primary"
+        },
+        {
+          "name": "entitystringquery-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

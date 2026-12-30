@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BountyBriefSchema.swift": {
+      "regions": [
+        {
+          "name": "intentfile-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 41,
+            "endLine": 9,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "jsondecoder-2",
+          "startLine": 12,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 37,
+            "endLine": 12,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "transferable-3",
+          "startLine": 27,
+          "endLine": 31,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 24,
+            "endLine": 28,
+            "endColumn": 41
+          }
+        }
+      ]
+    }
+  }
+}

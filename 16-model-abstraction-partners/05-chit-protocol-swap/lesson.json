@@ -1,0 +1,30 @@
+{
+  "title": "Chit protocol swap",
+  "source": "ChitProtocolSwap.swift",
+  "steps": [
+    {
+      "label": "Let either Apple backend draft the same short receipt",
+      "api": "LanguageModel",
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Require the explicit cloud choice before selecting the remote backend",
+      "api": "PrivateCloudComputeLanguageModel",
+      "regions": [
+        {
+          "name": "privatecloudcomputelanguagemodel-2",
+          "role": "primary"
+        },
+        {
+          "name": "languagemodel-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

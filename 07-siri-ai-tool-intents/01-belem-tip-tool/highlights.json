@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "BelemTipTool.swift": {
+      "regions": [
+        {
+          "name": "appintent-tool-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 0,
+            "endLine": 7,
+            "endColumn": 17
+          }
+        },
+        {
+          "name": "intentdescription-2",
+          "startLine": 11,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 18,
+            "endLine": 12,
+            "endColumn": 31
+          }
+        },
+        {
+          "name": "requestconfirmation-3",
+          "startLine": 19,
+          "endLine": 19,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 38,
+            "endLine": 19,
+            "endColumn": 54
+          }
+        }
+      ]
+    }
+  }
+}

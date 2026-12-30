@@ -1,0 +1,30 @@
+{
+  "title": "Family seat agent",
+  "source": "FamilySeatAgent.swift",
+  "steps": [
+    {
+      "label": "Read the current pass even if the model remembers an earlier answer",
+      "api": "Tool.call",
+      "regions": [
+        {
+          "name": "tool-call-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Let the actual wallet overrule a generated sales suggestion",
+      "api": "Tool",
+      "regions": [
+        {
+          "name": "tool-2",
+          "role": "primary"
+        },
+        {
+          "name": "tool-call-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

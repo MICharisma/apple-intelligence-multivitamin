@@ -1,0 +1,58 @@
+{
+  "title": "fm CLI IOU schema",
+  "source": "FmCliIouSchema.swift",
+  "steps": [
+    {
+      "label": "Use a fresh private directory for the run",
+      "api": "mktemp",
+      "regions": [
+        {
+          "name": "mktemp-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Generate the same reason and hour fields as the print-room slip",
+      "api": "fm schema object",
+      "regions": [
+        {
+          "name": "fm-schema-object-2",
+          "role": "primary"
+        },
+        {
+          "name": "mktemp-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Use the same note and three allowed reason names as the Swift exercise",
+      "api": "fm respond",
+      "regions": [
+        {
+          "name": "fm-respond-3",
+          "role": "primary"
+        },
+        {
+          "name": "fm-schema-object-2",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Check both content and type instead of trusting the printed JSON",
+      "api": "JSON",
+      "regions": [
+        {
+          "name": "json-4",
+          "role": "primary"
+        },
+        {
+          "name": "fm-respond-3",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Chiang Mai Solana escrow confirm",
+  "source": "ChiangMaiEscrowConfirm.swift",
+  "steps": [
+    {
+      "label": "Say which chain the shortcut will inspect",
+      "api": "ParameterSummary",
+      "regions": [
+        {
+          "name": "parametersummary-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Include the priority fee and slot depth in the spoken review",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-2",
+          "role": "primary"
+        },
+        {
+          "name": "parametersummary-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

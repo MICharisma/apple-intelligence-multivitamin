@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "KyotoUnlockSpotlight.swift": {
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 42,
+            "endLine": 7,
+            "endColumn": 63
+          }
+        },
+        {
+          "name": "systemimagename-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 19,
+            "endLine": 8,
+            "endColumn": 32
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-02",
+          "startLine": 21,
+          "endLine": 25,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 12,
+            "endLine": 24,
+            "endColumn": 39
+          }
+        }
+      ]
+    }
+  }
+}

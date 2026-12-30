@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TbilisiCounterpartyString.swift": {
+      "regions": [
+        {
+          "name": "entitystringquery-1",
+          "startLine": 21,
+          "endLine": 21,
+          "focus": {
+            "startLine": 21,
+            "startColumn": 9,
+            "endLine": 21,
+            "endColumn": 42
+          }
+        },
+        {
+          "name": "applyingtransform-2",
+          "startLine": 23,
+          "endLine": 24,
+          "focus": {
+            "startLine": 23,
+            "startColumn": 14,
+            "endLine": 23,
+            "endColumn": 58
+          }
+        },
+        {
+          "name": "compactmap-3",
+          "startLine": 30,
+          "endLine": 30,
+          "focus": {
+            "startLine": 30,
+            "startColumn": 81,
+            "endLine": 30,
+            "endColumn": 95
+          }
+        }
+      ]
+    }
+  }
+}

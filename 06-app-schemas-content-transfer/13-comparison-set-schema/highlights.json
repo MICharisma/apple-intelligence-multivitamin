@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ComparisonSetSchema.swift": {
+      "regions": [
+        {
+          "name": "set-1",
+          "startLine": 14,
+          "endLine": 16,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 33,
+            "endLine": 14,
+            "endColumn": 65
+          }
+        },
+        {
+          "name": "transferable-2",
+          "startLine": 17,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 20,
+            "endLine": 17,
+            "endColumn": 52
+          }
+        }
+      ]
+    }
+  }
+}

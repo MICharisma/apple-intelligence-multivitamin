@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "files": {
+    "FabrianoCreditShortcut.swift": {
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "startLine": 7,
+          "endLine": 7,
+          "focus": {
+            "startLine": 7,
+            "startColumn": 21,
+            "endLine": 7,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "parameter-2",
+          "startLine": 8,
+          "endLine": 8,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 8,
+            "endLine": 8,
+            "endColumn": 26
+          }
+        }
+      ]
+    },
+    "Shortcuts.swift": {
+      "regions": [
+        {
+          "name": "shortcut-05",
+          "startLine": 14,
+          "endLine": 18,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 12,
+            "endLine": 17,
+            "endColumn": 42
+          }
+        }
+      ]
+    }
+  }
+}

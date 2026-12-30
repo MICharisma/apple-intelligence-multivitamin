@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "SettlementPairTest.swift": {
+      "regions": [
+        {
+          "name": "makereference-1",
+          "startLine": 13,
+          "endLine": 14,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 52,
+            "endLine": 13,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "makeintent-2",
+          "startLine": 15,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 42,
+            "endLine": 16,
+            "endColumn": 81
+          }
+        },
+        {
+          "name": "allentities-3",
+          "startLine": 19,
+          "endLine": 20,
+          "focus": {
+            "startLine": 19,
+            "startColumn": 73,
+            "endLine": 19,
+            "endColumn": 86
+          }
+        }
+      ]
+    }
+  }
+}

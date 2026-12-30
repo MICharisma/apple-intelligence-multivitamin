@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "WalletEnumerableStableIds.swift": {
+      "regions": [
+        {
+          "name": "allentities-1",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 26,
+            "endLine": 14,
+            "endColumn": 47
+          }
+        },
+        {
+          "name": "xcuiapplication-2",
+          "startLine": 18,
+          "endLine": 20,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 8,
+            "endLine": 18,
+            "endColumn": 23
+          }
+        },
+        {
+          "name": "entities-identifiers-3",
+          "startLine": 21,
+          "endLine": 24,
+          "focus": {
+            "startLine": 22,
+            "startColumn": 52,
+            "endLine": 22,
+            "endColumn": 66
+          }
+        }
+      ]
+    }
+  }
+}

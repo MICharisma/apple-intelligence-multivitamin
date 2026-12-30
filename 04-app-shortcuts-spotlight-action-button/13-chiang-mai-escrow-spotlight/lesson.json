@@ -1,0 +1,44 @@
+{
+  "title": "Chiang Mai Solana escrow Spotlight",
+  "source": "ChiangMaiEscrowSpotlight.swift",
+  "steps": [
+    {
+      "label": "Surface the chain and slot depth before the confirmation",
+      "api": "AppShortcutsProvider",
+      "regions": [
+        {
+          "name": "Shortcuts.swift#shortcut-13",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Read the same rail as the payment action",
+      "api": "AppShortcut",
+      "regions": [
+        {
+          "name": "appshortcut-1",
+          "role": "primary"
+        },
+        {
+          "name": "Shortcuts.swift#shortcut-13",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Keep the longer priority fee explanation in the detailed review",
+      "api": "ParameterSummary",
+      "regions": [
+        {
+          "name": "parametersummary-2",
+          "role": "primary"
+        },
+        {
+          "name": "appshortcut-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "BenchCritiqueIntentSmoke.swift": {
+      "regions": [
+        {
+          "name": "intentdefinitions-1",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 40,
+            "endLine": 12,
+            "endColumn": 60
+          }
+        },
+        {
+          "name": "resolvedintentresult-2",
+          "startLine": 14,
+          "endLine": 15,
+          "focus": {
+            "startLine": 14,
+            "startColumn": 32,
+            "endLine": 14,
+            "endColumn": 48
+          }
+        }
+      ]
+    }
+  }
+}

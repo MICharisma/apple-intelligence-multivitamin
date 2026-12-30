@@ -1,0 +1,44 @@
+{
+  "title": "ScoreCard @Generable",
+  "source": "ScorecardGenerable.swift",
+  "steps": [
+    {
+      "label": "Model an intaglio critique with one field per criterion",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Constrain each axis to the curator’s ten-point scale",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Convert each axis once to the bench’s hundred-point scale",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-3",
+          "role": "primary"
+        },
+        {
+          "name": "guide-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

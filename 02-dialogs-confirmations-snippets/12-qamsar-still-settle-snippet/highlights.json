@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "QamsarStillSettleSnippet.swift": {
+      "regions": [
+        {
+          "name": "showssnippetview-1",
+          "startLine": 15,
+          "endLine": 20,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 12,
+            "endLine": 16,
+            "endColumn": 18
+          }
+        },
+        {
+          "name": "snippetintent-2",
+          "startLine": 31,
+          "endLine": 31,
+          "focus": {
+            "startLine": 31,
+            "startColumn": 38,
+            "endLine": 31,
+            "endColumn": 73
+          }
+        }
+      ]
+    }
+  }
+}

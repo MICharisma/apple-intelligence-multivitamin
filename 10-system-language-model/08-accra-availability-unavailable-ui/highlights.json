@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "AccraAvailabilityUnavailableUi.swift": {
+      "regions": [
+        {
+          "name": "availability-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 8,
+            "endLine": 8,
+            "endColumn": 29
+          }
+        },
+        {
+          "name": "respond-to-2",
+          "startLine": 11,
+          "endLine": 13,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 30,
+            "endLine": 12,
+            "endColumn": 45
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "TbilisiIouReindex.swift": {
+      "regions": [
+        {
+          "name": "cssearchableindex-1",
+          "startLine": 7,
+          "endLine": 10,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 20,
+            "endLine": 9,
+            "endColumn": 34
+          }
+        },
+        {
+          "name": "deleteappentities-2",
+          "startLine": 20,
+          "endLine": 20,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 46,
+            "endLine": 20,
+            "endColumn": 66
+          }
+        },
+        {
+          "name": "indexappentities-3",
+          "startLine": 24,
+          "endLine": 24,
+          "focus": {
+            "startLine": 24,
+            "startColumn": 28,
+            "endLine": 24,
+            "endColumn": 53
+          }
+        }
+      ]
+    }
+  }
+}

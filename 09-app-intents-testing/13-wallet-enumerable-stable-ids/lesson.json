@@ -1,0 +1,44 @@
+{
+  "title": "Multi-chain wallet stable ids",
+  "source": "WalletEnumerableStableIds.swift",
+  "steps": [
+    {
+      "label": "Save the two wallet IDs and the IDs of their four destinations",
+      "api": "allEntities()",
+      "regions": [
+        {
+          "name": "allentities-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Relaunch to catch transient UUIDs masquerading as stable IDs",
+      "api": "XCUIApplication",
+      "regions": [
+        {
+          "name": "xcuiapplication-2",
+          "role": "primary"
+        },
+        {
+          "name": "allentities-1",
+          "role": "setup"
+        }
+      ]
+    },
+    {
+      "label": "Resolve every child in the new process",
+      "api": "entities(identifiers:)",
+      "regions": [
+        {
+          "name": "entities-identifiers-3",
+          "role": "primary"
+        },
+        {
+          "name": "xcuiapplication-2",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

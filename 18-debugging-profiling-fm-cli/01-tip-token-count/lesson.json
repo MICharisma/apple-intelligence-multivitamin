@@ -1,0 +1,30 @@
+{
+  "title": "Tip token count",
+  "source": "TipTokenCount.swift",
+  "steps": [
+    {
+      "label": "Measure the fixed house style separately",
+      "api": "tokenCount(for:)",
+      "regions": [
+        {
+          "name": "tokencount-for-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Recount the visitor’s line on every edit",
+      "api": "tokenCount(for:)",
+      "regions": [
+        {
+          "name": "tokencount-for-2",
+          "role": "primary"
+        },
+        {
+          "name": "tokencount-for-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

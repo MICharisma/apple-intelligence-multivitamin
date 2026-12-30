@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "DuplicateSealRate.swift": {
+      "regions": [
+        {
+          "name": "modelsubject-1",
+          "startLine": 18,
+          "endLine": 18,
+          "focus": {
+            "startLine": 18,
+            "startColumn": 73,
+            "endLine": 18,
+            "endColumn": 85
+          }
+        },
+        {
+          "name": "metricsaggregator-2",
+          "startLine": 28,
+          "endLine": 29,
+          "focus": {
+            "startLine": 28,
+            "startColumn": 19,
+            "endLine": 28,
+            "endColumn": 33
+          }
+        }
+      ]
+    }
+  }
+}

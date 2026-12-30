@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "files": {
+    "AlbertinaWorkEntity.swift": {
+      "regions": [
+        {
+          "name": "appentity-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 28,
+            "endLine": 9,
+            "endColumn": 35
+          }
+        },
+        {
+          "name": "entityquery-2",
+          "startLine": 16,
+          "endLine": 16,
+          "focus": {
+            "startLine": 16,
+            "startColumn": 20,
+            "endLine": 16,
+            "endColumn": 52
+          }
+        },
+        {
+          "name": "compactmap-3",
+          "startLine": 17,
+          "endLine": 17,
+          "focus": {
+            "startLine": 17,
+            "startColumn": 15,
+            "endLine": 17,
+            "endColumn": 37
+          }
+        }
+      ]
+    }
+  }
+}

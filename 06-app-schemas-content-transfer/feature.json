@@ -1,0 +1,20 @@
+{
+  "feature": "app-schemas-content-transfer",
+  "title": "App Schemas and cross-app content transfer",
+  "covers": [
+    "StoreKit",
+    "IntentFile",
+    "@AppEntity(schema:)",
+    "FileEntityIdentifier",
+    "Transferable",
+    "Codable",
+    "JSONDecoder",
+    "ProxyRepresentation",
+    "draggable",
+    "URLComponents",
+    "EntityQuery",
+    "@Parameter",
+    "split",
+    "Set"
+  ]
+}

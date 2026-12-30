@@ -1,0 +1,30 @@
+{
+  "title": "Certificate legalish PCC",
+  "source": "CertificateLegalishPcc.swift",
+  "steps": [
+    {
+      "label": "Keep public wording separate from the facts still needing a witness",
+      "api": "@Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Produce two reviewable fields without granting a seal",
+      "api": "generating:",
+      "regions": [
+        {
+          "name": "generating-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

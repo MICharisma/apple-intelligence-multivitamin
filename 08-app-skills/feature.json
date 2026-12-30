@@ -1,0 +1,9 @@
+{
+  "feature": "app-skills",
+  "title": "App Skills for multi-step Siri orchestration",
+  "covers": [
+    "SKILL.md",
+    "Tool selection",
+    "Skill guidance"
+  ]
+}

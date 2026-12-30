@@ -1,0 +1,30 @@
+{
+  "title": "IOU bridge agent",
+  "source": "IouBridgeAgent.swift",
+  "steps": [
+    {
+      "label": "Leave an ordinary shift in Chitbook",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Offer a review request with no exchange rate or payment instruction",
+      "api": "DeskHandoff",
+      "regions": [
+        {
+          "name": "deskhandoff-2",
+          "role": "primary"
+        },
+        {
+          "name": "generable-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Turbine photo → Base bounty",
+  "source": "TurbineBladePhotoBounty.swift",
+  "steps": [
+    {
+      "label": "Carry the simulated desk’s funding choice into the generated brief",
+      "api": "@Guide",
+      "regions": [
+        {
+          "name": "guide-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Check the rail separately from the visual observation",
+      "api": "Generable",
+      "regions": [
+        {
+          "name": "generable-2",
+          "role": "primary"
+        },
+        {
+          "name": "guide-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

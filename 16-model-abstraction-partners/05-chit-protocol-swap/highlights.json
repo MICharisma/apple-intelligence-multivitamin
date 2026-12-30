@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "ChitProtocolSwap.swift": {
+      "regions": [
+        {
+          "name": "languagemodel-1",
+          "startLine": 5,
+          "endLine": 5,
+          "focus": {
+            "startLine": 5,
+            "startColumn": 33,
+            "endLine": 5,
+            "endColumn": 51
+          }
+        },
+        {
+          "name": "privatecloudcomputelanguagemodel-2",
+          "startLine": 13,
+          "endLine": 15,
+          "focus": {
+            "startLine": 13,
+            "startColumn": 8,
+            "endLine": 13,
+            "endColumn": 32
+          }
+        }
+      ]
+    }
+  }
+}

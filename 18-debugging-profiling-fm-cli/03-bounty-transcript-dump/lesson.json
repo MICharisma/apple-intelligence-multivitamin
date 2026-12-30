@@ -1,0 +1,30 @@
+{
+  "title": "Multi-chain bounty transcript dump",
+  "source": "BountyTranscriptDump.swift",
+  "steps": [
+    {
+      "label": "Walk the actual events, omitting private prompt and response text",
+      "api": "Transcript",
+      "regions": [
+        {
+          "name": "transcript-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Show the tool names without logging their arguments",
+      "api": "Transcript.ToolCalls",
+      "regions": [
+        {
+          "name": "transcript-toolcalls-2",
+          "role": "primary"
+        },
+        {
+          "name": "transcript-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "MapoPrewarm.swift": {
+      "regions": [
+        {
+          "name": "prewarm-1",
+          "startLine": 9,
+          "endLine": 9,
+          "focus": {
+            "startLine": 9,
+            "startColumn": 8,
+            "endLine": 9,
+            "endColumn": 37
+          }
+        },
+        {
+          "name": "prompt-2",
+          "startLine": 12,
+          "endLine": 12,
+          "focus": {
+            "startLine": 12,
+            "startColumn": 30,
+            "endLine": 12,
+            "endColumn": 56
+          }
+        }
+      ]
+    }
+  }
+}

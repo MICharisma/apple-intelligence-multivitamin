@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "QuotaFallbackTip.swift": {
+      "regions": [
+        {
+          "name": "quotalimitreached-1",
+          "startLine": 8,
+          "endLine": 10,
+          "focus": {
+            "startLine": 8,
+            "startColumn": 50,
+            "endLine": 8,
+            "endColumn": 68
+          }
+        },
+        {
+          "name": "systemlanguagemodel-2",
+          "startLine": 20,
+          "endLine": 21,
+          "focus": {
+            "startLine": 20,
+            "startColumn": 58,
+            "endLine": 20,
+            "endColumn": 76
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Buenos Aires Ethereum/Base split confirm",
+  "source": "BuenosAiresFestivalSplitConfirm.swift",
+  "steps": [
+    {
+      "label": "Present the Ethereum hold and all five Base fees in one question",
+      "api": "requestConfirmation",
+      "regions": [
+        {
+          "name": "requestconfirmation-1",
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "label": "Keep indivisible wei in the funding desk",
+      "api": "ReturnsValue",
+      "regions": [
+        {
+          "name": "returnsvalue-2",
+          "role": "primary"
+        },
+        {
+          "name": "requestconfirmation-1",
+          "role": "setup"
+        }
+      ]
+    }
+  ]
+}
